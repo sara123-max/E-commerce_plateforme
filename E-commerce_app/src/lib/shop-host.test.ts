@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { shopSubdomainOf, storefrontApiBaseUrl } from '@/lib/shop-host'
+import {
+  shopSubdomainOf,
+  storefrontApiBaseUrl,
+  storefrontUrl,
+} from '@/lib/shop-host'
 
 describe('shopSubdomainOf', () => {
   it.each([
@@ -40,5 +44,16 @@ describe('storefrontApiBaseUrl', () => {
         template: 'https://{shop}.tunishop.tn/api/v1',
       })
     ).toBe('https://fashion.tunishop.tn/api/v1')
+  })
+})
+
+describe('storefrontUrl', () => {
+  it("puts the shop in front of the platform's own address", () => {
+    expect(
+      storefrontUrl('fashion', { protocol: 'http:', host: 'localhost:5173' })
+    ).toBe('http://fashion.localhost:5173/')
+    expect(
+      storefrontUrl('sara', { protocol: 'https:', host: 'tunishop.com' })
+    ).toBe('https://sara.tunishop.com/')
   })
 })

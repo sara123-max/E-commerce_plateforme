@@ -37,6 +37,11 @@ interface RequestOptions {
   headers?: HeadersInit
   /** Authentication endpoints: a 401 is an answer, never a reason to refresh (no loops). */
   skipAuthRefresh?: boolean
+  /**
+   * Sent WITHOUT the session's access token, for public pages that must not be tied to the shop the visitor
+   * may be signed in to (e.g. an invitation link of another shop).
+   */
+  anonymous?: boolean
 }
 
 const NETWORK_ERROR_MESSAGE =
@@ -131,7 +136,7 @@ export function createApiClient(getBaseUrl: () => string) {
     accept?: string
   ): Promise<Response> {
     const baseUrl = getBaseUrl()
-    const token = auth.getAccessToken()
+    const token = options.anonymous ? null : auth.getAccessToken()
     let response = await send(baseUrl, method, path, options, token, accept)
 
     // Expired access token: one refresh, one retry. Only for calls that carried a token,

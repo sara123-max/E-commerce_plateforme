@@ -31,6 +31,16 @@ export interface CurrentStore {
   isPlatformAccess: boolean
 }
 
+/** One shop of the signed-in staff account (GET /account/memberships). */
+export interface Membership {
+  storeId: number
+  storeName: string
+  subdomain: string
+  role: StoreRole
+  status: 'Invited' | 'Active' | 'Disabled'
+  isCurrent: boolean
+}
+
 /** Body of login / refresh / complete-registration. The refresh token is NOT here (HttpOnly cookie). */
 export interface AuthSession {
   accessToken: string

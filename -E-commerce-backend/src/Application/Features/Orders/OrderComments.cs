@@ -1,4 +1,7 @@
+using System.Globalization;
+using CleanArchitecture.Application.Common.Auditing;
 using CleanArchitecture.Application.Common.Interfaces;
+using CleanArchitecture.Domain.Constants;
 using CleanArchitecture.Domain.Entities;
 
 namespace CleanArchitecture.Application.Features.Orders;
@@ -56,13 +59,18 @@ public sealed class AddOrderCommentCommandHandler : IRequestHandler<AddOrderComm
     private readonly IApplicationDbContext _context;
     private readonly IUserAccounts _accounts;
     private readonly IUser _user;
+    private readonly ITenantContext _tenant;
+    private readonly AuditTrail _audit;
     private readonly TimeProvider _time;
 
-    public AddOrderCommentCommandHandler(IApplicationDbContext context, IUserAccounts accounts, IUser user, TimeProvider time)
+    public AddOrderCommentCommandHandler(
+        IApplicationDbContext context, IUserAccounts accounts, IUser user, ITenantContext tenant, AuditTrail audit, TimeProvider time)
     {
         _context = context;
         _accounts = accounts;
         _user = user;
+        _tenant = tenant;
+        _audit = audit;
         _time = time;
     }
 
@@ -75,6 +83,12 @@ public sealed class AddOrderCommentCommandHandler : IRequestHandler<AddOrderComm
 
         var author = await _accounts.GetAccountAsync(userId, cancellationToken);
         var comment = order.AddComment(userId, author?.FullName ?? string.Empty, request.Text, _time.GetUtcNow());
+
+        // Saved with the comment (same SaveChanges): who wrote what, on which order.
+        _audit.Add(new AuditEntry(
+            AuditActions.OrderCommentAdded, userId, author?.Email ?? author?.Phone, IpAddress: null, _tenant.StoreId,
+            EntityType: nameof(Order), EntityId: order.Number.ToString(CultureInfo.InvariantCulture),
+            NewValues: AuditTrail.Details(new { reference = order.Reference, comment = comment.Text })));
         await _context.SaveChangesAsync(cancellationToken);
 
         return new OrderCommentDto(comment.Id, comment.AuthorName, IsMine: true, comment.Text, comment.CreatedAt);

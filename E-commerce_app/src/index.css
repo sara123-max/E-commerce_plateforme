@@ -106,6 +106,104 @@
   }
 }
 
+/*
+ * Merchant dashboard themes (D54), set on the dashboard layout: "blue" (default, the TUNishop blue) and "grey".
+ * The grey theme also turns the primary colour (active menu item, buttons, switches) to slate grey.
+ */
+[data-dash-theme] {
+  --dash-hero: linear-gradient(135deg, #1f4596 0%, #183a80 45%, #11295f 100%);
+  --dash-spark: #5eead4;
+  --dash-bar: linear-gradient(90deg, #1c77dc 0%, #22b8cf 100%);
+  --dash-soft: #dce9fb;
+  --dash-soft-ink: #1e3a8a;
+  --dash-line: #1c77dc;
+  --dash-line-soft: #8fb8ee;
+  --dash-pill-bg: #ffffff;
+  --dash-pill-ink: #1c77dc;
+
+  /* Small accents: icons, "available" counts, usage bars, the customers count tile. */
+  --tone-accent: #2563eb;
+  --tone-accent-to: #3b82f6;
+  --tone-track: #dce7fb;
+  --tone-lavender-bg: #e5e4ff;
+  --tone-lavender-ink: #5b57e8;
+
+  /* Subscription plan cards, from the first plan (light) to the last (dark). */
+  --plan-a-bg: linear-gradient(160deg, #f5f9ff 0%, #e6effc 100%);
+  --plan-a-border: #a9c6f5;
+  --plan-a-ink: #13203d;
+  --plan-a-muted: #3b4a66;
+  --plan-a-check: #2563eb;
+  --plan-a-btn: #2563eb;
+  --plan-a-btn-ink: #ffffff;
+  --plan-a-btn-border: transparent;
+  --plan-a-badge-bg: #dce8fb;
+  --plan-a-badge-ink: #2b59c3;
+  --plan-a-badge-border: transparent;
+
+  --plan-b-bg: linear-gradient(150deg, #2ba6f0 0%, #1e6fe0 55%, #1a56cf 100%);
+  --plan-b-border: transparent;
+  --plan-b-ink: #ffffff;
+  --plan-b-muted: rgb(255 255 255 / 0.88);
+  --plan-b-check: rgb(255 255 255 / 0.9);
+  --plan-b-btn: #ffffff;
+  --plan-b-btn-ink: #1d4ed8;
+  --plan-b-btn-border: transparent;
+  --plan-b-badge-bg: #a7f3d0;
+  --plan-b-badge-ink: #065f46;
+  --plan-b-badge-border: transparent;
+
+  --plan-c-bg: linear-gradient(160deg, #1c2c52 0%, #101c38 100%);
+  --plan-c-border: transparent;
+  --plan-c-ink: #ffffff;
+  --plan-c-muted: #d5deee;
+  --plan-c-check: #7fb2f7;
+  --plan-c-btn: rgb(255 255 255 / 0.08);
+  --plan-c-btn-ink: #ffffff;
+  --plan-c-btn-border: rgb(255 255 255 / 0.3);
+  --plan-c-badge-bg: transparent;
+  --plan-c-badge-ink: #ffffff;
+  --plan-c-badge-border: rgb(255 255 255 / 0.4);
+}
+
+[data-dash-theme='grey'] {
+  --primary: #3e4756;
+  --ring: #3e4756;
+  --dash-hero: linear-gradient(135deg, #2a313c 0%, #3a4250 50%, #2b323d 100%);
+  --dash-spark: #e2e8f0;
+  --dash-bar: linear-gradient(90deg, #3e4756 0%, #8c96a6 100%);
+  --dash-soft: #e5e8ed;
+  --dash-soft-ink: #2f3744;
+  --dash-line: #3e4756;
+  --dash-line-soft: #a3acba;
+  --dash-pill-bg: #3e4756;
+  --dash-pill-ink: #ffffff;
+
+  --tone-accent: #3e4756;
+  --tone-accent-to: #6b7686;
+  --tone-track: #e2e5ea;
+  --tone-lavender-bg: #e5e8ed;
+  --tone-lavender-ink: #3e4756;
+
+  --plan-a-bg: linear-gradient(160deg, #f8f9fa 0%, #eceef1 100%);
+  --plan-a-border: #c9ced6;
+  --plan-a-ink: #1f2530;
+  --plan-a-muted: #4a5260;
+  --plan-a-check: #3e4756;
+  --plan-a-btn: #3e4756;
+  --plan-a-badge-bg: #e2e5ea;
+  --plan-a-badge-ink: #3e4756;
+
+  --plan-b-bg: linear-gradient(150deg, #7c8696 0%, #566070 55%, #3e4756 100%);
+  --plan-b-btn-ink: #3e4756;
+  --plan-b-badge-bg: #e5e8ed;
+  --plan-b-badge-ink: #2f3744;
+
+  --plan-c-bg: linear-gradient(160deg, #2b313b 0%, #171b22 100%);
+  --plan-c-muted: #d7dbe1;
+  --plan-c-check: #a3acba;
+}
+
 :root {
   /* TUNishop brand (Figma): primary blue #1C77DC, auth side panel #8DACEF. */
   --brand-panel: oklch(0.75 0.1 265);

@@ -6,6 +6,7 @@ import {
   Package,
   ShoppingCart,
   TicketPercent,
+  UserCog,
   Truck,
   Users,
   Warehouse,
@@ -70,6 +71,12 @@ export const dashboardNav: DashboardNavItem[] = [
     label: 'Livraison',
     icon: Truck,
     permission: Permissions.DeliveryManage,
+  },
+  {
+    to: '/dashboard/team',
+    label: 'Équipe',
+    icon: UserCog,
+    permission: Permissions.MembersManage,
   },
   {
     to: '/dashboard/subscription',

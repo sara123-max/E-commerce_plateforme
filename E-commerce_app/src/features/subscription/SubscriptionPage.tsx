@@ -116,21 +116,6 @@ export function SubscriptionPage() {
         <FormAlert>{state.error.message}</FormAlert>
       ) : (
         <>
-          <CurrentCard
-            state={state.data}
-            canManage={canManage}
-            onRenew={() => setAction({ kind: 'renew' })}
-            onCancel={() => setAction({ kind: 'cancel' })}
-          />
-          {state.data.next ? <NextCard next={state.data.next} /> : null}
-          {state.data.pending ? (
-            <PendingCard
-              request={state.data.pending}
-              canManage={canManage}
-              onWithdraw={() => setAction({ kind: 'withdraw' })}
-            />
-          ) : null}
-
           <Card>
             <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
               <h2 className="text-lg font-semibold">Choisir une formule</h2>
@@ -154,7 +139,7 @@ export function SubscriptionPage() {
             ) : plans.isError ? (
               <FormAlert>{plans.error.message}</FormAlert>
             ) : (
-              <ul className="grid gap-4 md:grid-cols-3">
+              <ul className="grid gap-5 pt-1 md:grid-cols-3">
                 {plans.data.map((plan, index) => (
                   <PlanCard
                     key={plan.id}
@@ -175,7 +160,28 @@ export function SubscriptionPage() {
             )}
           </Card>
 
-          <HistoryCard />
+          {/* Below the plans: the history on the left, the current plan and
+              the requests on the right (stacked on small screens, the
+              current plan first). */}
+          <div className="grid items-stretch gap-6 xl:grid-cols-2">
+            <div className="space-y-6">
+              <CurrentCard
+                state={state.data}
+                canManage={canManage}
+                onRenew={() => setAction({ kind: 'renew' })}
+                onCancel={() => setAction({ kind: 'cancel' })}
+              />
+              {state.data.next ? <NextCard next={state.data.next} /> : null}
+              {state.data.pending ? (
+                <PendingCard
+                  request={state.data.pending}
+                  canManage={canManage}
+                  onWithdraw={() => setAction({ kind: 'withdraw' })}
+                />
+              ) : null}
+            </div>
+            <HistoryCard className="xl:order-first" />
+          </div>
         </>
       )}
 
@@ -268,7 +274,10 @@ function CurrentCard({
             </p>
             {left !== null ? (
               <p className="flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-600">
-                <Clock className="size-4 text-[#2563EB]" aria-hidden />
+                <Clock
+                  className="size-4 text-[var(--tone-accent)]"
+                  aria-hidden
+                />
                 {left === 0
                   ? 'Dernier jour'
                   : `${left} jour${left > 1 ? 's' : ''} restant${left > 1 ? 's' : ''}`}
@@ -343,7 +352,7 @@ function DotBadge({
 function Usage({ state }: { state: CurrentSubscription }) {
   const { usage } = state
   return (
-    <dl className="mt-5 grid gap-4 md:grid-cols-2">
+    <dl className="mt-5 grid gap-4">
       <UsageBox
         icon={Package}
         label="Produits"
@@ -380,7 +389,7 @@ function UsageBox({
       <dt className="flex items-center justify-between gap-3">
         <span className="flex items-center gap-3 font-semibold">
           <span className="flex size-9 items-center justify-center rounded-lg border border-slate-200 bg-white">
-            <Icon className="size-4 text-[#2563EB]" aria-hidden />
+            <Icon className="size-4 text-[var(--tone-accent)]" aria-hidden />
           </span>
           {label}
         </span>
@@ -405,7 +414,7 @@ function UsageBox({
             <span
               className={cn(
                 'text-sm font-medium',
-                full ? 'text-[#C4261A]' : 'text-[#2563EB]'
+                full ? 'text-[#C4261A]' : 'text-[var(--tone-accent)]'
               )}
             >
               {full
@@ -416,7 +425,7 @@ function UsageBox({
         </div>
         {limit !== null ? (
           <div
-            className="mt-4 h-2 overflow-hidden rounded-full bg-[#DCE7FB]"
+            className="mt-4 h-2 overflow-hidden rounded-full bg-[var(--tone-track)]"
             role="progressbar"
             aria-label={`${label} utilisés`}
             aria-valuemin={0}
@@ -428,7 +437,7 @@ function UsageBox({
                 'h-full rounded-full',
                 full
                   ? 'bg-[#EF3826]'
-                  : 'bg-gradient-to-r from-[#2563EB] to-[#3B82F6]'
+                  : 'bg-gradient-to-r from-[var(--tone-accent)] to-[var(--tone-accent-to)]'
               )}
               style={{ width: `${percent}%` }}
             />
@@ -474,8 +483,8 @@ function PendingCard({
 }) {
   return (
     <Card className="border-l-4 border-l-amber-400">
-      <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="space-y-1">
+      <div className="flex items-start justify-between gap-4">
+        <div className="min-w-0 space-y-1">
           <div className="flex flex-wrap items-center gap-2">
             <h2 className="text-lg font-semibold">Demande en attente</h2>
             <StatusPill tone="warning">En attente de paiement</StatusPill>
@@ -494,7 +503,12 @@ function PendingCard({
           ) : null}
         </div>
         {canManage ? (
-          <Button variant="outline" onClick={onWithdraw}>
+          <Button
+            variant="outline"
+            size="sm"
+            className="shrink-0"
+            onClick={onWithdraw}
+          >
             Annuler la demande
           </Button>
         ) : null}
@@ -519,32 +533,13 @@ function PendingCard({
 }
 
 /**
- * Plan colours, from the lightest to the darkest (palette: Lavender, Jordy Blue, YInMn Blue), in the plans' order.
- * Text colours keep a readable contrast on each background.
+ * Plan card looks, in the plans' order: light, bright gradient (recommended), dark. The colours are CSS variables
+ * (index.css, "--plan-a/b/c-…") that follow the dashboard theme: blue by default, grey (D54).
  */
-const planThemes = [
-  {
-    card: 'bg-[#D9E1F1] text-[#192338]',
-    muted: 'text-[#31487A]',
-    icon: 'text-[#31487A]',
-    button: 'bg-[#31487A] text-white hover:bg-[#1E2E4F]',
-    badge: 'bg-white/70 text-[#1E2E4F]',
-  },
-  {
-    card: 'bg-[#8FB3E2] text-[#192338]',
-    muted: 'text-[#1E2E4F]',
-    icon: 'text-[#1E2E4F]',
-    button: 'bg-[#1E2E4F] text-white hover:bg-[#192338]',
-    badge: 'bg-white/70 text-[#1E2E4F]',
-  },
-  {
-    // Soft grey instead of pure white on the dark card (easier on the eyes).
-    card: 'bg-[#31487A] text-[#CDD3DD]',
-    muted: 'text-[#AEB7C6]',
-    icon: 'text-[#8FB3E2]',
-    button: 'bg-[#CDD3DD] text-[#31487A] hover:bg-[#BCC4D1]',
-    badge: 'bg-white/15 text-[#CDD3DD]',
-  },
+const planTiers = [
+  { key: 'a', label: 'Idéal pour débuter' },
+  { key: 'b', label: 'Recommandé' },
+  { key: 'c', label: null },
 ] as const
 
 function PlanCard({
@@ -562,47 +557,76 @@ function PlanCard({
   disabled: boolean
   onChoose: () => void
 }) {
-  const theme = planThemes[Math.min(index, planThemes.length - 1)]
+  const tier = planTiers[Math.min(index, planTiers.length - 1)]
+  const v = (name: string) => `var(--plan-${tier.key}-${name})`
+  const label = current ? 'Formule actuelle' : tier.label
   return (
     <li
+      data-plan-tier={tier.key}
       className={cn(
-        'flex flex-col rounded-2xl p-5 shadow-sm',
-        theme.card,
-        current && 'ring-4 ring-[#31487A]/30'
+        'flex flex-col rounded-2xl border p-6 shadow-sm',
+        tier.key === 'b' && 'shadow-xl shadow-slate-900/15 md:-translate-y-1'
       )}
+      style={{
+        backgroundImage: v('bg'),
+        borderColor: v('border'),
+        color: v('ink'),
+      }}
     >
       <div className="flex items-center justify-between gap-2">
-        <h3 className="text-lg font-semibold">{plan.name}</h3>
-        {current ? (
+        <h3 className="text-xl font-semibold">{plan.name}</h3>
+        {label ? (
           <span
-            className={cn(
-              'rounded-full px-2.5 py-1 text-xs font-semibold',
-              theme.badge
-            )}
+            className="inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold whitespace-nowrap"
+            style={{
+              backgroundColor: v('badge-bg'),
+              color: v('badge-ink'),
+              borderColor: v('badge-border'),
+            }}
           >
-            Formule actuelle
+            {current ? <Check className="size-3.5" aria-hidden /> : null}
+            {label}
           </span>
         ) : null}
       </div>
-      <p className="mt-3 text-2xl font-bold tabular-nums">
+      <p className="mt-4 text-3xl font-bold tracking-tight tabular-nums">
         {formatPrice(planPrice(plan, period))}
-        <span className={cn('text-sm font-normal', theme.muted)}>
-          {period === 'Monthly' ? ' / mois' : ' / an'}
+        <span
+          className="ml-1 text-base font-normal"
+          style={{ color: v('muted') }}
+        >
+          {period === 'Monthly' ? '/ mois' : '/ an'}
         </span>
       </p>
-      <ul className={cn('mt-4 flex-1 space-y-2 text-sm', theme.muted)}>
-        <li className="flex items-center gap-2">
-          <Check className={cn('size-4', theme.icon)} aria-hidden />
+      <ul
+        className="mt-5 flex-1 space-y-3 text-sm"
+        style={{ color: v('muted') }}
+      >
+        <li className="flex items-center gap-2.5">
+          <Check
+            className="size-4 shrink-0"
+            style={{ color: v('check') }}
+            aria-hidden
+          />
           {productLimitLabel(plan.maxProducts)}
         </li>
-        <li className="flex items-center gap-2">
-          <Check className={cn('size-4', theme.icon)} aria-hidden />
+        <li className="flex items-center gap-2.5">
+          <Check
+            className="size-4 shrink-0"
+            style={{ color: v('check') }}
+            aria-hidden
+          />
           {userLimitLabel(plan.maxUsers)}
         </li>
       </ul>
       <Button
         size="lg"
-        className={cn('mt-5 border-0', theme.button)}
+        className="mt-8 border font-semibold shadow-none hover:opacity-90"
+        style={{
+          backgroundColor: v('btn'),
+          color: v('btn-ink'),
+          borderColor: v('btn-border'),
+        }}
         disabled={disabled}
         onClick={onChoose}
         aria-label={`Choisir la formule ${plan.name}`}
@@ -647,10 +671,10 @@ function PeriodSwitch({
   )
 }
 
-function HistoryCard() {
+function HistoryCard({ className }: { className?: string }) {
   const history = useSubscriptionHistory()
   return (
-    <Card>
+    <Card className={className}>
       <h2 className="mb-4 text-lg font-semibold">Historique</h2>
       {history.isPending ? (
         <Loading>Chargement de l'historique…</Loading>
@@ -671,7 +695,10 @@ function HistoryCard() {
                 <th scope="col" className="py-2 pr-4 font-medium">
                   Période
                 </th>
-                <th scope="col" className="py-2 pr-4 text-right font-medium">
+                <th
+                  scope="col"
+                  className="py-2 pr-4 text-right font-medium whitespace-nowrap"
+                >
                   Montant payé
                 </th>
               </tr>

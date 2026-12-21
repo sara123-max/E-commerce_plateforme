@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useNavigate } from 'react-router'
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import {
@@ -8,27 +8,42 @@ import {
   PanelLeftOpen,
   Power,
   ShieldAlert,
+  Store,
   X,
 } from 'lucide-react'
 import { useSession } from '@/features/auth/session/use-session'
 import { useSignOut } from '@/features/auth/session/use-sign-out'
-import { roleLabels } from '@/features/auth/api/types'
 import { cn } from '@/lib/utils'
 import { useStockSummary } from '@/features/catalogue/stock/stock-api'
 import { NotificationBell } from '@/features/notifications/NotificationBell'
 import { ShopAccessBanner } from '@/features/subscription/ShopAccessBanner'
 import { dashboardNav } from './dashboard-nav'
 import { refreshSession } from '@/features/auth/session/session'
+import { storefrontUrl } from '@/lib/shop-host'
+import { ShopSwitcher } from './ShopSwitcher'
+import { ThemePicker } from './ThemePicker'
+import { useDashboardTheme } from './dashboard-theme'
 
 /**
  * Merchant back-office layout (Figma "Admin" screens): white sidebar with icons on the left,
  * white top bar, light grey page background, content in white rounded cards.
  * Desktop: the sidebar can be reduced to its icons. Phone: it opens as a side panel.
+ * Colours follow the theme chosen in the top bar (blue by default, or grey: D54).
  */
 export function DashboardLayout() {
   const session = useSession()
   const [collapsed, setCollapsed] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [theme, setTheme] = useDashboardTheme()
+
+  // Also on <html>: menus and dialogs open in portals outside this layout, and must get the theme's colours.
+  useEffect(() => {
+    const root = document.documentElement
+    root.dataset.dashTheme = theme
+    return () => {
+      delete root.dataset.dashTheme
+    }
+  }, [theme])
 
   if (session.status !== 'authenticated' || !session.session.store) {
     return null // RequireAuth guarantees it; kept for type safety.
@@ -40,7 +55,7 @@ export function DashboardLayout() {
   )
 
   return (
-    <div className="flex min-h-screen bg-[#F5F6FA]">
+    <div data-dash-theme={theme} className="flex min-h-screen bg-[#F5F6FA]">
       <aside
         className={cn(
           'sticky top-0 hidden h-screen shrink-0 flex-col border-r bg-white transition-[width] duration-200 md:flex',
@@ -56,8 +71,9 @@ export function DashboardLayout() {
           {collapsed ? null : (
             <Link
               to="/dashboard"
-              className="text-primary min-w-0 flex-1 truncate text-xl font-bold tracking-tight"
+              className="text-primary flex min-w-0 flex-1 items-center gap-2 truncate text-xl font-bold tracking-tight"
             >
+              <Store className="size-5 shrink-0" aria-hidden />
               TUNishop
             </Link>
           )}
@@ -97,26 +113,26 @@ export function DashboardLayout() {
             open={mobileOpen}
             onOpenChange={setMobileOpen}
           />
-          <div className="min-w-0">
+          <div className="min-w-0 md:hidden">
             <p className="truncate leading-tight font-semibold">{store.name}</p>
             <p className="text-muted-foreground truncate text-xs">
               {store.subdomain}.tunishop.com
             </p>
           </div>
-          <div className="ml-auto flex items-center gap-3">
+          <div className="ml-auto flex items-center gap-2 sm:gap-3">
             <NotificationBell />
-            <span
-              aria-hidden
-              className="bg-primary/10 text-primary flex size-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold"
+            <a
+              href={storefrontUrl(store.subdomain)}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir ma boutique en ligne (nouvel onglet)"
+              title="Voir ma boutique en ligne"
+              className="text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:ring-ring/50 rounded-lg p-2 outline-none focus-visible:ring-3"
             >
-              {initials(user.fullName)}
-            </span>
-            <div className="hidden text-sm leading-tight sm:block">
-              <p className="font-semibold">{user.fullName}</p>
-              <p className="text-muted-foreground text-xs">
-                {store.role ? roleLabels[store.role] : 'Support plateforme'}
-              </p>
-            </div>
+              <Store className="size-5" aria-hidden />
+            </a>
+            <ThemePicker theme={theme} onChange={setTheme} />
+            <ShopSwitcher user={user} store={store} />
           </div>
         </header>
 
@@ -174,8 +190,8 @@ function SidebarContent({
                     className={cn(
                       'rounded-full text-xs font-semibold tabular-nums',
                       collapsed
-                        ? 'absolute top-1 right-4 size-2.5 overflow-hidden bg-[#F28B82] text-[0px]'
-                        : 'ml-auto bg-[#FDE2E0] px-2 py-0.5 text-[#B42318]'
+                        ? 'absolute top-1 right-4 size-2.5 overflow-hidden bg-[#EF3826] text-[0px]'
+                        : 'flex h-5 min-w-5 items-center justify-center bg-[#EF3826] px-1.5 text-[11px] leading-none font-bold text-white'
                     )}
                   >
                     <span className="sr-only">, </span>
@@ -255,13 +271,6 @@ function MobileNav({
       </DialogPrimitive.Portal>
     </DialogPrimitive.Root>
   )
-}
-
-function initials(fullName: string) {
-  const parts = fullName.trim().split(/\s+/).filter(Boolean)
-  const letters =
-    parts.length > 1 ? parts[0][0] + parts[parts.length - 1][0] : parts[0]?.[0]
-  return (letters ?? '?').toUpperCase()
 }
 
 /**

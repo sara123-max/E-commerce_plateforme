@@ -144,7 +144,7 @@ function Analytics() {
                 className={cn(
                   'focus-visible:ring-ring/50 rounded-md px-3 py-1.5 text-sm outline-none focus-visible:ring-3',
                   preset === key
-                    ? 'bg-white font-semibold text-[#192338] shadow-sm'
+                    ? 'bg-[var(--dash-pill-bg)] font-semibold text-[var(--dash-pill-ink)] shadow-sm'
                     : 'font-medium text-slate-600 hover:text-slate-900'
                 )}
               >
@@ -276,7 +276,7 @@ function Analytics() {
                 className={cn(
                   'focus-visible:ring-ring/50 rounded-md px-3 py-1.5 text-sm outline-none focus-visible:ring-3',
                   scale === key
-                    ? 'bg-white font-semibold text-[#192338] shadow-sm'
+                    ? 'bg-[var(--dash-pill-bg)] font-semibold text-[var(--dash-pill-ink)] shadow-sm'
                     : 'font-medium text-slate-600 hover:text-slate-900'
                 )}
               >

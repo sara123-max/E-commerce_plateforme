@@ -383,6 +383,17 @@ public class MerchantOrdersApiTests : OrderApiTestBase
             c => c.AuthorName.ShouldNotBeNullOrWhiteSpace());
         (await MerchantOrderAsync(shop.Token, order.Number)).CommentCount.ShouldBe(1);
 
+        // Written in the shop's audit log, with its author and the order.
+        await using (var db = CreateContext(shop.StoreId))
+        {
+            var line = await db.AuditLogs.SingleAsync(a => a.Action == CleanArchitecture.Domain.Constants.AuditActions.OrderCommentAdded);
+            line.StoreId.ShouldBe(shop.StoreId);
+            line.EntityType.ShouldBe("Order");
+            line.EntityId.ShouldBe(order.Number.ToString(System.Globalization.CultureInfo.InvariantCulture));
+            line.UserId.ShouldNotBeNullOrWhiteSpace();
+            line.NewValues.ShouldNotBeNull().ShouldContain("17 h");
+        }
+
         var mine = await ShopAsync(HttpMethod.Get, "fashion", $"/account/orders/{order.Number}", token: customer.Token);
         mine.StatusCode.ShouldBe(HttpStatusCode.OK);
         (await mine.Content.ReadAsStringAsync()).ShouldNotContain("rappelé");

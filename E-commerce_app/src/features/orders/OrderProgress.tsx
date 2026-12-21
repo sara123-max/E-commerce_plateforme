@@ -19,7 +19,8 @@ export function OrderProgress({ order }: { order: MerchantOrder }) {
       : null
 
   return (
-    <div className="overflow-x-auto pb-1">
+    // Padding: room for the halo of the current step (the scroll box would cut it).
+    <div className="overflow-x-auto p-1.5">
       <ol
         aria-label="Avancement de la commande"
         className="flex min-w-max items-center"
@@ -30,7 +31,7 @@ export function OrderProgress({ order }: { order: MerchantOrder }) {
           return (
             <Fragment key={step}>
               {index > 0 ? (
-                <li aria-hidden className="mx-0.5 flex items-center">
+                <li aria-hidden className="mx-1.5 flex items-center">
                   <span
                     className="block size-2 rounded-full"
                     style={{

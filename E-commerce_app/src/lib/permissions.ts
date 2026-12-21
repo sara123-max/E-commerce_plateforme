@@ -26,6 +26,8 @@ export const Permissions = {
   SubscriptionManage: 'subscription.manage',
   /** The shop's audit log (D49). */
   AuditRead: 'audit.read',
+  /** The team: invitations, disabling and removing members (Owner, Administrator; D52). */
+  MembersManage: 'members.manage',
 } as const
 
 export type Permission = (typeof Permissions)[keyof typeof Permissions]

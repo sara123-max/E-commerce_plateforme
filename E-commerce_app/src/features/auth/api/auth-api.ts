@@ -3,6 +3,7 @@ import type {
   AuthSession,
   CodeResent,
   ForgotPasswordResponse,
+  Membership,
   RegistrationStarted,
   RegistrationVerified,
 } from './types'
@@ -56,6 +57,16 @@ export const authApi = {
     apiClient.post<AuthSession>('/auth/refresh', undefined, noRefresh),
 
   logout: () => apiClient.post<void>('/auth/logout', undefined, noRefresh),
+
+  /** Every shop of the signed-in staff account. */
+  memberships: () => apiClient.get<Membership[]>('/account/memberships'),
+
+  /**
+   * Opens another shop of the account (D52): the server checks the active membership, rotates the refresh cookie
+   * into that shop and returns the new session.
+   */
+  switchStore: (storeId: number) =>
+    apiClient.post<AuthSession>('/auth/switch-store', { storeId }),
 
   forgotPassword: (identifier: string) =>
     apiClient.post<ForgotPasswordResponse>(

@@ -8,6 +8,8 @@ import { GuestOnly, RequireAuth } from '@/features/auth/routes/guards'
 import { LoginPage } from '@/features/auth/pages/LoginPage'
 import { ForgotPasswordPage } from '@/features/auth/pages/ForgotPasswordPage'
 import { ResetPasswordPage } from '@/features/auth/pages/ResetPasswordPage'
+import { AcceptInvitationPage } from '@/features/auth/pages/AcceptInvitationPage'
+import { TeamPage } from '@/features/team/TeamPage'
 import { RegistrationFlowRoute } from '@/features/auth/register/RegistrationFlowRoute'
 import { RegisterAccountPage } from '@/features/auth/register/RegisterAccountPage'
 import { RegisterVerifyPage } from '@/features/auth/register/RegisterVerifyPage'
@@ -40,7 +42,7 @@ import { AuditLogPage } from '@/features/audit/AuditLogPage'
  * Application routes.
  * - public platform pages (PlatformLayout)
  * - authentication pages (AuthLayout): only for visitors who are not signed in,
- *   except /reset-password, opened from an email link (it never needs a session)
+ *   except /reset-password and /invitation, opened from an email / SMS link (they never need a session)
  * - /dashboard/*  merchant back-office (signed in, with a shop)
  * - /admin/*      platform Super Admin
  * - storefront    resolved from the shop subdomain (later phases)
@@ -68,6 +70,8 @@ export const routes: RouteObject[] = [
         ],
       },
       { path: 'reset-password', element: <ResetPasswordPage /> },
+      // Staff invitation link (D52): also for a person already signed in (to another shop).
+      { path: 'invitation', element: <AcceptInvitationPage /> },
     ],
   },
   {
@@ -85,6 +89,7 @@ export const routes: RouteObject[] = [
           { path: 'coupons', element: <CouponsPage /> },
           { path: 'subscription', element: <SubscriptionPage /> },
           { path: 'audit', element: <AuditLogPage /> },
+          { path: 'team', element: <TeamPage /> },
           { path: 'products', element: <ProductsPage /> },
           { path: 'products/new', element: <ProductFormPage /> },
           { path: 'products/:productId', element: <ProductFormPage /> },

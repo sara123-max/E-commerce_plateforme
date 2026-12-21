@@ -24,7 +24,10 @@ export function OrderStatusPill({
   size?: keyof typeof sizes
   /** A step not reached yet (progress view): drawn in grey. */
   muted?: boolean
-  /** The order's current step (progress view): stronger border. */
+  /**
+   * The order's current step (progress view): same shape, with a 2 px border in the status colour, then a thin
+   * white gap and a soft halo of the same colour around it.
+   */
   current?: boolean
   className?: string
 }) {
@@ -39,11 +42,14 @@ export function OrderStatusPill({
         backgroundColor: colors.background,
         borderColor: current ? colors.text : colors.border,
         color: colors.text,
-        boxShadow: current ? `0 0 0 1px ${colors.text}` : undefined,
+        boxShadow: current
+          ? `0 0 0 2px #FFFFFF, 0 0 0 5px ${colors.text}40`
+          : undefined,
       }}
       className={cn(
         'inline-flex shrink-0 items-center font-semibold whitespace-nowrap',
         sizes[size].box,
+        current && 'border-2 px-3',
         className
       )}
     >

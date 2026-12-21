@@ -99,8 +99,14 @@ export function SalesChart({
       >
         <defs>
           <linearGradient id={gradientId} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#31487A" stopOpacity="0.28" />
-            <stop offset="100%" stopColor="#31487A" stopOpacity="0" />
+            <stop
+              offset="0%"
+              style={{ stopColor: 'var(--dash-line)', stopOpacity: 0.28 }}
+            />
+            <stop
+              offset="100%"
+              style={{ stopColor: 'var(--dash-line)', stopOpacity: 0 }}
+            />
           </linearGradient>
         </defs>
         {ticks.map((tick) => (
@@ -140,7 +146,7 @@ export function SalesChart({
           <path
             d={line}
             fill="none"
-            stroke="#31487A"
+            style={{ stroke: 'var(--dash-line)' }}
             strokeWidth={2.5}
             strokeLinejoin="round"
             strokeLinecap="round"
@@ -153,7 +159,7 @@ export function SalesChart({
               x2={x(hover)}
               y1={PAD.top}
               y2={PAD.top + innerHeight}
-              stroke="#8FB3E2"
+              style={{ stroke: 'var(--dash-line-soft)' }}
               strokeDasharray="4 4"
             />
             <circle
@@ -161,7 +167,7 @@ export function SalesChart({
               cy={y(hovered.revenue)}
               r={5}
               fill="white"
-              stroke="#31487A"
+              style={{ stroke: 'var(--dash-line)' }}
               strokeWidth={2.5}
             />
           </g>

@@ -65,3 +65,14 @@ export function storefrontApiBaseUrl(
   url.hostname = `${shop}.${url.hostname}`
   return url.href.replace(/\/+$/, '')
 }
+
+/**
+ * Public address of a shop's storefront, from the platform's own address: the dashboard runs on the root domain
+ * ("localhost:5173", "tunishop.com"), the shop on "<subdomain>.<root>" ("fashion.localhost:5173").
+ */
+export function storefrontUrl(
+  subdomain: string,
+  location: Pick<Location, 'protocol' | 'host'> = window.location
+): string {
+  return `${location.protocol}//${subdomain}.${location.host}/`
+}

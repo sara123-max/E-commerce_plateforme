@@ -53,6 +53,9 @@ public static class AuditActions
     // Orders (Phase 5)
     public const string OrderStatusChanged = "Order.StatusChanged";
 
+    /// <summary>A member of the staff wrote an internal comment on an order (US-023).</summary>
+    public const string OrderCommentAdded = "Order.CommentAdded";
+
     // Customers (Phase 5, D33)
     public const string CustomerRenamed = "Customer.Renamed";
     public const string CustomerBlocked = "Customer.Blocked";

@@ -94,7 +94,7 @@ export function CustomersPage() {
           label="Total clients"
           value={all.data?.total}
           icon={<Users className="size-6" aria-hidden />}
-          className="bg-[#E5E4FF] text-[#5B57E8]"
+          className="bg-[var(--tone-lavender-bg)] text-[var(--tone-lavender-ink)]"
         />
         <KpiCard
           label="Clients bloqués"

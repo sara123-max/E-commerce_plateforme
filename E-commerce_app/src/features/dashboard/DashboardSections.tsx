@@ -85,7 +85,7 @@ export function Empty({
 }) {
   return (
     <div className="flex flex-col items-center gap-3 py-10 text-center">
-      <span className="flex size-12 items-center justify-center rounded-2xl bg-[#D9E1F1] text-[#31487A]">
+      <span className="flex size-12 items-center justify-center rounded-2xl bg-[var(--dash-soft)] text-[var(--dash-soft-ink)]">
         <Icon className="size-6" aria-hidden />
       </span>
       <p className="text-muted-foreground max-w-sm text-sm">{children}</p>
@@ -94,11 +94,21 @@ export function Empty({
 }
 
 /** "+12 %" in green, "−5 %" in red, "—" without a base. */
-export function ChangeBadge({ change }: { change: number | null }) {
+export function ChangeBadge({
+  change,
+  onDark = false,
+}: {
+  change: number | null
+  /** On the dark "today" header: translucent colours. */
+  onDark?: boolean
+}) {
   if (change === null) {
     return (
       <span
-        className="inline-flex items-center rounded-md bg-slate-100 px-1.5 py-0.5 text-xs font-semibold text-slate-500"
+        className={cn(
+          'inline-flex items-center rounded-md px-1.5 py-0.5 text-xs font-semibold',
+          onDark ? 'bg-white/10 text-white/70' : 'bg-slate-100 text-slate-500'
+        )}
         title="Pas de valeur sur la période précédente"
       >
         —
@@ -112,9 +122,17 @@ export function ChangeBadge({ change }: { change: number | null }) {
     <span
       className={cn(
         'inline-flex shrink-0 items-center gap-0.5 rounded-md px-1.5 py-0.5 text-xs font-semibold whitespace-nowrap tabular-nums',
-        up && 'bg-emerald-50 text-emerald-700',
-        down && 'bg-rose-50 text-rose-700',
-        !up && !down && 'bg-slate-100 text-slate-600'
+        up &&
+          (onDark
+            ? 'bg-emerald-400/15 text-emerald-300'
+            : 'bg-emerald-50 text-emerald-700'),
+        down &&
+          (onDark
+            ? 'bg-rose-400/15 text-rose-300'
+            : 'bg-rose-50 text-rose-700'),
+        !up &&
+          !down &&
+          (onDark ? 'bg-white/10 text-white/70' : 'bg-slate-100 text-slate-600')
       )}
     >
       <Icon className="size-3" aria-hidden />
@@ -123,7 +141,7 @@ export function ChangeBadge({ change }: { change: number | null }) {
   )
 }
 
-/** The soft light grey "right now" header, lit softly on both sides: visitors now, today's visits, orders and ordered amount vs yesterday. */
+/** The dark "right now" header, in the dashboard theme's colour (D54): visitors now, today's visits, orders and ordered amount vs yesterday. */
 export function TodayHeader({
   today,
   pending,
@@ -136,18 +154,19 @@ export function TodayHeader({
   return (
     <section
       aria-label="Aujourd'hui"
-      className="rounded-2xl border border-slate-200/80 bg-[linear-gradient(90deg,#F3F5F7_0%,#E6EAEE_16%,#E2E6EB_50%,#E6EAEE_84%,#F3F5F7_100%)] p-5 text-[#1E2E4F] shadow-[inset_0_1px_0_rgba(255,255,255,0.9)] shadow-sm md:p-6"
+      className="rounded-2xl p-5 text-white shadow-lg shadow-slate-900/10 md:p-6"
+      style={{ backgroundImage: 'var(--dash-hero)' }}
     >
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 text-base font-semibold text-[#192338]">
+        <h2 className="flex items-center gap-2 text-base font-semibold text-white">
           <span className="relative flex size-2.5">
-            <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#31487A] opacity-50" />
-            <span className="relative inline-flex size-2.5 rounded-full bg-[#31487A]" />
+            <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400 opacity-60" />
+            <span className="relative inline-flex size-2.5 rounded-full bg-emerald-400" />
           </span>
           Aujourd'hui en direct
         </h2>
         {today ? (
-          <p className="rounded-lg border border-white/60 bg-white/40 px-3 py-1 text-xs text-[#1E2E4F]">
+          <p className="rounded-lg border border-white/15 bg-white/10 px-3 py-1 text-xs text-white/80">
             Mis à jour à {timeFormatter.format(new Date(today.measuredAt))}
           </p>
         ) : null}
@@ -168,7 +187,8 @@ export function TodayHeader({
             label="Visiteurs en ce moment"
             value={today.visitorsNow.toLocaleString('fr-FR')}
             badge={
-              <span className="rounded-full border border-[#31487A]/25 bg-white/50 px-2 py-0.5 text-[11px] font-semibold text-[#1E2E4F]">
+              <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-400/15 px-2 py-0.5 text-[11px] font-semibold whitespace-nowrap text-emerald-300">
+                <span className="size-1.5 rounded-full bg-emerald-400" />
                 EN DIRECT
               </span>
             }
@@ -180,6 +200,7 @@ export function TodayHeader({
             value={today.visits.toLocaleString('fr-FR')}
             badge={
               <ChangeBadge
+                onDark
                 change={percentChange(today.visits, today.visitsYesterday)}
               />
             }
@@ -196,6 +217,7 @@ export function TodayHeader({
             value={today.orders.toLocaleString('fr-FR')}
             badge={
               <ChangeBadge
+                onDark
                 change={percentChange(today.orders, today.ordersYesterday)}
               />
             }
@@ -212,6 +234,7 @@ export function TodayHeader({
             value={formatPrice(today.orderedAmount)}
             badge={
               <ChangeBadge
+                onDark
                 change={percentChange(
                   today.orderedAmount,
                   today.orderedAmountYesterday
@@ -246,27 +269,27 @@ function LiveTile({
   graphic: ReactNode
 }) {
   return (
-    <div className="rounded-xl border border-white/80 bg-white/50 p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)]">
-      <dt className="flex items-start justify-between gap-2 text-xs font-medium tracking-wide text-[#31487A] uppercase">
+    <div className="rounded-xl border border-white/15 bg-white/[0.07] p-4 backdrop-blur-sm">
+      <dt className="flex items-start justify-between gap-2 text-xs font-medium tracking-wide text-white/75 uppercase">
         {label}
         {badge}
       </dt>
       <dd>
         <div className="mt-2 flex flex-wrap items-end justify-between gap-x-3 gap-y-2">
-          <p className="text-[1.75rem] leading-none font-bold whitespace-nowrap text-[#192338] tabular-nums">
+          <p className="text-[1.75rem] leading-none font-bold whitespace-nowrap text-white tabular-nums">
             {value}
           </p>
           {graphic}
         </div>
-        <p className="mt-2 text-xs text-[#31487A]">{caption}</p>
+        <p className="mt-2 text-xs text-white/65">{caption}</p>
       </dd>
     </div>
   )
 }
 
 /**
- * Small decorative curve showing the DIRECTION against yesterday: rising teal when it went up, falling red when it
- * went down, flat grey when equal. Its shape is an icon, not real hour-by-hour data (the figures are in the tile).
+ * Small decorative curve showing the DIRECTION against yesterday: rising in the theme's light colour when it went
+ * up, falling red when it went down, flat grey when equal. Its shape is an icon, not real hour-by-hour data (the figures are in the tile).
  */
 function TrendLine({
   current,
@@ -278,10 +301,10 @@ function TrendLine({
   const direction =
     current > previous ? 'up' : current < previous ? 'down' : 'flat'
   const id = useId()
-  const style = {
-    up: { stroke: '#0D9488', fill: '#14B8A6', end: '#0F766E' },
-    down: { stroke: '#DC2626', fill: '#EF4444', end: '#B91C1C' },
-    flat: { stroke: '#64748B', fill: '#64748B', end: '#475569' },
+  const color = {
+    up: 'var(--dash-spark)',
+    down: '#FCA5A5',
+    flat: '#CBD5E1',
   }[direction]
   const points = {
     up: 'M0 32 L14 27 L28 29 L42 20 L56 23 L70 12 L84 15 L96 6',
@@ -299,19 +322,19 @@ function TrendLine({
     >
       <defs>
         <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor={style.fill} stopOpacity="0.35" />
-          <stop offset="100%" stopColor={style.fill} stopOpacity="0" />
+          <stop offset="0%" style={{ stopColor: color, stopOpacity: 0.35 }} />
+          <stop offset="100%" style={{ stopColor: color, stopOpacity: 0 }} />
         </linearGradient>
       </defs>
       <path d={`${points} L96 40 L0 40 Z`} fill={`url(#${id})`} />
       <path
         d={points}
-        stroke={style.stroke}
+        style={{ stroke: color }}
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      <circle cx="96" cy={endY} r="2.5" fill={style.end} />
+      <circle cx="96" cy={endY} r="2.5" style={{ fill: color }} />
     </svg>
   )
 }
@@ -319,17 +342,20 @@ function TrendLine({
 /** Small decorative bars for the live visitors tile (an icon, not data). */
 function LiveBars() {
   const bars = [
-    'h-3 bg-[#31487A]/35',
-    'h-5 bg-[#31487A]/45',
-    'h-4 bg-[#31487A]/55',
-    'h-7 bg-[#31487A]/70',
-    'h-6 bg-[#31487A]/80',
-    'h-8 bg-[#1E2E4F]',
+    'h-3 opacity-35',
+    'h-5 opacity-45',
+    'h-4 opacity-55',
+    'h-7 opacity-70',
+    'h-6 opacity-80',
+    'h-8',
   ]
   return (
     <span aria-hidden className="flex h-9 shrink-0 items-end gap-1 pb-0.5">
       {bars.map((bar, index) => (
-        <span key={index} className={cn('w-1.5 rounded-t', bar)} />
+        <span
+          key={index}
+          className={cn('w-1.5 rounded-t bg-[var(--dash-spark)]', bar)}
+        />
       ))}
     </span>
   )
@@ -410,14 +436,6 @@ export function KpiCards({
   )
 }
 
-const barColors = [
-  'from-[#31487A] to-[#1E2E4F]',
-  'from-[#31487A]/90 to-[#31487A]',
-  'from-[#8FB3E2] to-[#31487A]',
-  'from-[#8FB3E2] to-[#5F86C0]',
-  'from-[#D9E1F1] to-[#8FB3E2]',
-]
-
 export function MostViewedList({ data }: { data: MostViewedProducts }) {
   if (data.products.length === 0) {
     return (
@@ -441,7 +459,7 @@ export function MostViewedList({ data }: { data: MostViewedProducts }) {
                 {product.name}
               </Link>
               {index === 0 ? (
-                <span className="inline-flex shrink-0 items-center gap-1 rounded bg-[#D9E1F1] px-1.5 py-0.5 text-[10px] font-semibold text-[#1E2E4F]">
+                <span className="inline-flex shrink-0 items-center gap-1 rounded bg-[var(--dash-soft)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--dash-soft-ink)]">
                   <Star className="size-3" aria-hidden />
                   Le plus vu
                 </span>
@@ -457,13 +475,13 @@ export function MostViewedList({ data }: { data: MostViewedProducts }) {
               </span>
             </span>
           </div>
-          <div className="h-3 overflow-hidden rounded-md bg-slate-100">
+          <div className="h-2.5 overflow-hidden rounded-full bg-slate-100">
             <div
-              className={cn(
-                'h-full rounded-md bg-gradient-to-r',
-                barColors[index] ?? barColors[barColors.length - 1]
-              )}
-              style={{ width: `${Math.max(6, (product.views / max) * 100)}%` }}
+              className="h-full rounded-full"
+              style={{
+                width: `${Math.max(6, (product.views / max) * 100)}%`,
+                backgroundImage: 'var(--dash-bar)',
+              }}
             />
           </div>
         </li>
@@ -531,7 +549,7 @@ export function LoyalCustomersTable({
                 <div className="flex items-center gap-2.5">
                   <span
                     aria-hidden
-                    className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#D9E1F1] text-xs font-semibold text-[#31487A]"
+                    className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[var(--dash-soft)] text-xs font-semibold text-[var(--dash-soft-ink)]"
                   >
                     {initials(customer.fullName)}
                   </span>
@@ -576,6 +594,7 @@ export function TopProductsList({ products }: { products: TopProduct[] }) {
       </Empty>
     )
   }
+  const max = Math.max(...products.map((p) => p.quantitySold), 1)
   return (
     <ol className="divide-y divide-slate-100">
       {products.map((product, index) => (
@@ -583,7 +602,14 @@ export function TopProductsList({ products }: { products: TopProduct[] }) {
           key={product.productId ?? product.sku}
           className="flex items-center gap-3 py-3 text-sm"
         >
-          <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-[#D9E1F1] text-xs font-bold text-[#31487A]">
+          <span
+            className={cn(
+              'flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-bold',
+              index < 3
+                ? 'bg-primary text-primary-foreground'
+                : 'bg-[var(--dash-soft)] text-[var(--dash-soft-ink)]'
+            )}
+          >
             {index + 1}
           </span>
           <div className="min-w-0 flex-1">
@@ -603,6 +629,15 @@ export function TopProductsList({ products }: { products: TopProduct[] }) {
               </p>
             )}
             <p className="text-xs text-slate-400">{product.sku}</p>
+            <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-slate-100">
+              <div
+                className="h-full rounded-full"
+                style={{
+                  width: `${Math.max(6, (product.quantitySold / max) * 100)}%`,
+                  backgroundImage: 'var(--dash-bar)',
+                }}
+              />
+            </div>
           </div>
           <div className="text-right">
             <p className="font-semibold tabular-nums">

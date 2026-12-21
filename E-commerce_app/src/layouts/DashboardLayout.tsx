@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link, NavLink, Outlet } from 'react-router'
+import { Link, NavLink, Outlet, useNavigate } from 'react-router'
 import { Dialog as DialogPrimitive } from 'radix-ui'
 import {
   Loader2,
@@ -16,7 +16,9 @@ import { roleLabels } from '@/features/auth/api/types'
 import { cn } from '@/lib/utils'
 import { useStockSummary } from '@/features/catalogue/stock/stock-api'
 import { NotificationBell } from '@/features/notifications/NotificationBell'
+import { ShopAccessBanner } from '@/features/subscription/ShopAccessBanner'
 import { dashboardNav } from './dashboard-nav'
+import { refreshSession } from '@/features/auth/session/session'
 
 /**
  * Merchant back-office layout (Figma "Admin" screens): white sidebar with icons on the left,
@@ -84,8 +86,10 @@ export function DashboardLayout() {
             <ShieldAlert className="size-4 shrink-0" aria-hidden />
             Accès support : vous agissez dans cette boutique en tant
             qu'administrateur de la plateforme. Chaque action est enregistrée.
+            <LeaveSupportAccess />
           </div>
         ) : null}
+        <ShopAccessBanner />
 
         <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b bg-white px-4 md:px-8">
           <MobileNav
@@ -258,4 +262,32 @@ function initials(fullName: string) {
   const letters =
     parts.length > 1 ? parts[0][0] + parts[parts.length - 1][0] : parts[0]?.[0]
   return (letters ?? '?').toUpperCase()
+}
+
+/**
+ * Ends the support access (D19): the platform session is restored from the Super Admin's own refresh cookie
+ * (without a shop), then back to the admin area.
+ */
+function LeaveSupportAccess() {
+  const navigate = useNavigate()
+  const [pending, setPending] = useState(false)
+  async function leave() {
+    setPending(true)
+    try {
+      await refreshSession()
+    } finally {
+      setPending(false)
+      navigate('/admin')
+    }
+  }
+  return (
+    <button
+      type="button"
+      onClick={leave}
+      disabled={pending}
+      className="ml-2 rounded-md border border-amber-900/30 px-2 py-0.5 font-semibold hover:bg-amber-200 disabled:opacity-50"
+    >
+      Quitter l'accès support
+    </button>
+  )
 }

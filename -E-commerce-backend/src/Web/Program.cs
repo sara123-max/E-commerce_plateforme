@@ -47,6 +47,8 @@ app.UseRateLimiter();
 app.UseAuthentication();
 // Resolves the current shop (subdomain and/or the user's store_id claim checked against membership).
 app.UseMiddleware<TenantResolutionMiddleware>();
+// Request counters per shop for the platform monitoring (D47, in memory).
+app.UseMiddleware<RequestCountingMiddleware>();
 app.UseAuthorization();
 
 app.MapDefaultEndpoints();

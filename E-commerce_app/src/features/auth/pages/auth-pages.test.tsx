@@ -122,13 +122,24 @@ describe('route guards', () => {
 
   it('sends the Super Admin to the platform admin area', async () => {
     startSession(superAdminSession())
-    fakeApi({ 'GET /admin/stores': () => jsonResponse([]) })
+    fakeApi({
+      'GET /admin/stores': () =>
+        jsonResponse({
+          items: [],
+          page: 1,
+          pageSize: 20,
+          total: 0,
+          totalPages: 0,
+        }),
+    })
     renderRoutes(routes, '/dashboard')
 
+    // The Super Admin area opens on the list of shops (Phase 6).
     expect(
-      await screen.findByRole('heading', {
-        name: 'Administration de la plateforme',
-      })
+      await screen.findByRole('heading', { name: 'Boutiques' })
+    ).toBeInTheDocument()
+    expect(
+      screen.getByText('Administration de la plateforme')
     ).toBeInTheDocument()
   })
 

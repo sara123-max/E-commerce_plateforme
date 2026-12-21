@@ -13,8 +13,23 @@ public static class AuditActions
     public const string AccountCreated = "Account.Created";
     public const string StoreCreated = "Store.Created";
 
-    // Membership changes (invitations, role changes and disabling will use the same family later).
+    // Membership changes
     public const string MemberAdded = "StoreMember.Added";
+    public const string MemberDisabled = "StoreMember.Disabled";
+    public const string MemberEnabled = "StoreMember.Enabled";
+
+    /// <summary>A member was removed from the shop: the membership only, never the account (D52).</summary>
+    public const string MemberRemoved = "StoreMember.Removed";
+
+    // Staff invitations (US-010…012, D52). Never the token: masked contact, role and channel only.
+    public const string InvitationSent = "Invitation.Sent";
+    public const string InvitationResent = "Invitation.Resent";
+    public const string InvitationRevoked = "Invitation.Revoked";
+    public const string InvitationAccepted = "Invitation.Accepted";
+    public const string InvitationAcceptFailed = "Invitation.AcceptFailed";
+
+    /// <summary>A staff user opened another of their shops (switch shop, D52).</summary>
+    public const string StoreSwitched = "Auth.StoreSwitched";
 
     // Login and sessions
     public const string LoginSucceeded = "Auth.LoginSucceeded";
@@ -61,4 +76,14 @@ public static class AuditActions
     // Shop suspension (Phase 6, US-060, D40)
     public const string StoreSuspended = "Store.Suspended";
     public const string StoreReactivated = "Store.Reactivated";
+
+    // Phase 6 audit (US-064…067, D49)
+    public const string Logout = "Auth.Logout";
+    public const string OrderCreated = "Order.Created";
+
+    /// <summary>A business record was changed: changed fields with old and new values (automatic, D49).</summary>
+    public const string DataUpdated = "Data.Updated";
+
+    /// <summary>A business record was deleted: a copy of its non-sensitive fields is kept (automatic, D49).</summary>
+    public const string DataDeleted = "Data.Deleted";
 }

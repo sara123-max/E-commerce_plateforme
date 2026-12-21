@@ -9,27 +9,21 @@ public class LoggingBehaviour<TRequest> : IRequestPreProcessor<TRequest>
 {
     private readonly ILogger _logger;
     private readonly IUser _user;
-    private readonly IIdentityService _identityService;
 
-    public LoggingBehaviour(ILogger<TRequest> logger, IUser user, IIdentityService identityService)
+    public LoggingBehaviour(ILogger<TRequest> logger, IUser user)
     {
         _logger = logger;
         _user = user;
-        _identityService = identityService;
     }
 
-    public async Task Process(TRequest request, CancellationToken cancellationToken)
+    public Task Process(TRequest request, CancellationToken cancellationToken)
     {
         var requestName = typeof(TRequest).Name;
-        var userId = _user.Id ?? string.Empty;
-        string? userName = string.Empty;
-
-        if (!string.IsNullOrEmpty(userId))
-        {
-            userName = await _identityService.GetUserNameAsync(userId);
-        }
 
         // The request itself is NEVER logged: it may contain passwords, verification codes or tokens.
-        _logger.LogInformation("Request: {Name} {@UserId} {@UserName}", requestName, userId, userName);
+        // Only the account id (an opaque number) is written, never the e-mail or phone number (personal data):
+        // the account can be found from its id when needed.
+        _logger.LogInformation("Request: {Name} {@UserId}", requestName, _user.Id ?? string.Empty);
+        return Task.CompletedTask;
     }
 }

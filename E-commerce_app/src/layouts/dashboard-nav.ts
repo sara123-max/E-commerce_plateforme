@@ -1,5 +1,7 @@
 import {
+  CreditCard,
   FolderTree,
+  History,
   LayoutGrid,
   Package,
   ShoppingCart,
@@ -68,5 +70,17 @@ export const dashboardNav: DashboardNavItem[] = [
     label: 'Livraison',
     icon: Truck,
     permission: Permissions.DeliveryManage,
+  },
+  {
+    to: '/dashboard/subscription',
+    label: 'Abonnement',
+    icon: CreditCard,
+    permission: Permissions.SubscriptionRead,
+  },
+  {
+    to: '/dashboard/audit',
+    label: "Journal d'audit",
+    icon: History,
+    permission: Permissions.AuditRead,
   },
 ]

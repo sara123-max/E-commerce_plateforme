@@ -37,6 +37,8 @@ public static class DependencyInjection
 
         // Brute-force protection of the public authentication endpoints (per IP address).
         var authPermitLimit = builder.Configuration.GetValue("RateLimiting:AuthPermitLimit", 20);
+        // Page views of the storefront (D51): generous for a real visitor, blocks a script inflating the counters.
+        var visitPermitLimit = builder.Configuration.GetValue("RateLimiting:VisitPermitLimit", 120);
         builder.Services.AddRateLimiter(options =>
         {
             options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
@@ -45,6 +47,14 @@ public static class DependencyInjection
                 _ => new FixedWindowRateLimiterOptions
                 {
                     PermitLimit = authPermitLimit,
+                    Window = TimeSpan.FromMinutes(1),
+                    QueueLimit = 0,
+                }));
+            options.AddPolicy(RateLimitingPolicies.Visits, httpContext => RateLimitPartition.GetFixedWindowLimiter(
+                httpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown",
+                _ => new FixedWindowRateLimiterOptions
+                {
+                    PermitLimit = visitPermitLimit,
                     Window = TimeSpan.FromMinutes(1),
                     QueueLimit = 0,
                 }));

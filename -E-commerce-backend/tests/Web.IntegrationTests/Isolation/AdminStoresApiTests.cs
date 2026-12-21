@@ -119,7 +119,8 @@ public class AdminStoresApiTests : SaasApiTestBase
         var read = await SendAsync(HttpMethod.Get, "/api/v1/products", shop.Token);
         read.StatusCode.ShouldBe(HttpStatusCode.Forbidden);
         (await ProblemCodeAsync(read)).ShouldBe(ShopAccessCodes.Suspended);
-        (await ProblemDetailAsync(read)).ShouldBe(ShopAccessCodes.SuspendedDetail);
+        // A response body can be read once: the explanation is checked on a second identical request.
+        (await ProblemDetailAsync(await SendAsync(HttpMethod.Get, "/api/v1/products", shop.Token))).ShouldBe(ShopAccessCodes.SuspendedDetail);
         (await SendAsync(HttpMethod.Post, "/api/v1/products", shop.Token, new { name = "X", sku = "X-1", price = 10m, status = "Active" }))
             .StatusCode.ShouldBe(HttpStatusCode.Forbidden);
         (await SendAsync(HttpMethod.Get, "/api/v1/subscriptions/current", shop.Token)).StatusCode.ShouldBe(HttpStatusCode.Forbidden);

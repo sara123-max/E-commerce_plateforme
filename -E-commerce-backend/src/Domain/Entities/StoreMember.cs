@@ -48,6 +48,23 @@ public class StoreMember : BaseTenantEntity
         };
     }
 
+    /// <summary>
+    /// A person who accepted a staff invitation (D52): active immediately, with the role chosen by the inviter.
+    /// </summary>
+    public static StoreMember JoinFromInvitation(string userId, StoreRole role, DateTimeOffset invitedAt, DateTimeOffset now)
+    {
+        EnsureNotOwnerRole(role);
+
+        return new StoreMember
+        {
+            UserId = RequireUserId(userId),
+            Role = role,
+            Status = MemberStatus.Active,
+            InvitedAt = invitedAt,
+            JoinedAt = now,
+        };
+    }
+
     public bool IsActive => Status == MemberStatus.Active;
 
     public void AcceptInvitation(DateTimeOffset now)

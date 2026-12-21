@@ -21,14 +21,15 @@ public sealed class FrontendUrls : IFrontendUrls
         _options = options.Value;
     }
 
-    public string PasswordReset(string userId, string token)
-    {
-        if (string.IsNullOrWhiteSpace(_options.FrontendBaseUrl))
-        {
-            throw new InvalidOperationException("App:FrontendBaseUrl is not configured: password reset links cannot be built.");
-        }
+    public string PasswordReset(string userId, string token) =>
+        $"{BaseUrl("password reset")}/reset-password"
+        + $"?uid={Uri.EscapeDataString(userId)}&token={Uri.EscapeDataString(token)}";
 
-        return $"{_options.FrontendBaseUrl.TrimEnd('/')}/reset-password"
-               + $"?uid={Uri.EscapeDataString(userId)}&token={Uri.EscapeDataString(token)}";
-    }
+    public string StaffInvitation(string token) =>
+        $"{BaseUrl("staff invitation")}/invitation#token={Uri.EscapeDataString(token)}";
+
+    private string BaseUrl(string purpose) =>
+        string.IsNullOrWhiteSpace(_options.FrontendBaseUrl)
+            ? throw new InvalidOperationException($"App:FrontendBaseUrl is not configured: {purpose} links cannot be built.")
+            : _options.FrontendBaseUrl.TrimEnd('/');
 }

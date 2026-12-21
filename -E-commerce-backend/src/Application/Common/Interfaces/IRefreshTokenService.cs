@@ -28,9 +28,21 @@ public interface IRefreshTokenService
 
     Task<RefreshRotation> RotateAsync(string rawToken, string? ipAddress, CancellationToken cancellationToken);
 
-    /// <summary>Logout: closes this session. Unknown or already closed tokens are ignored.</summary>
-    Task RevokeAsync(string rawToken, string reason, CancellationToken cancellationToken);
+    /// <summary>
+    /// Switch shop (D52): same checks and rotation as <see cref="RotateAsync"/>, but the new token is bound to
+    /// <paramref name="storeId"/>. The CALLER must have verified the user's active membership in that shop first.
+    /// </summary>
+    Task<RefreshRotation> RotateToStoreAsync(string rawToken, int storeId, string? ipAddress, CancellationToken cancellationToken);
+
+    /// <summary>
+    /// Logout: closes this session and returns whose it was (for the audit log). Unknown or already closed tokens are
+    /// ignored (null).
+    /// </summary>
+    Task<RevokedSession?> RevokeAsync(string rawToken, string reason, CancellationToken cancellationToken);
 
     /// <summary>Closes every session of a user (password reset, reuse detected, account disabled).</summary>
     Task RevokeAllForUserAsync(string userId, string reason, CancellationToken cancellationToken);
 }
+
+/// <summary>The session closed by a logout: its account and shop (never the token).</summary>
+public sealed record RevokedSession(string UserId, int? StoreId);

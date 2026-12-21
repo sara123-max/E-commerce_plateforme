@@ -36,9 +36,11 @@ public class ApplicationDbContext : IdentityDbContext<ApplicationUser>, IApplica
     public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
     public DbSet<PendingRegistration> PendingRegistrations => Set<PendingRegistration>();
     public DbSet<PasswordResetCode> PasswordResetCodes => Set<PasswordResetCode>();
+    public DbSet<SystemLog> SystemLogs => Set<SystemLog>();
 
     // Tenant-owned (StoreId)
     public DbSet<StoreMember> StoreMembers => Set<StoreMember>();
+    public DbSet<StaffInvitation> StaffInvitations => Set<StaffInvitation>();
     public DbSet<Customer> Customers => Set<Customer>();
     public DbSet<CustomerAddress> CustomerAddresses => Set<CustomerAddress>();
     public DbSet<CustomerRegistration> CustomerRegistrations => Set<CustomerRegistration>();
@@ -58,6 +60,8 @@ public class ApplicationDbContext : IdentityDbContext<ApplicationUser>, IApplica
     public DbSet<CustomerNote> CustomerNotes => Set<CustomerNote>();
     public DbSet<Notification> Notifications => Set<Notification>();
     public DbSet<Coupon> Coupons => Set<Coupon>();
+    public DbSet<StoreVisit> StoreVisits => Set<StoreVisit>();
+    public DbSet<ProductView> ProductViews => Set<ProductView>();
 
     public Task<T> ExecuteInTransactionAsync<T>(Func<Task<T>> operation, CancellationToken cancellationToken) =>
         // The Aspire Npgsql integration retries on transient errors: a manual transaction must run

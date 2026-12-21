@@ -2,6 +2,7 @@ using CleanArchitecture.Application.Features.Auth.Common;
 using CleanArchitecture.Application.Features.Auth.Login;
 using CleanArchitecture.Application.Features.Auth.PasswordReset;
 using CleanArchitecture.Application.Features.Auth.Registration;
+using CleanArchitecture.Application.Features.Members;
 using Microsoft.AspNetCore.Http.HttpResults;
 
 namespace CleanArchitecture.Web.Endpoints;
@@ -28,6 +29,52 @@ public class Auth : IEndpointGroup
         groupBuilder.MapPost(ForgotPassword, "forgot-password");
         groupBuilder.MapPost(ResetPassword, "reset-password");
         groupBuilder.MapPost(ResetPasswordWithCode, "reset-password-with-code");
+
+        // Staff invitations (US-012, D52): public pages reached from the link, same per-IP rate limit.
+        groupBuilder.MapPost(LookupInvitation, "invitations/lookup");
+        groupBuilder.MapPost(AcceptInvitation, "invitations/accept");
+
+        // Switch shop (D52): needs the access token AND the refresh-token cookie (sent only to /api/v1/auth).
+        groupBuilder.MapPost(SwitchStore, "switch-store");
+    }
+
+    /// <summary>The token travels in the body (never in the URL), so it does not appear in access logs.</summary>
+    public sealed record InvitationTokenRequest(string Token);
+
+    /// <summary>Full name only for a new account; an existing account gives its password.</summary>
+    public sealed record AcceptInvitationRequest(string Token, string? FullName, string Password);
+
+    public sealed record SwitchStoreRequest(int StoreId);
+
+    [EndpointSummary("Staff invitation details")]
+    [EndpointDescription("From the token of an invitation link: shop name, role, masked contact, expiry, and whether an account already uses the contact. 400 when the link is unknown, used, revoked or expired.")]
+    public static async Task<Ok<InvitationPreviewDto>> LookupInvitation(
+        ISender sender, InvitationTokenRequest request, CancellationToken cancellationToken) =>
+        TypedResults.Ok(await sender.Send(new LookupInvitationQuery(request.Token), cancellationToken));
+
+    [EndpointSummary("Accept a staff invitation")]
+    [EndpointDescription("Joins the shop of the invitation with the role chosen by the inviter. Existing account: its password. New account: full name + password. Opens a session for that shop (refresh token in an HttpOnly cookie).")]
+    public static async Task<Ok<AuthSessionDto>> AcceptInvitation(
+        ISender sender, HttpContext httpContext, AcceptInvitationRequest request, CancellationToken cancellationToken)
+    {
+        var issued = await sender.Send(
+            new AcceptInvitationCommand(request.Token, request.FullName, request.Password, ClientIp(httpContext)), cancellationToken);
+
+        RefreshTokenCookie.Write(httpContext.Response, issued.RefreshToken);
+        return TypedResults.Ok(issued.Session);
+    }
+
+    [EndpointSummary("Switch shop")]
+    [EndpointDescription("Opens another shop of the signed-in staff account (active membership required). The refresh token is rotated into a token bound to that shop.")]
+    public static async Task<Ok<AuthSessionDto>> SwitchStore(
+        ISender sender, HttpContext httpContext, SwitchStoreRequest request, CancellationToken cancellationToken)
+    {
+        var issued = await sender.Send(
+            new SwitchStoreCommand(request.StoreId, RefreshTokenCookie.Read(httpContext.Request), ClientIp(httpContext)),
+            cancellationToken);
+
+        RefreshTokenCookie.Write(httpContext.Response, issued.RefreshToken);
+        return TypedResults.Ok(issued.Session);
     }
 
     /// <summary>Body of sign-up step 3 (the client IP is taken from the connection, never from the body).</summary>

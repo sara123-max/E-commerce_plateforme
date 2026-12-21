@@ -26,17 +26,25 @@ internal static class SubscriptionRules
     public static Task<Subscription?> PendingAsync(IApplicationDbContext context, CancellationToken cancellationToken) =>
         context.Subscriptions.FirstOrDefaultAsync(s => s.Status == SubscriptionStatus.Pending, cancellationToken);
 
-    /// <summary>Members that count against the user limit: Active and Invited, the Owner included (D37).</summary>
+    /// <summary>Members that count against the user limit: Active and Invited, the Owner included (D37). Disabled = free seat.</summary>
     public static Task<int> CountedMembersAsync(IApplicationDbContext context, CancellationToken cancellationToken) =>
         context.StoreMembers.CountAsync(
             m => m.Status == MemberStatus.Active || m.Status == MemberStatus.Invited, cancellationToken);
 
+    /// <summary>
+    /// Seats used (D37, D53): the counted members plus every staff invitation still pending and not expired at
+    /// <paramref name="now"/> (a pending invitation reserves its seat; revoked, expired and accepted ones do not).
+    /// </summary>
+    public static async Task<int> SeatsUsedAsync(IApplicationDbContext context, DateTimeOffset now, CancellationToken cancellationToken) =>
+        await CountedMembersAsync(context, cancellationToken)
+        + await context.StaffInvitations.CountAsync(StaffInvitation.OpenAt(now), cancellationToken);
+
     public static async Task<SubscriptionUsageDto> UsageAsync(
-        IApplicationDbContext context, Subscription? running, CancellationToken cancellationToken) =>
+        IApplicationDbContext context, Subscription? running, DateTimeOffset now, CancellationToken cancellationToken) =>
         new(
             await context.Products.CountAsync(cancellationToken),
             running?.ProductLimit,
-            await CountedMembersAsync(context, cancellationToken),
+            await SeatsUsedAsync(context, now, cancellationToken),
             running?.UserLimit);
 
     public static DomainException SubscriptionInactive(string what) =>
@@ -78,23 +86,45 @@ public sealed class PlanLimits
     }
 
     /// <summary>
-    /// Refuses a new staff member when the running limit is reached (D37: Active + Invited, Owner included). To be
-    /// called by the staff invitation feature (US-010, D38).
+    /// Refuses a new seat (staff invitation sent or renewed, member re-enabled) when the running limit is reached
+    /// (D37, D53: Owner + active members + pending invitations). Null limit = unlimited.
     /// </summary>
     public async Task EnsureCanAddMemberAsync(CancellationToken cancellationToken)
     {
-        var running = await SubscriptionRules.RunningAsync(_context, _time.GetUtcNow(), cancellationToken)
-                      ?? throw SubscriptionRules.SubscriptionInactive("ajouter des utilisateurs");
+        var now = _time.GetUtcNow();
+        var limit = await UserLimitAsync(now, cancellationToken);
 
-        if (running.UserLimit is not { } limit)
-        {
-            return;
-        }
-
-        if (await SubscriptionRules.CountedMembersAsync(_context, cancellationToken) >= limit)
+        if (limit is { } max && await SubscriptionRules.SeatsUsedAsync(_context, now, cancellationToken) >= max)
         {
             throw new DomainException(
-                $"Votre offre permet {limit} utilisateurs au maximum (propriétaire compris). Passez à une offre supérieure pour en ajouter.");
+                $"Votre offre permet {max} utilisateurs au maximum (propriétaire et invitations en attente compris). "
+                + "Passez à une offre supérieure, ou annulez une invitation, pour en ajouter.");
         }
+    }
+
+    /// <summary>
+    /// Re-checks the limit when an invitation is accepted (D53). The invitation already holds a seat, so only the
+    /// members are counted: after a downgrade, the pending invitations above the new limit cannot be accepted, but
+    /// nobody already in the team is removed.
+    /// </summary>
+    public async Task EnsureCanAcceptInvitationAsync(CancellationToken cancellationToken)
+    {
+        // Message written for the invited person (not the Owner): the shop cannot take new members right now.
+        var running = await SubscriptionRules.RunningAsync(_context, _time.GetUtcNow(), cancellationToken)
+                      ?? throw new DomainException(
+                          "Cette boutique ne peut pas accueillir de nouveaux membres pour le moment. Contactez son propriétaire.");
+
+        if (running.UserLimit is { } max && await SubscriptionRules.CountedMembersAsync(_context, cancellationToken) >= max)
+        {
+            throw new DomainException(
+                "L'équipe de cette boutique a atteint la limite de son offre. Demandez au propriétaire de libérer une place.");
+        }
+    }
+
+    private async Task<int?> UserLimitAsync(DateTimeOffset now, CancellationToken cancellationToken)
+    {
+        var running = await SubscriptionRules.RunningAsync(_context, now, cancellationToken)
+                      ?? throw SubscriptionRules.SubscriptionInactive("ajouter des utilisateurs");
+        return running.UserLimit;
     }
 }

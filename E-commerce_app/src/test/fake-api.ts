@@ -15,6 +15,8 @@ export function problemResponse(
     detail?: string
     title?: string
     errors?: Record<string, string[]>
+    /** Phase 6 403 reason ("store_suspended", "subscription_inactive"). */
+    code?: string
   }
 ) {
   return jsonResponse({ status, ...problem }, status)

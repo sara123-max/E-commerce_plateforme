@@ -13,10 +13,20 @@ namespace CleanArchitecture.Web.Infrastructure;
 /// <see cref="DomainException"/> (a business rule refused the action) → 400 with the French message,
 /// <see cref="ConflictException"/> (the data changed meanwhile) → 409 with the French message,
 /// and <see cref="MessageDeliveryUnavailableException"/> (no email/SMS provider) → 503.
-/// Unrecognised exceptions are not handled and fall through to the default middleware.
+/// A malformed request (<see cref="BadHttpRequestException"/>) keeps its own status (400, 413...).
+/// Any other exception is a bug or an outage: 500 with a generic French message, never the exception's text (it may
+/// hold data or internals). The exception itself is logged here (and so kept in the system logs, D48). Without this
+/// last case an unknown exception produced no proper response at all.
 /// </summary>
 public class ProblemDetailsExceptionHandler : IExceptionHandler
 {
+    private readonly ILogger<ProblemDetailsExceptionHandler> _logger;
+
+    public ProblemDetailsExceptionHandler(ILogger<ProblemDetailsExceptionHandler> logger)
+    {
+        _logger = logger;
+    }
+
     public async ValueTask<bool> TryHandleAsync(HttpContext httpContext, Exception exception, CancellationToken cancellationToken)
     {
         var (statusCode, problemDetails) = exception switch
@@ -87,10 +97,27 @@ public class ProblemDetailsExceptionHandler : IExceptionHandler
                 Detail = "Le service d'envoi d'e-mails ou de SMS n'est pas disponible. Réessayez plus tard.",
                 Type = "https://tools.ietf.org/html/rfc9110#section-15.6.4"
             }),
-            _ => (-1, null)
+            BadHttpRequestException bre => (bre.StatusCode, new ProblemDetails
+            {
+                Status = bre.StatusCode,
+                Title = "Requête invalide.",
+                Detail = "La requête envoyée est mal formée.",
+            }),
+            _ => (StatusCodes.Status500InternalServerError, new ProblemDetails
+            {
+                Status = StatusCodes.Status500InternalServerError,
+                Title = "Erreur inattendue.",
+                Detail = "Une erreur inattendue est survenue. Réessayez plus tard ; si le problème continue, contactez le support.",
+                Type = "https://tools.ietf.org/html/rfc9110#section-15.6.1"
+            })
         };
 
-        if (problemDetails is null) return false;
+        if (statusCode == StatusCodes.Status500InternalServerError)
+        {
+            // Once an exception is handled here, ASP.NET Core no longer logs it: it is logged here (method and path
+            // only, never the body or the query string), so it also reaches the system logs (D48).
+            _logger.LogError(exception, "Unexpected error on {Method} {Path}", httpContext.Request.Method, httpContext.Request.Path.Value);
+        }
 
         httpContext.Response.StatusCode = statusCode;
         // Serialize with the REAL type: written as plain ProblemDetails, a ValidationProblemDetails would

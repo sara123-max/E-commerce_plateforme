@@ -203,6 +203,25 @@ public class EfModelTests
         coupon.FindProperty(nameof(Coupon.Value))!.GetPrecision().ShouldBe(18);
     }
 
+    [Test]
+    public void A_staff_invitation_is_found_by_a_unique_hash_and_is_pending_once_per_contact_and_shop()
+    {
+        var invitation = BuildDesignTimeModel().FindEntityType(typeof(StaffInvitation))!;
+
+        invitation.GetIndexes().ShouldContain(i => i.IsUnique && i.Properties.Select(p => p.Name).SequenceEqual(
+            new[] { nameof(StaffInvitation.TokenHash) }));
+
+        var pending = invitation.GetIndexes().Single(i => i.GetDatabaseName() == "IX_StaffInvitations_StoreId_Contact_Pending");
+        pending.IsUnique.ShouldBeTrue();
+        pending.Properties.Select(p => p.Name).ShouldBe(new[] { nameof(StaffInvitation.StoreId), nameof(StaffInvitation.Contact) });
+        pending.GetFilter().ShouldBe("\"Status\" = 'Pending'");
+
+        invitation.FindProperty(nameof(StaffInvitation.TokenHash))!.GetMaxLength().ShouldBe(64);
+        invitation.FindProperty(nameof(StaffInvitation.Status))!.GetProviderClrType().ShouldBe(typeof(string));
+        invitation.FindProperty(nameof(StaffInvitation.Role))!.GetProviderClrType().ShouldBe(typeof(string));
+        invitation.FindProperty(nameof(StaffInvitation.Channel))!.GetProviderClrType().ShouldBe(typeof(string));
+    }
+
     [TestCase("IX_Subscriptions_StoreId_OnePending", "\"Status\" = 'Pending'")]
     [TestCase("IX_Subscriptions_StoreId_OneTrial", "\"PlanId\" IS NULL")]
     public void A_shop_has_one_trial_and_one_pending_request_at_most(string indexName, string filter)
@@ -229,5 +248,42 @@ public class EfModelTests
         // Computed in code, never stored.
         subscription.FindProperty("ProductLimit").ShouldBeNull();
         subscription.FindProperty("IsTrial").ShouldBeNull();
+    }
+
+    [Test]
+    public void System_logs_have_no_foreign_key_and_are_indexed_for_the_filters()
+    {
+        var log = BuildDesignTimeModel().FindEntityType(typeof(SystemLog))!;
+
+        // A log line must survive its shop: no foreign key, StoreId is plain data.
+        log.GetForeignKeys().ShouldBeEmpty();
+        log.FindProperty(nameof(SystemLog.StoreId))!.IsNullable.ShouldBeTrue();
+        log.FindProperty(nameof(SystemLog.Message))!.GetMaxLength().ShouldBe(SystemLog.MessageMaxLength);
+
+        log.GetIndexes().Select(i => string.Join(",", i.Properties.Select(p => p.Name))).ShouldBe(
+            new[] { "Timestamp", "StoreId,Timestamp", "Severity,Timestamp" },
+            ignoreOrder: true);
+    }
+
+    [Test]
+    public void Visits_and_product_views_are_unique_per_visitor_and_day_and_belong_to_a_shop()
+    {
+        var model = BuildDesignTimeModel();
+        var visit = model.FindEntityType(typeof(StoreVisit))!;
+        var view = model.FindEntityType(typeof(ProductView))!;
+
+        // The targets of the SQL upserts (VisitRecorder): any change here must change the SQL too.
+        visit.GetIndexes().Single(i => i.IsUnique).Properties.Select(p => p.Name)
+            .ShouldBe(new[] { nameof(StoreVisit.StoreId), nameof(StoreVisit.Day), nameof(StoreVisit.VisitorId) });
+        view.GetIndexes().Single(i => i.IsUnique).Properties.Select(p => p.Name)
+            .ShouldBe(new[] { nameof(ProductView.StoreId), nameof(ProductView.ProductId), nameof(ProductView.Day), nameof(ProductView.VisitorId) });
+
+        // Tenant data (filtered by shop); a deleted product takes its views with it.
+        typeof(CleanArchitecture.Domain.Common.ITenantOwned).IsAssignableFrom(typeof(StoreVisit)).ShouldBeTrue();
+        typeof(CleanArchitecture.Domain.Common.ITenantOwned).IsAssignableFrom(typeof(ProductView)).ShouldBeTrue();
+        view.GetForeignKeys().Single(f => f.PrincipalEntityType.ClrType == typeof(Product)).DeleteBehavior
+            .ShouldBe(DeleteBehavior.Cascade);
+        visit.GetTableName().ShouldBe("StoreVisits");
+        view.GetTableName().ShouldBe("ProductViews");
     }
 }

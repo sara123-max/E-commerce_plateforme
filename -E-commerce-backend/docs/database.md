@@ -1,4 +1,4 @@
-# Database schema (Phases 1–5)
+# Database schema (Phases 1–6)
 
 PostgreSQL, created ONLY by EF Core migrations (`src/Infrastructure/Data/Migrations`).
 Migrations, in order:
@@ -14,6 +14,15 @@ Migrations, in order:
 10. `20261218234037_AddCustomerManagement` — Phase 5 (D33): table `CustomerNotes`.
 11. `20261219010259_AddNotifications` — Phase 5 (D32): table `Notifications` (in-app list + outbox of emails / SMS).
 12. `20261219041219_AddCoupons` — Phase 5 (D35): table `Coupons`, `Orders.CouponCode`.
+13. `20261219200048_AddSaasManagement` — Phase 6 (D40–D46): plan copy on `Subscriptions` (`PlanName`, `Price`,
+    `MaxProducts`, `MaxUsers`), request / cancellation / end / reminder columns, shop suspension columns on `Stores`,
+    unique indexes "one Pending request" and "one trial" per shop, check `CK_Plans_Limits_Positive`. Hand-written step:
+    copies the plan's name, price and limits into the existing subscription rows (no row deleted).
+14. `20261219202630_AddSystemLogsAndAuditProtection` — Phase 6 (D48): table `SystemLogs`. (Despite its name it only
+    creates the table: the audit protection is migration 16.)
+15. `20261219210717_AddStoreAnalytics` — Phase 6 (D51): tables `StoreVisits`, `ProductViews`.
+16. `20261219213000_AddAuditLogProtection` — Phase 6 (D49), hand-written: trigger `AuditLogs_AppendOnly` + function
+    `AuditLogs_RefuseChange()` refusing UPDATE / DELETE on `AuditLogs`. No table change.
 
 Conventions (applied globally in `ApplicationDbContext.ConfigureConventions`):
 - money: `numeric(18,3)` (TND has 1000 millimes, decision D14);
@@ -25,14 +34,15 @@ Conventions (applied globally in `ApplicationDbContext.ConfigureConventions`):
 
 | Table | Kind | Purpose | Key rules |
 |---|---|---|---|
-| `Stores` | platform | One shop = one tenant (D1) | `Subdomain` unique |
-| `Plans` | platform | Starter / Business / Enterprise (D7) | `Name` unique; prices ≥ 0 (check constraint) |
-| `AuditLogs` | platform (StoreId nullable) | Who did what | indexed by (StoreId, Timestamp) |
+| `Stores` | platform | One shop = one tenant (D1); suspension date, author and reason (D40) | `Subdomain` unique |
+| `Plans` | platform | Starter / Business / Enterprise (D7); never deleted, can be deactivated (D42) | `Name` unique; prices ≥ 0; limits > 0 or null (check constraints) |
+| `AuditLogs` | platform (StoreId nullable) | Who did what, with old / new values (D49) | indexed by (StoreId, Timestamp) and (EntityType, EntityId); **append-only** (database trigger) |
+| `SystemLogs` | platform (StoreId nullable, no FK) | Warning / Error lines of the API, secrets removed, kept 30 days (D48) | indexed by Timestamp, (StoreId, Timestamp), (Severity, Timestamp) |
 | `RefreshTokens` | platform | Login sessions (Phase 2), hash only | `TokenHash` unique |
 | `PendingRegistrations` | platform | Sign-up steps 1–2 (D18): contact, password hash, code hash, ticket hash | one open sign-up per email / phone |
 | `PasswordResetCodes` | platform | SMS reset codes (D17), hash only | FK to the account (cascade); index (UserId, CreatedAt) |
 | `AspNetUsers` + Identity tables | platform | Login accounts (staff, customers, Super Admin) | staff email/phone unique platform-wide (filtered on `Kind <> 'Customer'`) |
-| `Subscriptions` | **tenant** | Trial → Pending → Active... (D2) | |
+| `Subscriptions` | **tenant** | Trial, requests (Pending), paid periods (D41–D46) with a copy of the plan name, price and limits | one `Pending` and one trial per shop (filtered unique indexes) |
 | `StoreMembers` | **tenant** | Staff account ↔ shop + role (D11) | (StoreId, UserId) unique; one `Owner` per shop (partial unique index) |
 | `Customers` | **tenant** | Shop customer (D3, D13) | (StoreId, Email), (StoreId, Phone), (StoreId, UserId) unique |
 | `CustomerAddresses` | **tenant** | Delivery addresses | FK (CustomerId, StoreId) → Customers(Id, StoreId); one default per customer |
@@ -51,6 +61,8 @@ Conventions (applied globally in `ApplicationDbContext.ConfigureConventions`):
 | `OrderComments` | **tenant** | Internal comments on an order (US-023), author and date; never shown to the customer | FK (OrderId, StoreId) → Orders; cascade with the order |
 | `CustomerNotes` | **tenant** | Internal notes on a customer (D33), author and date | FK (CustomerId, StoreId) → Customers; cascade with the customer |
 | `Notifications` | **tenant** | In-app notifications of staff + emails / SMS waiting to be sent (outbox, D32): channel, status, attempts, next attempt | (StoreId, DedupeKey) unique, so a retry never creates a second one |
+| `StoreVisits` | **tenant** | One row per storefront visitor and shop day: page views, first / last seen (D51); no IP, no account | (StoreId, Day, VisitorId) unique; index (StoreId, LastSeenAt) |
+| `ProductViews` | **tenant** | Unique product page views: one row per product, visitor and shop day (D51) | (StoreId, ProductId, Day, VisitorId) unique; cascade with the product |
 | `Coupons` | **tenant** | Promo codes (US-038/039, D35): type, value, first / last day, max uses, uses made, active | (StoreId, Code) unique; value > 0; 0 ≤ uses ≤ max; last day ≥ first day |
 
 **tenant** = implements `ITenantOwned`: has `StoreId`, filtered and protected automatically (see `multi-tenancy.md`).
@@ -87,6 +99,8 @@ erDiagram
     Customers ||--o{ CustomerNotes : "internal notes"
     Stores ||--o{ Notifications : sends
     Stores ||--o{ Coupons : offers
+    Stores ||--o{ StoreVisits : "visited by"
+    Products ||--o{ ProductViews : "viewed in"
 ```
 
 Deletes are `RESTRICT` everywhere except: a customer's addresses (cascade with the customer),
@@ -104,5 +118,10 @@ Phase 5: order comments and customer notes use composite keys `(XId, StoreId)` t
 code (`Orders.CouponCode`, text), not a link: the order stays readable if the coupon is changed later. A coupon already
 used cannot be deleted (the API refuses; switch it off instead).
 
+Phase 6: `SystemLogs.StoreId` is plain data (no foreign key): a log line must survive anything. `StoreVisits` and
+`ProductViews` are written by one SQL upsert each (`Infrastructure/Analytics/VisitRecorder.cs`): their unique indexes
+are the upsert targets, so a change to those indexes must change that SQL too (`EfModelTests` checks them). Details:
+`saas.md`.
+
 ## Coming in later phases (D15)
-Storefront content (homepage editor), brands (D20), subscriptions and platform analytics — each phase adds its own migration.
+Storefront content (homepage editor), brands (D20) — each phase adds its own migration.

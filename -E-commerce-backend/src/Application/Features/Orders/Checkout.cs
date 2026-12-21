@@ -1,8 +1,11 @@
+using System.Globalization;
+using CleanArchitecture.Application.Common.Auditing;
 using CleanArchitecture.Application.Common.Interfaces;
 using CleanArchitecture.Application.Common.Models;
 using CleanArchitecture.Application.Features.Coupons;
 using CleanArchitecture.Application.Features.CustomerAccount;
 using CleanArchitecture.Application.Features.Notifications;
+using CleanArchitecture.Domain.Constants;
 using CleanArchitecture.Domain.Entities;
 using CleanArchitecture.Domain.Enums;
 using CleanArchitecture.Domain.Exceptions;
@@ -56,12 +59,14 @@ public sealed class PlaceOrderCommandHandler : IRequestHandler<PlaceOrderCommand
     private readonly TimeProvider _timeProvider;
     private readonly OrderNotifier _notifier;
     private readonly ITenantContext _tenant;
+    private readonly AuditTrail _audit;
 
     public PlaceOrderCommandHandler(
         IApplicationDbContext context, CurrentCustomer currentCustomer, TimeProvider timeProvider, OrderNotifier notifier,
-        ITenantContext tenant)
+        ITenantContext tenant, AuditTrail audit)
     {
         _tenant = tenant;
+        _audit = audit;
         _context = context;
         _currentCustomer = currentCustomer;
         _timeProvider = timeProvider;
@@ -172,6 +177,20 @@ public sealed class PlaceOrderCommandHandler : IRequestHandler<PlaceOrderCommand
 
             // The staff's in-app notices and the shop's email (D32), saved with the order: both or neither.
             await _notifier.AddForNewOrderAsync(newOrder, now, cancellationToken);
+
+            // US-067: the order's creation is traced with its author (the customer), saved with the order itself.
+            // Its lifecycle is in OrderStatusHistory (initial Pending row); this line is the system-level trace.
+            _audit.Add(new AuditEntry(
+                AuditActions.OrderCreated, customer.UserId, customer.Email ?? customer.Phone, IpAddress: null, _tenant.RequiredStoreId,
+                nameof(Order), number.ToString(CultureInfo.InvariantCulture),
+                AuditTrail.Details(new
+                {
+                    reference = newOrder.Reference,
+                    total = newOrder.Total,
+                    lines = newOrder.Items.Count,
+                    status = newOrder.Status.ToString(),
+                    coupon = newOrder.CouponCode,
+                })));
 
             // The cart is emptied in the same transaction: no order without its cart cleared, and the reverse.
             _context.CartItems.RemoveRange(lines);

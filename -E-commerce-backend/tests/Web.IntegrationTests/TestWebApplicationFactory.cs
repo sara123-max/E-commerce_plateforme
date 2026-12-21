@@ -30,6 +30,8 @@ public sealed class TestWebApplicationFactory : WebApplicationFactory<Program>
         Environment.SetEnvironmentVariable("Notifications__DispatchIntervalSeconds", "0");
         // No hourly subscription task either: the tests run it themselves (Phase 6, D44).
         Environment.SetEnvironmentVariable("Subscriptions__CheckIntervalMinutes", "0");
+        // No background writing of the system logs: the tests write them on demand (Phase 6, D48).
+        Environment.SetEnvironmentVariable("SystemLogs__FlushIntervalSeconds", "0");
     }
 
     protected override void ConfigureWebHost(IWebHostBuilder builder)

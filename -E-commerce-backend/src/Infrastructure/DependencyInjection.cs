@@ -1,10 +1,12 @@
 using CleanArchitecture.Application.Common.Interfaces;
+using CleanArchitecture.Infrastructure.Analytics;
 using CleanArchitecture.Infrastructure.Data;
 using CleanArchitecture.Infrastructure.Data.Interceptors;
 using CleanArchitecture.Infrastructure.Documents;
 using CleanArchitecture.Infrastructure.Identity;
 using CleanArchitecture.Infrastructure.Media;
 using CleanArchitecture.Infrastructure.Messaging;
+using CleanArchitecture.Infrastructure.Monitoring;
 using CleanArchitecture.Infrastructure.Notifications;
 using CleanArchitecture.Infrastructure.Subscriptions;
 using CleanArchitecture.Infrastructure.Tenancy;
@@ -14,6 +16,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
 using Microsoft.IdentityModel.Tokens;
 
 namespace Microsoft.Extensions.DependencyInjection;
@@ -40,6 +43,8 @@ public static class DependencyInjection
 
         builder.Services.AddScoped<ISaveChangesInterceptor, AuditableEntityInterceptor>();
         builder.Services.AddScoped<ISaveChangesInterceptor, DispatchDomainEventsInterceptor>();
+        // Automatic audit of changes and deletions, and read-only audit rows (US-065, US-066, D49).
+        builder.Services.AddScoped<ISaveChangesInterceptor, AuditChangesInterceptor>();
 
         builder.Services.AddDbContext<ApplicationDbContext>((sp, options) =>
         {
@@ -154,6 +159,24 @@ public static class DependencyInjection
                 $"{SubscriptionLifecycleOptions.SectionName}:{nameof(SubscriptionLifecycleOptions.CheckIntervalMinutes)}") is not <= 0)
         {
             builder.Services.AddHostedService<SubscriptionLifecycleWorker>();
+        }
+
+        // Storefront visits and product views (D51): one SQL upsert per page view.
+        builder.Services.AddScoped<IVisitRecorder, VisitRecorder>();
+
+        // Monitoring (US-062, D47): real measures only, and request counters kept in memory since the start.
+        builder.Services.AddSingleton<IRequestCounter, RequestCounter>();
+        builder.Services.AddScoped<IPlatformMetrics, PlatformMetrics>();
+
+        // System logs (US-063, D48): Warning and above also go to the SystemLogs table, cleaned of secrets, kept 30 days.
+        // FlushIntervalSeconds = 0 disables the worker (the tests write the lines on demand).
+        builder.Services.Configure<SystemLogOptions>(builder.Configuration.GetSection(SystemLogOptions.SectionName));
+        builder.Services.AddSingleton<SystemLogQueue>();
+        builder.Services.AddSingleton<SystemLogWriter>();
+        builder.Services.AddSingleton<ILoggerProvider, SystemLogLoggerProvider>();
+        if (builder.Configuration.GetValue<int?>($"{SystemLogOptions.SectionName}:{nameof(SystemLogOptions.FlushIntervalSeconds)}") is not <= 0)
+        {
+            builder.Services.AddHostedService<SystemLogWorker>();
         }
 
         // Product images (D20): files in a local folder served under /media, prepared with SkiaSharp.

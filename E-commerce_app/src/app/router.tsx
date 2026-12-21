@@ -13,7 +13,15 @@ import { RegisterAccountPage } from '@/features/auth/register/RegisterAccountPag
 import { RegisterVerifyPage } from '@/features/auth/register/RegisterVerifyPage'
 import { RegisterShopPage } from '@/features/auth/register/RegisterShopPage'
 import { DashboardHomePage } from '@/features/dashboard/pages/DashboardHomePage'
-import { AdminHomePage } from '@/features/admin/pages/AdminHomePage'
+import { AdminLayout } from '@/layouts/AdminLayout'
+import { AdminStoresPage } from '@/features/admin/pages/AdminStoresPage'
+import { AdminStoreDetailPage } from '@/features/admin/pages/AdminStoreDetailPage'
+import { AdminPaymentsPage } from '@/features/admin/pages/AdminPaymentsPage'
+import { AdminSubscriptionsPage } from '@/features/admin/pages/AdminSubscriptionsPage'
+import { AdminPlansPage } from '@/features/admin/pages/AdminPlansPage'
+import { AdminAuditPage } from '@/features/admin/pages/AdminAuditPage'
+import { AdminMonitoringPage } from '@/features/admin/pages/AdminMonitoringPage'
+import { AdminLogsPage } from '@/features/admin/pages/AdminLogsPage'
 import { CategoriesPage } from '@/features/catalogue/categories/CategoriesPage'
 import { ProductsPage } from '@/features/catalogue/products/ProductsPage'
 import { ProductFormPage } from '@/features/catalogue/products/ProductFormPage'
@@ -25,6 +33,8 @@ import { OrderDetailPage } from '@/features/orders/OrderDetailPage'
 import { CustomersPage } from '@/features/customers/CustomersPage'
 import { CustomerDetailPage } from '@/features/customers/CustomerDetailPage'
 import { CouponsPage } from '@/features/coupons/CouponsPage'
+import { SubscriptionPage } from '@/features/subscription/SubscriptionPage'
+import { AuditLogPage } from '@/features/audit/AuditLogPage'
 
 /**
  * Application routes.
@@ -73,6 +83,8 @@ export const routes: RouteObject[] = [
           { path: 'customers', element: <CustomersPage /> },
           { path: 'customers/:customerId', element: <CustomerDetailPage /> },
           { path: 'coupons', element: <CouponsPage /> },
+          { path: 'subscription', element: <SubscriptionPage /> },
+          { path: 'audit', element: <AuditLogPage /> },
           { path: 'products', element: <ProductsPage /> },
           { path: 'products/new', element: <ProductFormPage /> },
           { path: 'products/:productId', element: <ProductFormPage /> },
@@ -90,7 +102,22 @@ export const routes: RouteObject[] = [
   },
   {
     element: <RequireAuth area="platform-admin" />,
-    children: [{ path: 'admin', element: <AdminHomePage /> }],
+    children: [
+      {
+        path: 'admin',
+        element: <AdminLayout />,
+        children: [
+          { index: true, element: <AdminStoresPage /> },
+          { path: 'stores/:storeId', element: <AdminStoreDetailPage /> },
+          { path: 'payments', element: <AdminPaymentsPage /> },
+          { path: 'subscriptions', element: <AdminSubscriptionsPage /> },
+          { path: 'plans', element: <AdminPlansPage /> },
+          { path: 'audit', element: <AdminAuditPage /> },
+          { path: 'monitoring', element: <AdminMonitoringPage /> },
+          { path: 'logs', element: <AdminLogsPage /> },
+        ],
+      },
+    ],
   },
   {
     element: <PlatformLayout />,

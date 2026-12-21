@@ -9,5 +9,18 @@ public class MessageDeliveryUnavailableException : Exception
         Channel = channel;
     }
 
+    private MessageDeliveryUnavailableException(string channel, string message)
+        : base(message)
+    {
+        Channel = channel;
+    }
+
+    /// <summary>
+    /// The provider failed while sending: the message was NOT delivered. The provider's exception is not attached on
+    /// purpose: its text could contain the recipient or the message (which may hold a link token).
+    /// </summary>
+    public static MessageDeliveryUnavailableException SendFailed(string channel) =>
+        new(channel, $"L'envoi par {channel} a échoué : le message n'a pas été envoyé.");
+
     public string Channel { get; }
 }

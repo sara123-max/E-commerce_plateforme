@@ -9,6 +9,11 @@ export interface ProblemDetails {
   detail?: string
   instance?: string
   errors?: Record<string, string[]>
+  /**
+   * Machine-readable reason of some 403 answers (Phase 6): "store_suspended" (the platform suspended the shop) or
+   * "subscription_inactive" (trial / subscription over: read-only).
+   */
+  code?: string
 }
 
 /** One page of a list (backend PagedResult): page starts at 1. */

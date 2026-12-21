@@ -19,6 +19,7 @@ import {
 } from '../customer/customer-session'
 import { FooterCategories, footerHeading, footerLink } from './FooterCategories'
 import { shopContainer } from './shop-context'
+import { usePageViewTracking } from '../analytics/page-views'
 
 /**
  * Storefront frame (Figma "SHOP.CO"): header with the shop's name or logo, menu, search and cart;
@@ -35,6 +36,9 @@ export function StorefrontLayout() {
   useEffect(() => {
     if (info.data) document.title = info.data.name
   }, [info.data])
+
+  // Audience of the shop (D51): one anonymous page view per page opened.
+  usePageViewTracking(Boolean(info.data))
 
   if (info.isPending) {
     return (

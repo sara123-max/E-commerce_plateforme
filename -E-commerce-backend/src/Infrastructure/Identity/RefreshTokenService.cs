@@ -35,7 +35,15 @@ public sealed class RefreshTokenService : IRefreshTokenService
         return issued;
     }
 
-    public async Task<RefreshRotation> RotateAsync(string rawToken, string? ipAddress, CancellationToken cancellationToken)
+    public Task<RefreshRotation> RotateAsync(string rawToken, string? ipAddress, CancellationToken cancellationToken) =>
+        RotateCoreAsync(rawToken, ipAddress, switchToStoreId: null, cancellationToken);
+
+    public Task<RefreshRotation> RotateToStoreAsync(string rawToken, int storeId, string? ipAddress, CancellationToken cancellationToken) =>
+        RotateCoreAsync(rawToken, ipAddress, storeId, cancellationToken);
+
+    /// <param name="switchToStoreId">Null: the new token keeps the shop of the old one. Set: switch shop (D52).</param>
+    private async Task<RefreshRotation> RotateCoreAsync(
+        string rawToken, string? ipAddress, int? switchToStoreId, CancellationToken cancellationToken)
     {
         if (string.IsNullOrWhiteSpace(rawToken))
         {
@@ -75,7 +83,8 @@ public sealed class RefreshTokenService : IRefreshTokenService
 
         return await strategy.ExecuteAsync(async () =>
         {
-            var issued = CreateToken(existing.UserId, existing.StoreId, ipAddress, out var replacement);
+            var storeId = switchToStoreId ?? existing.StoreId;
+            var issued = CreateToken(existing.UserId, storeId, ipAddress, out var replacement);
 
             await using var transaction = await _context.Database.BeginTransactionAsync(cancellationToken);
 
@@ -98,26 +107,38 @@ public sealed class RefreshTokenService : IRefreshTokenService
             await _context.SaveChangesAsync(cancellationToken);
             await transaction.CommitAsync(cancellationToken);
 
-            return RefreshRotation.Success(existing.UserId, existing.StoreId, issued);
+            return RefreshRotation.Success(existing.UserId, storeId, issued);
         });
     }
 
-    public async Task RevokeAsync(string rawToken, string reason, CancellationToken cancellationToken)
+    public async Task<RevokedSession?> RevokeAsync(string rawToken, string reason, CancellationToken cancellationToken)
     {
         if (string.IsNullOrWhiteSpace(rawToken))
         {
-            return;
+            return null;
         }
 
         var hash = SecureTokens.Hash(rawToken);
         var now = _timeProvider.GetUtcNow();
 
-        await _context.RefreshTokens
+        var session = await _context.RefreshTokens
+            .Where(t => t.TokenHash == hash && t.RevokedAt == null)
+            .Select(t => new RevokedSession(t.UserId, t.StoreId))
+            .FirstOrDefaultAsync(cancellationToken);
+        if (session is null)
+        {
+            return null;
+        }
+
+        var closed = await _context.RefreshTokens
             .Where(t => t.TokenHash == hash && t.RevokedAt == null)
             .ExecuteUpdateAsync(setters => setters
                 .SetProperty(t => t.RevokedAt, (DateTimeOffset?)now)
                 .SetProperty(t => t.RevokedReason, (string?)reason),
                 cancellationToken);
+
+        // Two logouts at the same time: only the one that closed the session reports it.
+        return closed > 0 ? session : null;
     }
 
     public async Task RevokeAllForUserAsync(string userId, string reason, CancellationToken cancellationToken)

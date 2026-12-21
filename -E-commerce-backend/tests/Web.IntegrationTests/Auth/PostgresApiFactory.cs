@@ -18,6 +18,7 @@ public sealed class PostgresApiFactory : WebApplicationFactory<Program>
         Environment.SetEnvironmentVariable("ConnectionStrings__E-commerceDB", connectionString);
         Environment.SetEnvironmentVariable("Jwt__SigningKey", TestWebApplicationFactory.JwtSigningKey);
         Environment.SetEnvironmentVariable("RateLimiting__AuthPermitLimit", "100000");
+        Environment.SetEnvironmentVariable("RateLimiting__VisitPermitLimit", "100000");
         Environment.SetEnvironmentVariable("Cors__AllowedOrigins__0", TestWebApplicationFactory.AllowedOrigin);
         Environment.SetEnvironmentVariable("App__FrontendBaseUrl", "http://app.test");
         Environment.SetEnvironmentVariable("Storage__Local__RootPath", MediaRoot);
@@ -27,6 +28,8 @@ public sealed class PostgresApiFactory : WebApplicationFactory<Program>
         Environment.SetEnvironmentVariable("Notifications__DispatchIntervalSeconds", "0");
         // No hourly subscription task either: the tests run it themselves (Phase 6, D44).
         Environment.SetEnvironmentVariable("Subscriptions__CheckIntervalMinutes", "0");
+        // No background writing of the system logs: the tests write them on demand (Phase 6, D48).
+        Environment.SetEnvironmentVariable("SystemLogs__FlushIntervalSeconds", "0");
     }
 
     /// <summary>Temporary folder of this test run's uploaded images (never the developer's media folder).</summary>

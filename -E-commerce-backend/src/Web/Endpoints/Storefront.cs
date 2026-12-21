@@ -1,4 +1,5 @@
 using CleanArchitecture.Application.Common.Models;
+using CleanArchitecture.Application.Features.Dashboard;
 using CleanArchitecture.Application.Features.Delivery;
 using CleanArchitecture.Application.Features.Storefront;
 using CleanArchitecture.Domain.Constants;
@@ -25,6 +26,7 @@ public class Storefront : IEndpointGroup
         groupBuilder.MapGet(GetStorefrontProduct, "products/{id:int}");
         groupBuilder.MapGet(GetStorefrontGovernorates, "governorates");
         groupBuilder.MapGet(GetStorefrontDeliveryMethods, "delivery-methods");
+        groupBuilder.MapPost(RecordStorefrontVisit, "visits").RequireRateLimiting(RateLimitingPolicies.Visits);
     }
 
     [EndpointSummary("Shop identity")]
@@ -53,6 +55,18 @@ public class Storefront : IEndpointGroup
     [EndpointSummary("Governorates")]
     [EndpointDescription("The 24 Tunisian governorates accepted in a delivery address (for the address form list).")]
     public static Ok<IReadOnlyList<string>> GetStorefrontGovernorates() => TypedResults.Ok(TunisianGovernorates.All);
+
+    [EndpointSummary("Page view (audience)")]
+    [EndpointDescription(
+        "Sent by the storefront on every page: visitorId (a random id the browser keeps) and productId on a product page. " +
+        "Counts visits and product views for the shop's dashboard (D51). Nothing identifies the person. 204; 429 beyond " +
+        "the per-IP limit.")]
+    public static async Task<NoContent> RecordStorefrontVisit(
+        RecordVisitCommand command, ISender sender, CancellationToken cancellationToken)
+    {
+        await sender.Send(command, cancellationToken);
+        return TypedResults.NoContent();
+    }
 
     [EndpointSummary("Delivery methods")]
     [EndpointDescription("The shop's active delivery methods (name, type, fee, free delivery threshold, governorates served, delay), for the checkout.")]

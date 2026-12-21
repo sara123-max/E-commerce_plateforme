@@ -18,6 +18,14 @@ export const Permissions = {
   CustomersManage: 'customers.manage',
   /** Create, change and delete the shop's promo codes (D35). */
   CouponsManage: 'coupons.manage',
+  /** KPIs and analytics, revenue included (D36). */
+  DashboardView: 'dashboard.view',
+  /** See the subscription state and limits — every role (D50). */
+  SubscriptionRead: 'subscription.read',
+  /** Request, renew or cancel the subscription — Owner only. */
+  SubscriptionManage: 'subscription.manage',
+  /** The shop's audit log (D49). */
+  AuditRead: 'audit.read',
 } as const
 
 export type Permission = (typeof Permissions)[keyof typeof Permissions]

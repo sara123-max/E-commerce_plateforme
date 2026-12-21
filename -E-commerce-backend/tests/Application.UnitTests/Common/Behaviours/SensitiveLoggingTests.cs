@@ -1,7 +1,6 @@
 using CleanArchitecture.Application.Common.Behaviours;
 using CleanArchitecture.Application.Common.Exceptions;
 using CleanArchitecture.Application.Common.Interfaces;
-using CleanArchitecture.Application.Common.Models;
 using CleanArchitecture.Application.Features.Auth.Registration;
 using Microsoft.Extensions.Logging;
 
@@ -19,11 +18,23 @@ public class SensitiveLoggingTests
     {
         var logger = new CapturingLogger<StartRegistrationCommand>();
 
-        await new LoggingBehaviour<StartRegistrationCommand>(logger, new AnonymousUser(), new NoIdentity())
+        await new LoggingBehaviour<StartRegistrationCommand>(logger, new AnonymousUser())
             .Process(Request, CancellationToken.None);
 
         logger.Messages.ShouldNotBeEmpty();
         logger.Messages.ShouldAllBe(m => !m.Contains(Secret) && !m.Contains("amina@mail.tn"));
+    }
+
+    [Test]
+    public async Task The_request_logger_writes_the_account_id_but_never_its_contact()
+    {
+        var logger = new CapturingLogger<StartRegistrationCommand>();
+
+        await new LoggingBehaviour<StartRegistrationCommand>(logger, new SignedInUser())
+            .Process(Request, CancellationToken.None);
+
+        logger.Messages.ShouldHaveSingleItem().ShouldContain(SignedInUser.AccountId);
+        logger.Messages.ShouldAllBe(m => !m.Contains('@'));
     }
 
     [Test]
@@ -71,12 +82,11 @@ public class SensitiveLoggingTests
         public List<string>? Roles => null;
     }
 
-    private sealed class NoIdentity : IIdentityService
+    private sealed class SignedInUser : IUser
     {
-        public Task<string?> GetUserNameAsync(string userId) => Task.FromResult<string?>(null);
-        public Task<bool> IsInRoleAsync(string userId, string role) => Task.FromResult(false);
-        public Task<bool> AuthorizeAsync(string userId, string policyName) => Task.FromResult(false);
-        public Task<(Result Result, string UserId)> CreateUserAsync(string userName, string password) => throw new NotSupportedException();
-        public Task<Result> DeleteUserAsync(string userId) => throw new NotSupportedException();
+        public const string AccountId = "57c5a2d3-e778-4dcf-9ad5-df576827e078";
+
+        public string? Id => AccountId;
+        public List<string>? Roles => null;
     }
 }

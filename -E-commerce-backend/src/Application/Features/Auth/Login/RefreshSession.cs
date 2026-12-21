@@ -84,17 +84,31 @@ public sealed record LogoutCommand(string? RefreshToken) : IRequest;
 public sealed class LogoutCommandHandler : IRequestHandler<LogoutCommand>
 {
     private readonly IRefreshTokenService _refreshTokens;
+    private readonly IUserAccounts _accounts;
+    private readonly AuditTrail _audit;
 
-    public LogoutCommandHandler(IRefreshTokenService refreshTokens)
+    public LogoutCommandHandler(IRefreshTokenService refreshTokens, IUserAccounts accounts, AuditTrail audit)
     {
         _refreshTokens = refreshTokens;
+        _accounts = accounts;
+        _audit = audit;
     }
 
     public async Task Handle(LogoutCommand request, CancellationToken cancellationToken)
     {
-        if (!string.IsNullOrWhiteSpace(request.RefreshToken))
+        if (string.IsNullOrWhiteSpace(request.RefreshToken))
         {
-            await _refreshTokens.RevokeAsync(request.RefreshToken, "logout", cancellationToken);
+            return;
+        }
+
+        // US-064: every logout is traced (account, shop, time, IP) — never the token itself.
+        var session = await _refreshTokens.RevokeAsync(request.RefreshToken, "logout", cancellationToken);
+        if (session is not null)
+        {
+            var account = await _accounts.GetAccountAsync(session.UserId, cancellationToken);
+            await _audit.WriteNowAsync(
+                new AuditEntry(AuditActions.Logout, session.UserId, account?.Email ?? account?.Phone, IpAddress: null, session.StoreId),
+                cancellationToken);
         }
     }
 }

@@ -72,7 +72,7 @@ public sealed class MerchantSubscriptionReader
         var running = await SubscriptionRules.RunningAsync(_context, now, cancellationToken);
         var next = await SubscriptionRules.NextAsync(_context, now, cancellationToken);
         var pending = await SubscriptionRules.PendingAsync(_context, cancellationToken);
-        var usage = await SubscriptionRules.UsageAsync(_context, running, cancellationToken);
+        var usage = await SubscriptionRules.UsageAsync(_context, running, now, cancellationToken);
         var hasPaid = await _context.Subscriptions.AnyAsync(s => s.PlanId != null && s.ConfirmedAt != null, cancellationToken);
 
         var runningPaid = running is { IsTrial: false };

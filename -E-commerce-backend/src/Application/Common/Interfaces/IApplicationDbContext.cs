@@ -13,9 +13,11 @@ public interface IApplicationDbContext
     DbSet<RefreshToken> RefreshTokens { get; }
     DbSet<PendingRegistration> PendingRegistrations { get; }
     DbSet<PasswordResetCode> PasswordResetCodes { get; }
+    DbSet<SystemLog> SystemLogs { get; }
 
     // Tenant-owned (StoreId)
     DbSet<StoreMember> StoreMembers { get; }
+    DbSet<StaffInvitation> StaffInvitations { get; }
     DbSet<Customer> Customers { get; }
     DbSet<CustomerAddress> CustomerAddresses { get; }
     DbSet<CustomerRegistration> CustomerRegistrations { get; }
@@ -35,6 +37,8 @@ public interface IApplicationDbContext
     DbSet<CustomerNote> CustomerNotes { get; }
     DbSet<Notification> Notifications { get; }
     DbSet<Coupon> Coupons { get; }
+    DbSet<StoreVisit> StoreVisits { get; }
+    DbSet<ProductView> ProductViews { get; }
 
     Task<int> SaveChangesAsync(CancellationToken cancellationToken);
 

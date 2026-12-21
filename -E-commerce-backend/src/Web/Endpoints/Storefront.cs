@@ -1,6 +1,7 @@
 using CleanArchitecture.Application.Common.Models;
 using CleanArchitecture.Application.Features.Dashboard;
 using CleanArchitecture.Application.Features.Delivery;
+using CleanArchitecture.Application.Features.Homepage;
 using CleanArchitecture.Application.Features.Storefront;
 using CleanArchitecture.Domain.Constants;
 using Microsoft.AspNetCore.Http.HttpResults;
@@ -21,6 +22,7 @@ public class Storefront : IEndpointGroup
         groupBuilder.RequireStorefrontHost();
 
         groupBuilder.MapGet(GetStorefront);
+        groupBuilder.MapGet(GetStorefrontHomepage, "homepage");
         groupBuilder.MapGet(GetStorefrontCategories, "categories");
         groupBuilder.MapGet(GetStorefrontProducts, "products");
         groupBuilder.MapGet(GetStorefrontProduct, "products/{id:int}");
@@ -33,6 +35,13 @@ public class Storefront : IEndpointGroup
     [EndpointDescription("Name, logo, contact and currency of the shop of the current address.")]
     public static async Task<Ok<StorefrontInfoDto>> GetStorefront(ISender sender, CancellationToken cancellationToken) =>
         TypedResults.Ok(await sender.Send(new GetStorefrontQuery(), cancellationToken));
+
+    [EndpointSummary("Home page")]
+    [EndpointDescription(
+        "Visible sections in page order (Slider, FeaturedProducts, Promotions, NewArrivals), the slides (none: show the " +
+        "automatic banner) and the active featured products. Promotions and NewArrivals come from the catalogue.")]
+    public static async Task<Ok<PublicHomepageDto>> GetStorefrontHomepage(ISender sender, CancellationToken cancellationToken) =>
+        TypedResults.Ok(await sender.Send(new GetPublicHomepageQuery(), cancellationToken));
 
     [EndpointSummary("Categories of the shop")]
     [EndpointDescription("Flat list with parentId and the number of products on sale in each category.")]

@@ -5,6 +5,7 @@ import { storefrontClient } from './client'
 import type {
   PublicCategory,
   PublicDeliveryMethod,
+  PublicHomepage,
   PublicProduct,
   PublicProductFilters,
   PublicProductListItem,
@@ -29,6 +30,7 @@ export function productsQueryString(filters: PublicProductFilters): string {
 
 export const storefrontCatalogueApi = {
   info: () => storefrontClient.get<StorefrontInfo>('/storefront'),
+  homepage: () => storefrontClient.get<PublicHomepage>('/storefront/homepage'),
   categories: () =>
     storefrontClient.get<PublicCategory[]>('/storefront/categories'),
   products: (filters: PublicProductFilters) =>
@@ -49,6 +51,7 @@ export const storefrontCatalogueApi = {
 export const storefrontKeys = {
   all: () => ['storefront', getCurrentShop()] as const,
   info: () => [...storefrontKeys.all(), 'info'] as const,
+  homepage: () => [...storefrontKeys.all(), 'homepage'] as const,
   categories: () => [...storefrontKeys.all(), 'categories'] as const,
   products: (filters: PublicProductFilters) =>
     [...storefrontKeys.all(), 'products', filters] as const,
@@ -62,6 +65,16 @@ export function useStorefrontInfo() {
     queryKey: storefrontKeys.info(),
     queryFn: storefrontCatalogueApi.info,
     staleTime: 5 * 60_000,
+    retry: false,
+  })
+}
+
+/** The merchant's home page (D55). On an error the automatic page is shown (see ShopHomePage). */
+export function usePublicHomepage() {
+  return useQuery({
+    queryKey: storefrontKeys.homepage(),
+    queryFn: storefrontCatalogueApi.homepage,
+    staleTime: 60_000,
     retry: false,
   })
 }

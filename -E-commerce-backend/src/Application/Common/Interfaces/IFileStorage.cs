@@ -10,6 +10,9 @@ public interface IFileStorage
     /// <summary>Saves <paramref name="content"/> under <paramref name="key"/> (the key must not exist yet).</summary>
     Task SaveAsync(string key, byte[] content, CancellationToken cancellationToken);
 
+    /// <summary>The file's content, or null when it does not exist (e.g. to copy a product photo, D55).</summary>
+    Task<byte[]?> ReadAsync(string key, CancellationToken cancellationToken);
+
     /// <summary>Deletes the file. Does nothing when it does not exist.</summary>
     Task DeleteAsync(string key, CancellationToken cancellationToken);
 

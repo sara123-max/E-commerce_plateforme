@@ -3,6 +3,7 @@ import {
   FolderTree,
   History,
   LayoutGrid,
+  LayoutTemplate,
   Package,
   ShoppingCart,
   TicketPercent,
@@ -71,6 +72,12 @@ export const dashboardNav: DashboardNavItem[] = [
     label: 'Livraison',
     icon: Truck,
     permission: Permissions.DeliveryManage,
+  },
+  {
+    to: '/dashboard/homepage',
+    label: "Page d'accueil",
+    icon: LayoutTemplate,
+    permission: Permissions.ThemesManage,
   },
   {
     to: '/dashboard/team',

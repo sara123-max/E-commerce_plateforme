@@ -219,7 +219,7 @@ public sealed class MerchantSubscriptionCommandHandlers :
 
             if (await SubscriptionRules.NextAsync(_context, now, cancellationToken) is not null)
             {
-                throw new DomainException("La période suivante est déjà payée : contactez TuniShop pour l'annuler.");
+                throw new DomainException("La période suivante est déjà payée : contactez TUNIshop pour l'annuler.");
             }
 
             running.RequestCancellation(UserId(), now);

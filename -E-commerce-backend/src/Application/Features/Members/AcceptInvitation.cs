@@ -44,7 +44,7 @@ internal static class InvitationLinks
 // ---------------------------------------------------------------- Lookup (invitation page)
 
 /// <param name="Contact">Masked ("a***@mail.tn"): the page confirms who the link is for without revealing it fully.</param>
-/// <param name="HasAccount">A TuniShop account already uses this contact: the page asks for its password only.</param>
+/// <param name="HasAccount">A TUNIshop account already uses this contact: the page asks for its password only.</param>
 public sealed record InvitationPreviewDto(
     string StoreName, StoreRole Role, VerificationChannel Channel, string Contact, DateTimeOffset ExpiresAt, bool HasAccount);
 

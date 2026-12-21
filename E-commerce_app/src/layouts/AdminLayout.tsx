@@ -18,6 +18,7 @@ import {
 import { useSession } from '@/features/auth/session/use-session'
 import { useSignOut } from '@/features/auth/session/use-sign-out'
 import { cn } from '@/lib/utils'
+import { TuniShopLogo } from '@/components/shared/TuniShopLogo'
 
 interface AdminNavItem {
   to: string
@@ -52,7 +53,7 @@ export function AdminLayout() {
             to="/admin"
             className="text-primary text-xl font-bold tracking-tight"
           >
-            TUNishop
+            <TuniShopLogo />
           </Link>
           <span className="ml-2 rounded-md bg-[#D9E1F1] px-2 py-0.5 text-[11px] font-semibold text-[#1E2E4F]">
             ADMIN
@@ -155,7 +156,7 @@ function MobileNav({
         >
           <div className="flex h-16 items-center justify-between px-4">
             <DialogPrimitive.Title className="text-primary text-xl font-bold tracking-tight">
-              TUNishop
+              <TuniShopLogo />
             </DialogPrimitive.Title>
             <DialogPrimitive.Close
               aria-label="Fermer le menu"

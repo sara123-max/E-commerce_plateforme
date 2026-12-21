@@ -9,6 +9,7 @@ import { LoginPage } from '@/features/auth/pages/LoginPage'
 import { ForgotPasswordPage } from '@/features/auth/pages/ForgotPasswordPage'
 import { ResetPasswordPage } from '@/features/auth/pages/ResetPasswordPage'
 import { AcceptInvitationPage } from '@/features/auth/pages/AcceptInvitationPage'
+import { HomepageEditorPage } from '@/features/homepage/HomepageEditorPage'
 import { TeamPage } from '@/features/team/TeamPage'
 import { RegistrationFlowRoute } from '@/features/auth/register/RegistrationFlowRoute'
 import { RegisterAccountPage } from '@/features/auth/register/RegisterAccountPage'
@@ -90,6 +91,7 @@ export const routes: RouteObject[] = [
           { path: 'subscription', element: <SubscriptionPage /> },
           { path: 'audit', element: <AuditLogPage /> },
           { path: 'team', element: <TeamPage /> },
+          { path: 'homepage', element: <HomepageEditorPage /> },
           { path: 'products', element: <ProductsPage /> },
           { path: 'products/new', element: <ProductFormPage /> },
           { path: 'products/:productId', element: <ProductFormPage /> },

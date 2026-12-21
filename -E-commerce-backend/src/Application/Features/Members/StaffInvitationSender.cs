@@ -39,17 +39,17 @@ public sealed class StaffInvitationSender
             if (invitation.Channel == VerificationChannel.Email)
             {
                 var body =
-                    $"Bonjour,\n\nVous êtes invité(e) à rejoindre l'équipe de la boutique « {storeName} » sur TuniShop, " +
+                    $"Bonjour,\n\nVous êtes invité(e) à rejoindre l'équipe de la boutique « {storeName} » sur TUNIshop, " +
                     $"avec le rôle {role}.\n\nOuvrez ce lien pour accepter l'invitation (valable {days} jours, utilisable une seule fois) :\n{link}\n\n" +
-                    "Si vous ne connaissez pas cette boutique, ignorez ce message.\n\nL'équipe TuniShop";
+                    "Si vous ne connaissez pas cette boutique, ignorez ce message.\n\nL'équipe TUNIshop";
 
-                await _email.SendAsync(invitation.Contact, $"Invitation à rejoindre {storeName} sur TuniShop", body, cancellationToken);
+                await _email.SendAsync(invitation.Contact, $"Invitation à rejoindre {storeName} sur TUNIshop", body, cancellationToken);
             }
             else
             {
                 await _sms.SendAsync(
                     invitation.Contact,
-                    $"TuniShop : vous êtes invité(e) à rejoindre « {storeName} » ({role}). Lien valable {days} jours : {link}",
+                    $"TUNIshop : vous êtes invité(e) à rejoindre « {storeName} » ({role}). Lien valable {days} jours : {link}",
                     cancellationToken);
             }
         }

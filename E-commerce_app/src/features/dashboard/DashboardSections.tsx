@@ -1,4 +1,4 @@
-import { useId, type ReactNode } from 'react'
+import { useId, type CSSProperties, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import {
   ArrowDownRight,
@@ -490,11 +490,30 @@ export function MostViewedList({ data }: { data: MostViewedProducts }) {
   )
 }
 
-const rankStyles = [
-  'bg-primary text-primary-foreground',
-  'bg-primary text-primary-foreground',
-  'bg-primary text-primary-foreground',
-]
+/** How far ranks 1 to 4 drift from the theme colour toward the teal tint
+ *  (subtle: rank 1 is pure blue, rank 4 a blue-teal). Rank 5+ badges stay grey. */
+const rankDrift = [0, 14, 28, 42]
+
+const mix = (from: string, to: string, percent: number) =>
+  `color-mix(in oklab, ${from} ${100 - percent}%, ${to})`
+
+function rankBadgeStyle(index: number): CSSProperties | undefined {
+  const drift = rankDrift[index]
+  return drift === undefined
+    ? undefined
+    : {
+        backgroundColor: mix('var(--primary)', 'var(--rank-tint)', drift),
+        color: 'var(--primary-foreground)',
+      }
+}
+
+function rankAvatarStyle(index: number): CSSProperties {
+  const drift = rankDrift[Math.min(index, rankDrift.length - 1)]
+  return {
+    backgroundColor: mix('var(--dash-soft)', 'var(--rank-tint-soft)', drift),
+    color: mix('var(--dash-soft-ink)', 'var(--rank-tint-ink)', drift),
+  }
+}
 
 export function LoyalCustomersTable({
   customers,
@@ -539,8 +558,9 @@ export function LoyalCustomersTable({
                 <span
                   className={cn(
                     'inline-flex size-6 items-center justify-center rounded-md text-xs font-bold',
-                    rankStyles[index] ?? 'bg-slate-100 text-slate-600'
+                    index >= rankDrift.length && 'bg-slate-100 text-slate-600'
                   )}
+                  style={rankBadgeStyle(index)}
                 >
                   {index + 1}
                 </span>
@@ -549,7 +569,8 @@ export function LoyalCustomersTable({
                 <div className="flex items-center gap-2.5">
                   <span
                     aria-hidden
-                    className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[var(--dash-soft)] text-xs font-semibold text-[var(--dash-soft-ink)]"
+                    className="flex size-8 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
+                    style={rankAvatarStyle(index)}
                   >
                     {initials(customer.fullName)}
                   </span>

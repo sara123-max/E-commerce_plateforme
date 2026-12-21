@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
+import { TuniShopLogo } from '@/components/shared/TuniShopLogo'
 
-/** White card of the authentication pages: TUNishop wordmark, small heading, big title. */
+/** White card of the authentication pages: TUNIshop wordmark, small heading, big title. */
 export function AuthCard({
   eyebrow,
   title,
@@ -27,9 +28,9 @@ export function AuthCard({
     <div className="bg-card text-card-foreground rounded-2xl border p-6 shadow-[0_8px_30px_rgb(0_0_0/0.06)] sm:p-8">
       <Link
         to="/"
-        className="text-primary text-2xl font-semibold tracking-tight"
+        className="text-primary inline-flex text-2xl font-semibold tracking-tight"
       >
-        TUNishop
+        <TuniShopLogo markClassName="size-9" />
       </Link>
       {eyebrow ? (
         <p className="text-muted-foreground mt-5 text-sm">{eyebrow}</p>

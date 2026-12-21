@@ -80,6 +80,15 @@ public static class AuditActions
     public const string StoreSuspended = "Store.Suspended";
     public const string StoreReactivated = "Store.Reactivated";
 
+    /// <summary>The home page was published (US-072, D55): sections, number of slides, featured products.</summary>
+    public const string HomepageUpdated = "Homepage.Updated";
+
+    /// <summary>The shop went back to the automatic home page; its own page is kept (D55).</summary>
+    public const string HomepageAutomaticEnabled = "Homepage.AutomaticEnabled";
+
+    /// <summary>The shop shows its own home page again (D55).</summary>
+    public const string HomepageAutomaticDisabled = "Homepage.AutomaticDisabled";
+
     // Phase 6 audit (US-064…067, D49)
     public const string Logout = "Auth.Logout";
     public const string OrderCreated = "Order.Created";

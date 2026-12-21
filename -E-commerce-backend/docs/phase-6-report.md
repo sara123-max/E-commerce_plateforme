@@ -138,9 +138,11 @@ Optional / later:
 - System logs: a Warning that happens while the queue is full (10,000 lines) is dropped (the API never waits for its logs).
 - Visits: no retention purge yet for `StoreVisits` / `ProductViews`; staff previewing the storefront are counted; bots
   are only limited by the per-IP rate. A privacy-notice line about the visitor id is a legal point to check per shop.
-- Tests: `PostgresTestBase` uses a fixed date (2026-12-17) for some seeded trials; after 2026-12-31 those trials are over
-  and a few older tests may need a moving date.
-- Your local Super Admin seed password does not meet the password rules (startup warning) — change it in your user-secrets.
+- Tests: `PostgresTestBase` uses a fixed date (2026-12-17) for its seeded trials. Checked on 2026-12-21: only
+  `TenantIsolationTests` (no clock) and `TenantResolverTests` (its own test clock starting at that date) use it, so
+  nothing depends on the real date and no change is needed after 2026-12-31.
+- Your local Super Admin seed password does not meet the password rules (startup warning) — change it in your user-secrets
+  (8+ characters, an uppercase letter, a lowercase letter and a digit); the account is created at the next start.
 
 ## 12. Commands
 
@@ -188,5 +190,5 @@ Built step by step, each step checked by you (lint, type check, Vitest and build
 | 4 | **Super Admin area** (`/admin`): shops (detail, suspend with reason, reactivate, support access with "Quitter l'accès support"), pending payments (confirm with amount and note), subscriptions, plans (create, edit, offer / withdraw), audit log, monitoring (with "Non mesuré"), system logs |
 
 Closing changes: request log lines now write the account id only, never its e-mail or phone (`LoggingBehaviour`,
-`PerformanceBehaviour`). `src/features/admin/pages/AdminHomePage.tsx` (temporary Phase 2 page) is no longer used and can
-be deleted.
+`PerformanceBehaviour`). `src/features/admin/pages/AdminHomePage.tsx` (temporary Phase 2 page) was unused and
+has been deleted (2026-12-21).

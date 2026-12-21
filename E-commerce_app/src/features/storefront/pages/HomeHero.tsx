@@ -21,8 +21,8 @@ interface Slide {
 /**
  * Banner at the top of the shop's home page (automatic, D23): the shop's emblem, a large title, a short text,
  * a button, and on each side a photo of one of the shop's own products. A welcome slide (with the newest
- * products' photos) and, when the shop has some, one for its promotions. The homepage editor (US-072) will let merchants choose
- * their own photos and texts.
+ * products' photos) and, when the shop has some, one for its promotions. Shown when the merchant has no slide of their
+ * own in the home page editor (D55, see HomeSlides).
  */
 export function HomeHero({ shop }: { shop: StorefrontInfo }) {
   const newest = usePublicProducts({ sort: 'Newest', pageSize: 8 })

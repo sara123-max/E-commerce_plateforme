@@ -288,7 +288,7 @@ function ShopFooter({ shop }: { shop: StorefrontInfo }) {
         )}
       >
         © {year} {shop.name} · Paiement à la livraison · Boutique propulsée par
-        TuniShop
+        TUNIshop
       </div>
     </footer>
   )

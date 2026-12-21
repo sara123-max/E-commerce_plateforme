@@ -25,7 +25,7 @@ public static class ShopAccessCodes
     public const string SuspendedTitle = "Boutique suspendue.";
 
     public const string SuspendedDetail =
-        "Votre boutique a été suspendue par l'équipe TuniShop. Ses données sont conservées. Contactez le support pour la réactiver.";
+        "Votre boutique a été suspendue par l'équipe TUNIshop. Ses données sont conservées. Contactez le support pour la réactiver.";
 
     public const string SubscriptionInactiveTitle = "Abonnement inactif.";
 

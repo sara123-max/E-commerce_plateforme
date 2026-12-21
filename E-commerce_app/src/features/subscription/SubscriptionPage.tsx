@@ -523,7 +523,7 @@ function PendingCard({
           <strong>
             {request.price !== null ? formatPrice(request.price) : 'le montant'}
           </strong>{' '}
-          à l'équipe TuniShop (virement, espèces ou chèque). Votre formule sera
+          à l'équipe TUNIshop (virement, espèces ou chèque). Votre formule sera
           activée dès la confirmation du paiement ; votre période en cours
           continue jusque-là.
         </p>
@@ -762,7 +762,7 @@ function confirmText(
   const end = state.current ? periodEnd(state.current) : null
   switch (action.kind) {
     case 'request':
-      return `${billingPeriodLabels[action.period]} · ${formatPrice(planPrice(action.plan, action.period))}. Le paiement se fait hors ligne auprès de l'équipe TuniShop ; la formule sera activée dès sa confirmation.`
+      return `${billingPeriodLabels[action.period]} · ${formatPrice(planPrice(action.plan, action.period))}. Le paiement se fait hors ligne auprès de l'équipe TUNIshop ; la formule sera activée dès sa confirmation.`
     case 'renew':
       return 'Une nouvelle période de votre dernière formule sera demandée. Elle commencera à la fin de la période en cours, dès la confirmation de votre paiement.'
     case 'cancel':

@@ -275,7 +275,7 @@ function confirmText(pending: Pending | null) {
       return {
         title: `Retirer ${name} de l'équipe ?`,
         description:
-          "Son accès à cette boutique est supprimé. Son compte TuniShop n'est pas supprimé (il peut appartenir à d'autres boutiques).",
+          "Son accès à cette boutique est supprimé. Son compte TUNIshop n'est pas supprimé (il peut appartenir à d'autres boutiques).",
         confirmLabel: "Retirer de l'équipe",
       }
   }

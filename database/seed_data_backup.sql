@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict C4X14qAXpiC4RvwlnYd0BZ5NoJUuuXpOLXVI1gF4QUlIp7DLBAXTlIuMy4P3AZd
+\restrict 0r4bjD8JrOyeAAnwfh5AljQYCxNCj5TuiJBdx9UdGDqFxIrIBay5AoDpjfVlDS7
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.6
@@ -20,60 +20,69 @@ SET client_min_messages = warning;
 SET row_security = off;
 
 --
--- Data for Name: AspNetRoles; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetRoles; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."AspNetRoles" ("Id", "Name", "NormalizedName", "ConcurrencyStamp") VALUES ('d02d0ea1-908e-401f-b0a7-4057d598af6b', 'SuperAdmin', 'SUPERADMIN', 'b30f695a-61c4-456e-9fd4-6025821a9892');
 
 
 --
--- Data for Name: AspNetRoleClaims; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetRoleClaims; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 
 
 --
--- Data for Name: AspNetUsers; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetUsers; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('57c5a2d3-e778-4dcf-9ad5-df576827e078', 'sara', 'Staff', false, 'nom@email.com', 'NOM@EMAIL.COM', 'nom@email.com', 'NOM@EMAIL.COM', true, 'AQAAAAIAAYagAAAAEBqAj6SVJFd788Pg7RVGIf0BHy6oZ/MnMhkuy+QC/YrNSZdO/43e+zKxopY46zhQZA==', 'JFKJPW2YU5TFAEAZO42HFCZ7UQ76VVHO', '83309c00-b08a-432b-9b3f-637a681c7f86', NULL, false, false, NULL, true, 0);
-INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('835741e1-be38-433a-970f-282be0e9ad7a', 'sarra benslimen', 'Customer', false, '1:sara1.bs@gmail.com', '1:SARA1.BS@GMAIL.COM', 'sara1.bs@gmail.com', 'SARA1.BS@GMAIL.COM', true, 'AQAAAAIAAYagAAAAEA9xoSOVxLdWsetk3MdcQM3k6RdCjr5VIdxPhyrSC1/5r4O1/lWzvL1gka8DhwFMdA==', '5PHFOIDJO7JJ6N6Y2DLMLCB22RURZGCS', '72f3b478-35c4-4edd-b233-bc4890f88201', NULL, false, false, NULL, true, 0);
 INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('348a793e-83f6-45b3-a8df-504516e737ea', 'isra Bs', 'Customer', false, '1:isra1.bs@gmail.com', '1:ISRA1.BS@GMAIL.COM', 'isra1.bs@gmail.com', 'ISRA1.BS@GMAIL.COM', true, 'AQAAAAIAAYagAAAAEM5AgA7BN8zYS/LZgABMuJqznf0+hXOAFE6bsGY7fwQR3L6dR+onKYfph19oc+YcuA==', '4JCDP5UAISB2APE7IVG4ZJSVR75ZGLVR', 'aab2ca13-9669-4358-98a8-98d1494f8ffb', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'Super Admin', 'PlatformAdmin', false, 'admin@gmail.com', 'ADMIN@GMAIL.COM', 'admin@gmail.com', 'ADMIN@GMAIL.COM', true, 'AQAAAAIAAYagAAAAELsIdWS2SitjA1p2BZ00ywOjvZIOF+k6BPAAUNNKtEDmfzAaYwTvzcIjQadsCJeEnA==', 'AZFEWYUXI6U2SILJUKGMD5IP4TVY7GUF', '5f16be6d-c9e5-462f-b0f7-132d01806511', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'Fashion Girl', 'Staff', false, 'fashiongirl@tunishop.local', 'FASHIONGIRL@TUNISHOP.LOCAL', 'fashiongirl@tunishop.local', 'FASHIONGIRL@TUNISHOP.LOCAL', true, 'AQAAAAIAAYagAAAAENYSn+5dlg5A4eHDzZ3EeZgWVEMd3nONC57L0hQydnwu3uOxLrHiHFNTUJmBkcgB+w==', 'FFON7TXBO4IE47HJ3ZQ4SOYDNWKTT5UY', 'ac66e52f-3d1b-4a0c-baa0-7cb85fe713f9', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'Sarra Jlassi', 'Customer', false, '2:sarra@client.local', '2:SARRA@CLIENT.LOCAL', 'sarra@client.local', 'SARRA@CLIENT.LOCAL', true, 'AQAAAAIAAYagAAAAEPGjnk/ow4lepp/JivOkuuBCQ7bkkHewNdIasFi1mR3saiYyqskvO8UNM+ee0uzNmQ==', 'AVMFKL2JB7OGXRW5DHVY5E4VOSHTZBDP', '4c19431e-bb51-42f8-aafb-6b8b4ac8a2ae', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('bd241638-f794-4ea9-a9db-731d9aa1f85f', 'Mariem Gharbi', 'Customer', false, '2:mariem@client.local', '2:MARIEM@CLIENT.LOCAL', 'mariem@client.local', 'MARIEM@CLIENT.LOCAL', true, 'AQAAAAIAAYagAAAAEE05RT/SMkvvp/pIGNf4hExDXJtSuV1zOk/I6XE+Mp7MgeGyAROfCLQkK3rEv5b+Gw==', '5GX5YIMTB2JKJAZVEAM5XGZCCW5ST5A2', '829658df-6700-4695-86ff-da4b260fe62e', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'Nour Hammami', 'Customer', false, '2:nour@client.local', '2:NOUR@CLIENT.LOCAL', 'nour@client.local', 'NOUR@CLIENT.LOCAL', true, 'AQAAAAIAAYagAAAAEMDWhQRX8tjZqljR8zjbfIDMXPgcEyykGvnDKDPC1MGc5zVpUTgRY5g+bVTSI654Rw==', 'OQ67AIMMX4CACFTXIC6ERPCZZTX65QJ3', '94da7c4b-6cdf-4a8c-b349-342af54039a7', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Amira Ben Salah', 'Customer', false, '2:amira@client.local', '2:AMIRA@CLIENT.LOCAL', 'amira@client.local', 'AMIRA@CLIENT.LOCAL', true, 'AQAAAAIAAYagAAAAENaPbSno9KedWP/g8au38JOkZtx8xIBMyxy/x3V29P83wz3HiXKroJMYzYYYDEfG2A==', 'ZAQ26VXTAMMBWELC5EBMWQ3PYNXGLZFT', '2ebb7ffc-8dd9-43b8-89f5-494be1e5f7b9', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Yasmine Trabelsi', 'Customer', false, '2:yasmine@client.local', '2:YASMINE@CLIENT.LOCAL', 'yasmine@client.local', 'YASMINE@CLIENT.LOCAL', true, 'AQAAAAIAAYagAAAAEHSvP9unVQuvawl9oYa9FoKAjvQ/ikyxcf1OZK8EdDVVtmmBS1SC5FLXBz+G54R1FQ==', 'DX3ABU7WZBQV6PSLTIE5T67J3JU3XN24', '663547d3-4c7b-4206-9860-57bb741b3ff3', NULL, false, false, NULL, true, 0);
+INSERT INTO public."AspNetUsers" ("Id", "FullName", "Kind", "IsDisabled", "UserName", "NormalizedUserName", "Email", "NormalizedEmail", "EmailConfirmed", "PasswordHash", "SecurityStamp", "ConcurrencyStamp", "PhoneNumber", "PhoneNumberConfirmed", "TwoFactorEnabled", "LockoutEnd", "LockoutEnabled", "AccessFailedCount") VALUES ('835741e1-be38-433a-970f-282be0e9ad7a', 'sarra benslimen', 'Customer', false, '1:sara1.bs@gmail.com', '1:SARA1.BS@GMAIL.COM', 'sara1.bs@gmail.com', 'SARA1.BS@GMAIL.COM', true, 'AQAAAAIAAYagAAAAEA9xoSOVxLdWsetk3MdcQM3k6RdCjr5VIdxPhyrSC1/5r4O1/lWzvL1gka8DhwFMdA==', '5PHFOIDJO7JJ6N6Y2DLMLCB22RURZGCS', '47484f9d-b1ed-494a-9e67-e58a311d018e', NULL, false, false, NULL, true, 0);
 
 
 --
--- Data for Name: AspNetUserClaims; Type: TABLE DATA; Schema: public; Owner: -
---
-
-
-
---
--- Data for Name: AspNetUserLogins; Type: TABLE DATA; Schema: public; Owner: -
---
-
-
-
---
--- Data for Name: AspNetUserRoles; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetUserClaims; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 
 
 --
--- Data for Name: AspNetUserTokens; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetUserLogins; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 
 
 --
--- Data for Name: Stores; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetUserRoles; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
-INSERT INTO public."Stores" ("Id", "Name", "Subdomain", "LogoUrl", "FaviconUrl", "Description", "Address", "Phone", "Email", "Currency", "Language", "TimeZone", "Status", "Created", "CreatedBy", "LastModified", "LastModifiedBy") VALUES (1, 'sara fashion', 'fashion1sara', NULL, NULL, NULL, NULL, NULL, 'nom@email.com', 'TND', 'fr', 'Africa/Tunis', 'Active', '2026-12-17 19:00:51.006947+01', NULL, '2026-12-17 19:00:51.006947+01', NULL);
+INSERT INTO public."AspNetUserRoles" ("UserId", "RoleId") VALUES ('11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'd02d0ea1-908e-401f-b0a7-4057d598af6b');
 
 
 --
--- Data for Name: AuditLogs; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: AspNetUserTokens; Type: TABLE DATA; Schema: public; Owner: postgres
+--
+
+
+
+--
+-- Data for Name: Stores; Type: TABLE DATA; Schema: public; Owner: postgres
+--
+
+INSERT INTO public."Stores" ("Id", "Name", "Subdomain", "LogoUrl", "FaviconUrl", "Description", "Address", "Phone", "Email", "Currency", "Language", "TimeZone", "Status", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "SuspendedAt", "SuspendedByUserId", "SuspensionReason") VALUES (1, 'sara fashion', 'fashion1sara', NULL, NULL, NULL, NULL, NULL, 'nom@email.com', 'TND', 'fr', 'Africa/Tunis', 'Active', '2026-12-17 19:00:51.006947+01', NULL, '2026-12-17 19:00:51.006947+01', NULL, NULL, NULL, NULL);
+INSERT INTO public."Stores" ("Id", "Name", "Subdomain", "LogoUrl", "FaviconUrl", "Description", "Address", "Phone", "Email", "Currency", "Language", "TimeZone", "Status", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "SuspendedAt", "SuspendedByUserId", "SuspensionReason") VALUES (2, 'Fashion Girl', 'fashion-girl', NULL, NULL, NULL, NULL, NULL, 'fashiongirl@tunishop.local', 'TND', 'fr', 'Africa/Tunis', 'Active', '2026-12-20 23:18:54.382448+01', NULL, '2026-12-20 23:18:54.382448+01', NULL, NULL, NULL, NULL);
+
+
+--
+-- Data for Name: AuditLogs; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (1, NULL, NULL, 'n***@email.com', 'Registration.Started', 'PendingRegistration', 'a73011fa-a031-4abe-b885-1b7329be3866', NULL, NULL, '::1', '2026-12-17 18:57:53.20898+01');
@@ -124,31 +133,240 @@ INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action",
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (46, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1011', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-19 19:14:35.352792+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (47, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1011', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-19 19:14:38.099281+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (48, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1011', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-19 19:14:41.812409+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (251, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'nom@email.com', 'Auth.Logout', NULL, NULL, NULL, NULL, '::1', '2026-12-21 01:05:24.566365+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (49, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1011', NULL, '{"to": 7, "from": 5, "stock": 2}', '::1', '2026-12-19 19:14:46.138261+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (50, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-19 19:18:17.755317+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (51, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-19 19:18:35.477296+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (52, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-19 19:18:37.386048+01');
 INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (53, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 7, "from": 4, "stock": 2}', '::1', '2026-12-19 19:24:10.884164+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (54, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'nom@email.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-19 23:04:20.619071+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (55, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'nom@email.com', 'Subscription.Requested', 'Subscription', NULL, NULL, '{"plan": "Starter", "price": 110.000, "period": 1, "renewal": false}', '::1', '2026-12-19 23:31:02.862029+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (56, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra1.bs@gmail.com', 'Order.Created', 'Order', '1015', NULL, '{"lines": 1, "total": 255.000, "coupon": null, "status": "Pending", "reference": "#1015"}', '::1', '2026-12-20 00:02:22.12119+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (57, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'nom@email.com', 'Subscription.RequestWithdrawn', 'Subscription', '2', NULL, '{"PlanName": "Starter", "BillingPeriod": 1}', '::1', '2026-12-20 00:34:58.246136+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (58, NULL, NULL, 'a***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 00:53:41.027605+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (59, NULL, NULL, 'a***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 00:54:59.978212+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (60, NULL, NULL, 'a***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 00:55:50.498329+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (61, NULL, NULL, 'a***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 00:55:52.363949+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (62, NULL, NULL, 'a***@gmail.com', 'Password.ResetRequested', NULL, NULL, NULL, '{"channel": "Email", "accountFound": false}', '::1', '2026-12-20 00:57:06.24425+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (63, NULL, NULL, 'a***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 00:59:42.288015+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (64, NULL, NULL, 'a***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 01:00:47.507218+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (65, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1010', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 01:03:40.369951+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (66, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 01:03:43.049538+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (67, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-20 01:03:44.992513+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (68, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-20 01:03:47.537977+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (69, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-20 01:03:51.168188+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (70, NULL, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'admin@gmail.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 01:16:23.909278+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (71, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1015', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 01:26:47.392029+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (72, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1015', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-20 01:26:50.856208+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (73, NULL, NULL, 'f***@tunishop.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account"}', '::1', '2026-12-20 23:17:45.180705+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (74, NULL, NULL, 'f***@tunishop.local', 'Registration.Started', 'PendingRegistration', '17c2a2d2-dfa2-41e0-8c72-e8d9fead64a1', NULL, NULL, '::1', '2026-12-20 23:17:45.841925+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (75, NULL, NULL, 'f***@tunishop.local', 'Registration.Verified', 'PendingRegistration', '17c2a2d2-dfa2-41e0-8c72-e8d9fead64a1', NULL, NULL, '::1', '2026-12-20 23:18:53.777395+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (76, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Account.Created', 'User', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, NULL, '::1', '2026-12-20 23:18:54.48502+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (77, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Store.Created', 'Store', '2', NULL, '{"Name": "Fashion Girl", "Subdomain": "fashion-girl", "subscription": "Trial"}', '::1', '2026-12-20 23:18:54.491429+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (78, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'StoreMember.Added', 'StoreMember', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '{"role": "Owner"}', '::1', '2026-12-20 23:18:54.493347+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (79, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:22:01.775909+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (80, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '33', '{"CategoryId": 28}', '{"CategoryId": 30}', '::1', '2026-12-20 23:25:25.040659+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (81, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '32', '{"CategoryId": 33}', '{"CategoryId": 29}', '::1', '2026-12-20 23:26:23.738566+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (82, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '31', '{"CategoryId": 32}', '{"CategoryId": 28}', '::1', '2026-12-20 23:26:30.917807+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (83, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '30', '{"CategoryId": 31}', '{"CategoryId": 27}', '::1', '2026-12-20 23:26:37.998961+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (84, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '29', '{"PromoPrice": null}', '{"PromoPrice": 30}', '::1', '2026-12-20 23:28:02.025215+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (85, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '28', '{"CategoryId": 30}', '{"CategoryId": 31}', '::1', '2026-12-20 23:28:15.690188+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (86, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '27', '{"CategoryId": 28}', '{"CategoryId": 31}', '::1', '2026-12-20 23:28:36.155538+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (87, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '26', '{"CategoryId": 30}', '{"CategoryId": null}', '::1', '2026-12-20 23:28:50.304788+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (88, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '25', '{"CategoryId": 29}', '{"CategoryId": 27}', '::1', '2026-12-20 23:29:05.006897+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (89, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '24', '{"CategoryId": 34}', '{"CategoryId": 27}', '::1', '2026-12-20 23:29:15.421401+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (90, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '26', '{"CategoryId": null}', '{"CategoryId": 35}', '::1', '2026-12-20 23:29:45.953579+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (91, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:36:34.599722+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (92, 2, NULL, 'a***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-20 23:36:35.519093+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (93, 2, NULL, 'a***@client.local', 'Registration.Started', 'CustomerRegistration', 'e95760ab-1c49-4890-a851-7eca01b0c4ca', NULL, NULL, '::1', '2026-12-20 23:36:35.85959+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (94, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'a***@client.local', 'Account.Created', 'Customer', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', NULL, NULL, '::1', '2026-12-20 23:37:23.064411+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (95, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'amira@client.local', 'Order.Created', 'Order', '1001', NULL, '{"lines": 2, "total": 131.000, "coupon": null, "status": "Pending", "reference": "#1001"}', '::1', '2026-12-20 23:37:24.247337+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (96, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'amira@client.local', 'Order.Created', 'Order', '1002', NULL, '{"lines": 2, "total": 73.000, "coupon": null, "status": "Pending", "reference": "#1002"}', '::1', '2026-12-20 23:37:24.528849+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (97, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:39:44.242529+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (98, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'a***@client.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:39:45.123223+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (99, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:40:48.548553+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (100, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'a***@client.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:40:49.054192+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (104, 2, NULL, 'y***@client.local', 'Registration.Started', 'CustomerRegistration', 'c4b15223-33f8-42a7-a522-4631fc50c4a1', NULL, NULL, '::1', '2026-12-20 23:40:49.660353+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (107, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'yasmine@client.local', 'Order.Created', 'Order', '1006', NULL, '{"lines": 2, "total": 73.000, "coupon": null, "status": "Pending", "reference": "#1006"}', '::1', '2026-12-20 23:41:40.516939+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (108, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'yasmine@client.local', 'Order.Created', 'Order', '1007', NULL, '{"lines": 2, "total": 104.000, "coupon": null, "status": "Pending", "reference": "#1007"}', '::1', '2026-12-20 23:41:40.638824+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (101, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'amira@client.local', 'Order.Created', 'Order', '1003', NULL, '{"lines": 2, "total": 104.000, "coupon": null, "status": "Pending", "reference": "#1003"}', '::1', '2026-12-20 23:40:49.277232+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (102, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'amira@client.local', 'Order.Created', 'Order', '1004', NULL, '{"lines": 2, "total": 154.000, "coupon": null, "status": "Pending", "reference": "#1004"}', '::1', '2026-12-20 23:40:49.405722+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (103, 2, NULL, 'y***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-20 23:40:49.531885+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (105, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'y***@client.local', 'Account.Created', 'Customer', '2e5b38c5-3e76-4233-8c69-d22583e3f957', NULL, NULL, '::1', '2026-12-20 23:41:40.16368+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (106, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'yasmine@client.local', 'Order.Created', 'Order', '1005', NULL, '{"lines": 2, "total": 131.000, "coupon": null, "status": "Pending", "reference": "#1005"}', '::1', '2026-12-20 23:41:40.400772+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (109, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'yasmine@client.local', 'Order.Created', 'Order', '1008', NULL, '{"lines": 2, "total": 154.000, "coupon": null, "status": "Pending", "reference": "#1008"}', '::1', '2026-12-20 23:41:40.757951+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (110, 2, NULL, 's***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-20 23:41:40.89709+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (111, 2, NULL, 's***@client.local', 'Registration.Started', 'CustomerRegistration', 'b2c4a1c4-bda3-487f-8064-7f7453bc7f2e', NULL, NULL, '::1', '2026-12-20 23:41:41.041247+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (112, 2, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 's***@client.local', 'Account.Created', 'Customer', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', NULL, NULL, '::1', '2026-12-20 23:42:22.396178+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (113, 2, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'sarra@client.local', 'Order.Created', 'Order', '1009', NULL, '{"lines": 2, "total": 131.000, "coupon": null, "status": "Pending", "reference": "#1009"}', '::1', '2026-12-20 23:42:22.635529+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (114, 2, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'sarra@client.local', 'Order.Created', 'Order', '1010', NULL, '{"lines": 2, "total": 73.000, "coupon": null, "status": "Pending", "reference": "#1010"}', '::1', '2026-12-20 23:42:22.790636+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (115, 2, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'sarra@client.local', 'Order.Created', 'Order', '1011', NULL, '{"lines": 2, "total": 104.000, "coupon": null, "status": "Pending", "reference": "#1011"}', '::1', '2026-12-20 23:42:22.903826+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (116, 2, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'sarra@client.local', 'Order.Created', 'Order', '1012', NULL, '{"lines": 2, "total": 154.000, "coupon": null, "status": "Pending", "reference": "#1012"}', '::1', '2026-12-20 23:42:23.03594+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (117, 2, NULL, 'm***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-20 23:42:23.176583+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (118, 2, NULL, 'm***@client.local', 'Registration.Started', 'CustomerRegistration', 'f21d1c54-663a-490f-a13c-2c8d3c188012', NULL, NULL, '::1', '2026-12-20 23:42:23.301397+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (119, 2, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'm***@client.local', 'Account.Created', 'Customer', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', NULL, NULL, '::1', '2026-12-20 23:42:47.200275+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (120, 2, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'mariem@client.local', 'Order.Created', 'Order', '1013', NULL, '{"lines": 2, "total": 131.000, "coupon": null, "status": "Pending", "reference": "#1013"}', '::1', '2026-12-20 23:42:47.598443+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (121, 2, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'mariem@client.local', 'Order.Created', 'Order', '1014', NULL, '{"lines": 2, "total": 73.000, "coupon": null, "status": "Pending", "reference": "#1014"}', '::1', '2026-12-20 23:42:48.01222+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (122, 2, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'mariem@client.local', 'Order.Created', 'Order', '1015', NULL, '{"lines": 2, "total": 104.000, "coupon": null, "status": "Pending", "reference": "#1015"}', '::1', '2026-12-20 23:42:48.188141+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (123, 2, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'mariem@client.local', 'Order.Created', 'Order', '1016', NULL, '{"lines": 2, "total": 154.000, "coupon": null, "status": "Pending", "reference": "#1016"}', '::1', '2026-12-20 23:42:48.331204+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (124, 2, NULL, 'n***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-20 23:42:48.462056+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (125, 2, NULL, 'n***@client.local', 'Registration.Started', 'CustomerRegistration', 'a646cda7-55c9-4ca6-b399-5a4afc9a1645', NULL, NULL, '::1', '2026-12-20 23:42:48.583236+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (126, 2, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'n***@client.local', 'Account.Created', 'Customer', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', NULL, NULL, '::1', '2026-12-20 23:43:16.682198+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (127, 2, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'nour@client.local', 'Order.Created', 'Order', '1017', NULL, '{"lines": 2, "total": 131.000, "coupon": null, "status": "Pending", "reference": "#1017"}', '::1', '2026-12-20 23:43:16.872147+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (128, 2, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'nour@client.local', 'Order.Created', 'Order', '1018', NULL, '{"lines": 2, "total": 73.000, "coupon": null, "status": "Pending", "reference": "#1018"}', '::1', '2026-12-20 23:43:16.944234+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (129, 2, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'nour@client.local', 'Order.Created', 'Order', '1019', NULL, '{"lines": 2, "total": 104.000, "coupon": null, "status": "Pending", "reference": "#1019"}', '::1', '2026-12-20 23:43:17.043579+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (130, 2, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'nour@client.local', 'Order.Created', 'Order', '1020', NULL, '{"lines": 2, "total": 154.000, "coupon": null, "status": "Pending", "reference": "#1020"}', '::1', '2026-12-20 23:43:17.152108+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (131, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'a***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "wrong-password", "customer": true}', '::1', '2026-12-20 23:46:03.482067+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (132, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'a***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "wrong-password", "customer": true}', '::1', '2026-12-20 23:46:06.280356+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (133, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'a***@client.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:46:21.202994+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (134, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'amira@client.local', 'Order.Created', 'Order', '1021', NULL, '{"lines": 1, "total": 28.000, "coupon": null, "status": "Pending", "reference": "#1021"}', '::1', '2026-12-20 23:46:56.218798+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (135, 2, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'amira@client.local', 'Auth.Logout', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:47:38.175149+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (136, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'y***@client.local', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "wrong-password", "customer": true}', '::1', '2026-12-20 23:48:00.907615+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (137, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'y***@client.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-20 23:48:06.070123+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (138, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'yasmine@client.local', 'Order.Created', 'Order', '1022', NULL, '{"lines": 3, "total": 397.000, "coupon": null, "status": "Pending", "reference": "#1022"}', '::1', '2026-12-20 23:49:01.834501+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (139, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 23:49:14.924276+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (140, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-20 23:49:17.026263+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (141, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-20 23:49:19.896638+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (142, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-20 23:49:23.254404+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (143, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1021', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 23:49:30.101211+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (144, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 23:49:32.675391+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (148, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-20 23:49:42.778034+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (151, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1017', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-20 23:49:49.32865+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (145, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-20 23:49:34.856008+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (146, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 23:49:39.25141+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (147, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-20 23:49:40.654775+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (152, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Subscription.Requested', 'Subscription', NULL, NULL, '{"plan": "Enterprise", "price": 400.000, "period": 1, "renewal": false}', '::1', '2026-12-20 23:50:12.209313+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (149, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1018', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 23:49:45.264523+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (150, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1017', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-20 23:49:47.780916+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (153, 2, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'admin@gmail.com', 'Subscription.PaymentConfirmed', 'Subscription', '4', '{"status": "Pending"}', '{"plan": "Enterprise", "EndsAt": "2027-01-20T22:50:31.030374+00:00", "period": "Monthly", "StartsAt": "2026-12-20T22:50:31.030374+00:00", "replaced": 3, "amountPaid": 400}', '::1', '2026-12-20 23:50:31.133931+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (154, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'fashiongirl@tunishop.local', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 00:08:18.145311+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (155, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '47', '{"CategoryId": 32}', '{"CategoryId": 31}', '::1', '2026-12-21 00:09:14.181814+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (156, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '46', '{"CategoryId": 30}', '{"CategoryId": 32}', '::1', '2026-12-21 00:09:30.167694+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (157, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '46', '{"Name": "accessorie 23"}', '{"Name": "sac rose 23"}', '::1', '2026-12-21 00:09:40.350525+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (158, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '45', '{"Name": "accessorie 22", "CategoryId": 33}', '{"Name": "Hair Pin", "CategoryId": 34}', '::1', '2026-12-21 00:10:02.853435+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (159, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '44', '{"Name": "accessorie 21", "CategoryId": 35}', '{"Name": "Earings", "CategoryId": 29}', '::1', '2026-12-21 00:10:30.793338+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (160, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '43', '{"Name": "accessorie 20", "CategoryId": 33}', '{"Name": "Earings purple", "CategoryId": 29}', '::1', '2026-12-21 00:10:52.379315+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (161, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '42', '{"Name": "accessorie 19", "CategoryId": 33}', '{"Name": "Ring", "CategoryId": 30}', '::1', '2026-12-21 00:11:12.874439+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (162, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '41', '{"Name": "accessorie 18", "CategoryId": 31}', '{"Name": "Ring", "CategoryId": 30}', '::1', '2026-12-21 00:11:31.892987+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (163, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '38', '{"Name": "accessorie 15", "CategoryId": 31}', '{"Name": "Ring forest", "CategoryId": 30}', '::1', '2026-12-21 00:11:55.927947+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (164, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '37', '{"CategoryId": 34}', '{"CategoryId": 30}', '::1', '2026-12-21 00:12:13.138674+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (165, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '36', '{"Name": "accessorie 13", "CategoryId": 30}', '{"Name": "Bag fleuri", "CategoryId": 31}', '::1', '2026-12-21 00:12:48.23639+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (166, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '35', '{"CategoryId": 30}', '{"CategoryId": 31}', '::1', '2026-12-21 00:13:06.352371+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (167, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '32', '{"CategoryId": 29}', '{"CategoryId": 30}', '::1', '2026-12-21 00:13:21.048065+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (168, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '32', '{"Name": "accessorie 9"}', '{"Name": "Ring 123"}', '::1', '2026-12-21 00:13:29.884063+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (169, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '39', '{"CategoryId": 34}', '{"CategoryId": 30}', '::1', '2026-12-21 00:13:43.964459+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (170, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '44', '{"PromoPrice": null}', '{"PromoPrice": 50}', '::1', '2026-12-21 00:15:06.937326+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (171, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '34', '{"PromoPrice": null}', '{"PromoPrice": 60}', '::1', '2026-12-21 00:15:22.97284+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (172, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Data.Updated', 'Product', '30', '{"PromoPrice": null}', '{"PromoPrice": 30}', '::1', '2026-12-21 00:15:40.640465+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (173, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:17:23.199244+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (174, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:17:24.939569+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (175, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:17:26.457485+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (176, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1009', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:17:28.336076+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (177, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1007', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:17:30.160628+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (178, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1007', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:17:31.908657+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (179, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1007', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:17:33.42537+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (180, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1007', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:17:35.174379+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (181, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1006', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:17:38.52725+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (182, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1005', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:17:41.543193+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (183, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1005', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:17:44.245217+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (184, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1012', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:17:48.125023+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (185, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1012', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:17:50.384012+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (186, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1012', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:17:51.710323+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (187, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1012', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:17:52.907469+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (188, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:17:55.495523+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (189, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:17:56.984844+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (190, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:18:00.475496+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (191, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1014', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:18:01.882524+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (192, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1003', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:18:06.654447+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (193, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1003', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:18:10.651306+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (195, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1003', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:18:16.414956+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (194, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1003', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:18:13.051369+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (196, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1015', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:18:22.036867+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (197, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1015', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:18:23.70337+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (198, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1015', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:18:25.208908+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (199, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:18:33.004116+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (200, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:18:34.812262+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (201, 2, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'yasmine@client.local', 'Order.Created', 'Order', '1023', NULL, '{"lines": 4, "total": 235.750, "coupon": "NOEL25", "status": "Pending", "reference": "#1023"}', '::1', '2026-12-21 00:19:59.305127+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (202, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 00:20:11.708181+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (203, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 00:20:14.135917+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (204, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 00:20:16.439177+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (205, 2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 00:20:18.61192+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (206, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra1.bs@gmail.com', 'Auth.Logout', NULL, NULL, NULL, NULL, '::1', '2026-12-21 00:39:21.231663+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (207, 1, NULL, 'n***@email.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-21 00:39:46.983258+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (208, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 's***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "wrong-password", "customer": true}', '::1', '2026-12-21 00:40:12.222411+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (209, 1, NULL, 'n***@email.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "unknown-account", "customer": true}', '::1', '2026-12-21 00:40:19.293187+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (210, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 's***@gmail.com', 'Auth.LoginFailed', NULL, NULL, NULL, '{"reason": "wrong-password", "customer": true}', '::1', '2026-12-21 00:43:05.423697+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (211, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 's***@gmail.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 00:43:11.693118+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (212, NULL, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'admin@gmail.com', 'Auth.Logout', NULL, NULL, NULL, NULL, '::1', '2026-12-21 00:45:39.407315+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (213, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'nom@email.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 00:46:37.440378+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (214, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'nom@email.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 01:00:38.2135+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (215, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 's***@gmail.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 01:00:53.80787+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (216, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 'sara1.bs@gmail.com', 'Order.Created', 'Order', '1016', NULL, '{"lines": 2, "total": 178.000, "coupon": null, "status": "Pending", "reference": "#1016"}', '::1', '2026-12-21 01:01:13.585813+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (217, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 'sara1.bs@gmail.com', 'Order.Created', 'Order', '1017', NULL, '{"lines": 2, "total": 310.000, "coupon": null, "status": "Pending", "reference": "#1017"}', '::1', '2026-12-21 01:01:15.783342+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (218, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 'sara1.bs@gmail.com', 'Order.Created', 'Order', '1018', NULL, '{"lines": 2, "total": 269.000, "coupon": null, "status": "Pending", "reference": "#1018"}', '::1', '2026-12-21 01:01:15.901714+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (219, 1, '835741e1-be38-433a-970f-282be0e9ad7a', 'sara1.bs@gmail.com', 'Order.Created', 'Order', '1019', NULL, '{"lines": 2, "total": 109.000, "coupon": null, "status": "Pending", "reference": "#1019"}', '::1', '2026-12-21 01:01:15.990584+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (220, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'i***@gmail.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 01:01:16.078147+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (221, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra1.bs@gmail.com', 'Order.Created', 'Order', '1020', NULL, '{"lines": 2, "total": 255.000, "coupon": null, "status": "Pending", "reference": "#1020"}', '::1', '2026-12-21 01:01:16.164406+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (222, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra1.bs@gmail.com', 'Order.Created', 'Order', '1021', NULL, '{"lines": 2, "total": 216.000, "coupon": null, "status": "Pending", "reference": "#1021"}', '::1', '2026-12-21 01:01:16.257932+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (223, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra1.bs@gmail.com', 'Order.Created', 'Order', '1022', NULL, '{"lines": 2, "total": 359.000, "coupon": null, "status": "Pending", "reference": "#1022"}', '::1', '2026-12-21 01:01:16.33777+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (224, 1, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra1.bs@gmail.com', 'Order.Created', 'Order', '1023', NULL, '{"lines": 2, "total": 179.000, "coupon": null, "status": "Pending", "reference": "#1023"}', '::1', '2026-12-21 01:01:16.451929+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (225, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:01:49.065596+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (226, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:01:50.9118+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (227, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:01:52.465932+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (228, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1023', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 01:01:53.556763+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (229, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:01:55.414435+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (230, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:01:57.29422+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (231, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1022', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:01:59.333502+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (232, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1021', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:02:00.81398+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (233, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1021', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:02:02.594466+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (234, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1021', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:02:05.753835+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (235, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1021', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 01:02:07.114619+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (236, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:02:09.442386+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (237, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:02:10.845753+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (238, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1020', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:02:11.845523+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (239, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:02:14.668786+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (240, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:02:16.522479+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (243, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1018', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:02:21.654939+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (244, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1018', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:02:23.027929+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (247, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1016', NULL, '{"to": 3, "from": 2, "stock": 0}', '::1', '2026-12-21 01:02:30.221175+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (250, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1015', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:02:44.802646+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (241, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:02:17.850789+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (245, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1018', NULL, '{"to": 4, "from": 3, "stock": 0}', '::1', '2026-12-21 01:02:24.484677+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (246, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1016', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:02:28.500358+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (248, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1017', NULL, '{"to": 2, "from": 1, "stock": 1}', '::1', '2026-12-21 01:02:33.41891+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (249, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1018', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 01:02:35.553317+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (242, 1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Order.StatusChanged', 'Order', '1019', NULL, '{"to": 5, "from": 4, "stock": 0}', '::1', '2026-12-21 01:02:19.906605+01');
+INSERT INTO public."AuditLogs" ("Id", "StoreId", "UserId", "UserName", "Action", "EntityType", "EntityId", "OldValues", "NewValues", "IpAddress", "Timestamp") VALUES (252, NULL, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'admin@gmail.com', 'Auth.LoginSucceeded', NULL, NULL, NULL, NULL, '::1', '2026-12-21 01:05:26.529607+01');
 
 
 --
--- Data for Name: Customers; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Customers; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, '835741e1-be38-433a-970f-282be0e9ad7a', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, false, NULL, NULL, '2026-12-18 18:24:03.87888+01', NULL, '2026-12-18 18:24:03.87888+01', NULL, 1);
 INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, '348a793e-83f6-45b3-a8df-504516e737ea', 'isra Bs', 'isra1.bs@gmail.com', NULL, false, NULL, NULL, '2026-12-19 00:11:04.141942+01', NULL, '2026-12-19 00:11:04.141942+01', NULL, 1);
+INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Amira Ben Salah', 'amira@client.local', NULL, false, NULL, NULL, '2026-12-20 23:37:23.076942+01', NULL, '2026-12-20 23:37:23.076942+01', NULL, 2);
+INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, false, NULL, NULL, '2026-12-20 23:41:40.163798+01', NULL, '2026-12-20 23:41:40.163798+01', NULL, 2);
+INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'Sarra Jlassi', 'sarra@client.local', NULL, false, NULL, NULL, '2026-12-20 23:42:22.396297+01', NULL, '2026-12-20 23:42:22.396297+01', NULL, 2);
+INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'Mariem Gharbi', 'mariem@client.local', NULL, false, NULL, NULL, '2026-12-20 23:42:47.201023+01', NULL, '2026-12-20 23:42:47.201023+01', NULL, 2);
+INSERT INTO public."Customers" ("Id", "UserId", "FullName", "Email", "Phone", "IsBlocked", "BlockedReason", "InternalNotes", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'Nour Hammami', 'nour@client.local', NULL, false, NULL, NULL, '2026-12-20 23:43:16.68245+01', NULL, '2026-12-20 23:43:16.68245+01', NULL, 2);
 
 
 --
--- Data for Name: Carts; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Carts; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 1, '2026-12-18 18:24:04.184209+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-18 18:24:04.184209+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 2, '2026-12-19 00:11:04.31762+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-19 00:11:04.31762+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 3, '2026-12-20 23:37:23.691426+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:23.691426+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 4, '2026-12-20 23:41:40.329112+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.329112+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 5, '2026-12-20 23:42:22.569788+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.569788+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 6, '2026-12-20 23:42:47.466203+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.466203+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Carts" ("Id", "CustomerId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 7, '2026-12-20 23:43:16.812304+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.812304+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
 
 
 --
--- Data for Name: Categories; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Categories; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 'dress', 1, '2026-12-17 22:24:56.54538+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 22:24:56.54538+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
@@ -177,113 +395,217 @@ INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy
 INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (26, 'Électroménager', NULL, '2026-12-18 22:21:44.19985+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 22:21:44.19985+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 'Femme', NULL, '2026-12-17 22:24:41.023933+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 22:24:51.788616+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (24, 'Électronique', NULL, '2026-12-18 22:14:47.386074+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 22:25:10.498599+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (27, 'Colliers', NULL, '2026-12-20 23:18:55.217346+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.217346+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (28, 'Bracelets', NULL, '2026-12-20 23:18:55.275755+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.275755+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (29, 'Boucles d''oreilles', NULL, '2026-12-20 23:18:55.308811+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.308811+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (30, 'Bagues', NULL, '2026-12-20 23:18:55.322852+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.322852+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (31, 'Sacs', NULL, '2026-12-20 23:18:55.335907+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.335907+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (32, 'Montres', NULL, '2026-12-20 23:18:55.347107+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.347107+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (33, 'Lunettes de soleil', NULL, '2026-12-20 23:18:55.364299+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.364299+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (34, 'Accessoires cheveux', NULL, '2026-12-20 23:18:55.375527+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:55.375527+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Categories" ("Id", "Name", "ParentId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (35, 'cravettes', NULL, '2026-12-20 23:29:26.091249+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:29:26.091249+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
 
 
 --
--- Data for Name: Products; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Products; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (10, 'Patek Philippe watch', 'T11', 'A legendary vintage Patek with perpetual calendar, chronograph and moon phase.', 'One of the most famous collector watches ever made. It has a yellow-gold case, a silvered dial with day and month windows, a date and moon-phase sub-dial at 6, and two chronograph sub-dials. The dial is co-signed "HOWES" (the retailer). It is on a brown grained leather strap. The real watch is a museum and auction piece.', 140.000, 120.000, NULL, 0, 5, 'Active', NULL, '2026-12-18 00:28:36.726264+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:28:36.726264+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 'Shoe pointu', 'T145', 'you gain aura points once you wear it.', '#classy #elegant', 80.000, 70.000, 50.000, 12, 5, 'Inactive', 4, '2026-12-17 22:48:35.233204+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 22:53:09.476695+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 'Chemise Classique', 'FEM-003', 'Chemise fÃ©minine Ã©lÃ©gante', 'Chemise parfaite pour un style quotidien.', 85.000, NULL, 40.000, 18, 5, 'Active', 12, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 'Baskets Urban', 'HOM-001', 'Baskets modernes pour homme', 'Chaussures confortables pour usage quotidien.', 150.000, 129.000, 80.000, 10, 3, 'Active', 13, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (11, 'LIGE moon phase watch', 'T44', 'Rose-gold chronograph look with a moon phase, on brown leather.', 'A rose-gold-tone case with a textured white dial, Roman numerals, a moon-phase window at 12, and chronograph-style sub-dials. It comes on a brown croc-embossed leather strap. It''s an affordable fashion watch with a luxury dress-watch loo', 150.000, NULL, NULL, 44, 5, 'Active', 16, '2026-12-18 00:33:08.172825+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:33:08.172825+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 'Robe chick', 'FEM-001', 'Robe chic pour occasions spÃ©ciales', 'Robe Ã©lÃ©gante avec finition raffinÃ©e.', 120.000, 99.000, 65.000, 15, 5, 'Active', 2, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 23:30:59.860073+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 'Lunettes Soleil', 'ACC-001', 'Lunettes de soleil tendance', 'Accessoire moderne pour compléter votre look.', 65.000, 55.000, 25.000, 81, 5, 'Active', 15, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:13:05.932794+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 'Page 3 – Casio MTP-V300D-1A (black dial)', 'T1', 'Casio multi-dial steel watch with a bold black face.', 'A Casio Standard watch with a polished steel case and bracelet. The black dial has three sub-dials for day, date and 24-hour time. It''s a quartz watch, water resistant, and has a sporty-elegant look for a low price.', 120.000, NULL, NULL, 11, 2, 'Active', 16, '2026-12-18 00:05:24.503718+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:26:42.898706+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (13, 'Seiko Presage watch', 'T46', 'Japanese automatic GMT with a sharp, faceted case.', 'An angular steel case with a 24-hour GMT bezel and a cream dial with a hemp-leaf texture. It has rose-gold hands and markers, a power-reserve indicator and a date sub-dial. It runs on Seiko''s automatic movement and comes on a steel bracelet.', 111.000, NULL, NULL, 5, 5, 'Inactive', 16, '2026-12-18 00:36:42.157547+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:36:42.157547+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 'Page 3 – Casio MTP-V300D-1A (black dial)', 'T1', 'Casio multi-dial steel watch with a bold black face.', 'A Casio Standard watch with a polished steel case and bracelet. The black dial has three sub-dials for day, date and 24-hour time. It''s a quartz watch, water resistant, and has a sporty-elegant look for a low price.', 120.000, NULL, NULL, 13, 2, 'Active', 16, '2026-12-18 00:05:24.503718+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:26:42.898706+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 'Montre argente', 'ACC-002', 'British-brand dress-sport watch with a silver dial and date.', 'A Rotary watch with a brushed and polished steel case, a silver sunray dial, luminous baton markers and hands, and a date window. The "EST 1895" text is on the minute track. It comes on a matching 3-link steel bracelet and is a reliable everyday watch with a classic look.', 210.000, 189.000, 120.000, 7, 8, 'Active', 16, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:27:14.138351+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 'Montre argente', 'ACC-002', 'British-brand dress-sport watch with a silver dial and date.', 'A Rotary watch with a brushed and polished steel case, a silver sunray dial, luminous baton markers and hands, and a date window. The "EST 1895" text is on the minute track. It comes on a matching 3-link steel bracelet and is a reliable everyday watch with a classic look.', 210.000, 189.000, 120.000, 6, 8, 'Active', 16, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:27:14.138351+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (12, 'geaoge RR martin watch by Blancpain', 'T45', 'A haute-horlogerie Blancpain with an open dial and a carrousel.', 'A red-gold case with a white enamel-style ring with Roman numerals. The open centre shows the skeletonised movement and the carrousel (a rotating cage, similar to a tourbillon) at 6 o''clock. The watch also has a minute repeater and a flyback chronograph. It is on a brown alligator strap and is one of Blancpain''s most complicated pieces.', 170.000, NULL, NULL, 5, 5, 'Active', 16, '2026-12-18 00:34:30.953109+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:35:17.983495+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (14, 'Fossil Neutra  FS5380 watch', 'T50', 'Minimalist chronograph with a cream dial and brown leather strap.', ': A steel case with a cream dial, Roman numerals at 12 and 6, three chronograph sub-dials and a date window. It''s on a tan-brown leather strap and is a popular casual-smart watch for gifting.', 1222.000, NULL, NULL, 78, 5, 'Active', 16, '2026-12-18 00:40:39.910384+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:41:16.224728+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 'iphone case blue', 'FEM-002', 'blue phone case', NULL, 75.000, 65.000, 35.000, 29, 21, 'Active', 23, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:15:07.408948+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (18, 'CILOA vintage watch', 'T90', 'Roman-numeral bracelet watch', ', decorative lugs and champagne Roman-numeral dial as page 16, but on a light beige leather strap. It''s a softer, lighter colourway.', 170.000, NULL, NULL, 37, 5, 'Active', 16, '2026-12-18 00:59:51.686343+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:59:51.686343+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (17, 'women ''s watch', 'T80', 'All-brown bracelet watch with a brown dial.
 and 
 Minimal rose-bronze watch with no markers.', 'A slim round case and link bracelet, both in a coffee-brown finish. The brown dial has silver hands and Roman numerals. It''s a modern, monochrome look that''s easy to match with autumn outfits.
 
-and other varaint ,thin bronze-rose-tone case and bracelet with a clean brown sunray dial and no numerals. It''s elegant, light and understated.', 210.000, NULL, NULL, 7, 5, 'Active', 16, '2026-12-18 00:53:26.03153+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:54:59.386323+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (15, 'Casio LTP', 'T60', 'Small, classic gold Casio for everyday wear.', 'A petite gold-tone case with a white sunray dial, slim gold markers and quartz movement. It''s on a black leather strap and has a simple, timeless style.', 170.000, NULL, NULL, 13, 5, 'Active', 16, '2026-12-18 00:43:03.778525+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:43:03.778525+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+and other varaint ,thin bronze-rose-tone case and bracelet with a clean brown sunray dial and no numerals. It''s elegant, light and understated.', 210.000, NULL, NULL, 6, 5, 'Active', 16, '2026-12-18 00:53:26.03153+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:54:59.386323+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 'Chemise Classique', 'FEM-003', 'Chemise fÃ©minine Ã©lÃ©gante', 'Chemise parfaite pour un style quotidien.', 85.000, NULL, 40.000, 14, 5, 'Active', 12, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (19, 'Wuliu browline round glasses', 'T100', 'Retro half-rim round frames in brown and gold.', 'A browline (clubmaster-style) frame with a brown acetate top bar and stud details, thin gold metal rims and bridge, adjustable nose pads, and brown temples with gold tips. It works as a vintage-intellectual style for prescription or blue-light lenses.', 75.000, NULL, NULL, 4, 5, 'Active', 15, '2026-12-18 01:02:50.199382+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:02:50.199382+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 'Lunettes Soleil', 'ACC-001', 'Lunettes de soleil tendance', 'Accessoire moderne pour compléter votre look.', 65.000, 55.000, 25.000, 39, 5, 'Active', 15, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:13:05.932794+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (18, 'CILOA vintage watch', 'T90', 'Roman-numeral bracelet watch', ', decorative lugs and champagne Roman-numeral dial as page 16, but on a light beige leather strap. It''s a softer, lighter colourway.', 170.000, NULL, NULL, 34, 5, 'Active', 16, '2026-12-18 00:59:51.686343+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:59:51.686343+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 'phone case arctic', 'HOM-002', 'arctic monkeys', NULL, 180.000, NULL, 95.000, 7, 3, 'Active', 23, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:04:43.916226+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (12, 'geaoge RR martin watch by Blancpain', 'T45', 'A haute-horlogerie Blancpain with an open dial and a carrousel.', 'A red-gold case with a white enamel-style ring with Roman numerals. The open centre shows the skeletonised movement and the carrousel (a rotating cage, similar to a tourbillon) at 6 o''clock. The watch also has a minute repeater and a flyback chronograph. It is on a brown alligator strap and is one of Blancpain''s most complicated pieces.', 170.000, NULL, NULL, 6, 5, 'Active', 16, '2026-12-18 00:34:30.953109+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:35:17.983495+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 'Robe chick', 'FEM-001', 'Robe chic pour occasions spÃ©ciales', 'Robe Ã©lÃ©gante avec finition raffinÃ©e.', 120.000, 99.000, 65.000, 14, 5, 'Active', 2, '2026-12-17 23:08:22.446913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 23:30:59.860073+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (16, 'IEKE oval watch', 'T70', 'Oval vintage-style ladies'' watch in wine red.', 'A small oval gold-tone case with a glossy burgundy sunray dial, slim gold markers and a crystal at 12. It''s on a matching burgundy pebbled leather strap and is a trendy, feminine piece.', 111.000, NULL, NULL, 33, 5, 'Inactive', 16, '2026-12-18 00:46:28.952184+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:03:54.327145+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (22, 'iphone case', 'T122', 'taylor swift', NULL, 60.000, NULL, NULL, 7, 5, 'Active', 23, '2026-12-18 21:01:23.575003+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:01:23.575003+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 'phone case', 'T123', NULL, NULL, 45.000, NULL, NULL, 2, 5, 'Active', 23, '2026-12-18 21:02:59.613592+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:02:59.613592+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (20, 'Game of Thrones: Westeros Map Galaxy Cases', 'T110', NULL, 'Unleash your inner Game of Thrones fan with the intricately detailed Westeros Map design on our Galaxy Cases. The legendary map of the Seven Kingdoms is beautifully rendered on high-quality materials, ensuring a durable and stylish case for your device.', 50.000, 46.000, NULL, 7, 2, 'Active', 23, '2026-12-18 20:56:39.116442+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 20:57:22.96882+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 'phone case', 'T123', NULL, NULL, 45.000, NULL, NULL, 448, 5, 'Active', 23, '2026-12-18 21:02:59.613592+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:02:59.613592+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (21, 'iphone use case', 'T120', NULL, 'attack on titan or taylor swift or arctict monkeys', 60.000, NULL, NULL, 7, 5, 'Active', 23, '2026-12-18 20:59:15.290817+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 20:59:15.290817+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (20, 'Game of Thrones: Westeros Map Galaxy Cases', 'T110', NULL, 'Unleash your inner Game of Thrones fan with the intricately detailed Westeros Map design on our Galaxy Cases. The legendary map of the Seven Kingdoms is beautifully rendered on high-quality materials, ensuring a durable and stylish case for your device.', 50.000, 46.000, NULL, 4, 2, 'Active', 23, '2026-12-18 20:56:39.116442+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 20:57:22.96882+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (30, 'accessorie 7', 'ACC-007', 'Un incontournable de la saison parfait pour une idée cadeau.', 'Un incontournable de la saison parfait pour une idée cadeau. Finitions soignées et confort assuré. Un design moderne inspiré des dernières tendances.', 39.000, 30.000, NULL, 5, 3, 'Active', 27, '2026-12-20 23:18:59.367013+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:15:40.640426+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (33, 'accessorie 10', 'ACC-010', 'Une touche raffinée idéal pour vos soirées.', 'Une touche raffinée idéal pour vos soirées. Léger, résistant et facile à associer. Léger, résistant et facile à associer.', 115.000, NULL, NULL, 23, 3, 'Active', 30, '2026-12-20 23:19:00.389778+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:25:25.040617+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (26, 'accessorie 3', 'ACC-003', 'Un accessoire tendance à porter au bureau comme le week-end.', 'Un accessoire tendance à porter au bureau comme le week-end. Finitions soignées et confort assuré. Léger, résistant et facile à associer.', 45.000, NULL, NULL, 5, 3, 'Active', 35, '2026-12-20 23:18:57.857499+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:29:45.953531+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (34, 'accessorie 11', 'ACC-011', 'Un accessoire tendance idéal pour vos soirées.', 'Un accessoire tendance idéal pour vos soirées. Un choix sûr pour compléter votre look. Disponible en quantité limitée.', 73.000, 60.000, NULL, 21, 3, 'Active', 31, '2026-12-21 00:08:18.608673+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:15:22.972734+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (28, 'accessorie 5', 'ACC-005', 'Une touche raffinée à porter au bureau comme le week-end.', 'Une touche raffinée à porter au bureau comme le week-end. Disponible en quantité limitée. Un design moderne inspiré des dernières tendances.', 67.000, NULL, NULL, 18, 3, 'Active', 31, '2026-12-20 23:18:58.578419+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:28:15.689979+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (24, 'accessorie 1', 'ACC-001', 'Un accessoire tendance pour sublimer vos tenues du quotidien.', 'Un accessoire tendance pour sublimer vos tenues du quotidien. Un choix sûr pour compléter votre look. Finitions soignées et confort assuré.', 101.000, NULL, NULL, 13, 3, 'Active', 27, '2026-12-20 23:18:56.297141+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:29:15.421317+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (31, 'accessorie 8', 'ACC-008', 'Une pièce élégante à porter au bureau comme le week-end.', 'Une pièce élégante à porter au bureau comme le week-end. Disponible en quantité limitée. Léger, résistant et facile à associer.', 108.000, NULL, NULL, 13, 3, 'Active', 28, '2026-12-20 23:18:59.749777+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:26:30.917781+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (29, 'accessorie 6', 'ACC-006', 'Un accessoire tendance à porter au bureau comme le week-end.', 'Un accessoire tendance à porter au bureau comme le week-end. Un design moderne inspiré des dernières tendances. Léger, résistant et facile à associer.', 32.000, 30.000, NULL, 16, 3, 'Active', 27, '2026-12-20 23:18:58.907943+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:28:02.025184+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (27, 'accessorie 4', 'ACC-004', 'Un accessoire tendance à porter au bureau comme le week-end.', 'Un accessoire tendance à porter au bureau comme le week-end. Un design moderne inspiré des dernières tendances. Finitions soignées et confort assuré.', 21.000, NULL, NULL, 7, 3, 'Active', 31, '2026-12-20 23:18:58.224035+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:28:36.15551+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (35, 'accessorie 12', 'ACC-012', 'Un bijou délicat parfait pour une idée cadeau.', 'Un bijou délicat parfait pour une idée cadeau. Disponible en quantité limitée. Finitions soignées et confort assuré.', 83.000, NULL, NULL, 23, 3, 'Active', 31, '2026-12-21 00:08:19.128342+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:13:06.352345+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 'Bag fleuri', 'ACC-013', 'Une pièce élégante idéal pour vos soirées.', 'Une pièce élégante idéal pour vos soirées. Disponible en quantité limitée. Livré dans une jolie pochette cadeau.', 25.000, NULL, NULL, 21, 3, 'Active', 31, '2026-12-21 00:08:19.379833+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:12:48.236296+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (37, 'accessorie 14', 'ACC-014', 'Un détail chic à porter au bureau comme le week-end.', 'Un détail chic à porter au bureau comme le week-end. Finitions soignées et confort assuré. Disponible en quantité limitée.', 43.000, NULL, NULL, 39, 3, 'Active', 30, '2026-12-21 00:08:19.535871+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:12:13.138628+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 'Ring forest', 'ACC-015', 'Un bijou délicat pour sublimer vos tenues du quotidien.', 'Un bijou délicat pour sublimer vos tenues du quotidien. Livré dans une jolie pochette cadeau. Disponible en quantité limitée.', 33.000, NULL, NULL, 30, 3, 'Active', 30, '2026-12-21 00:08:19.731732+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:11:55.927906+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (32, 'Ring 123', 'ACC-009', 'Un accessoire tendance parfait pour une idée cadeau.', 'Un accessoire tendance parfait pour une idée cadeau. Finitions soignées et confort assuré. Un choix sûr pour compléter votre look.', 38.000, NULL, NULL, 21, 3, 'Active', 30, '2026-12-20 23:19:00.056451+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:13:29.884037+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 'accessorie 24', 'ACC-024', 'Une touche raffinée qui s''accorde avec tous les styles.', 'Une touche raffinée qui s''accorde avec tous les styles. Un design moderne inspiré des dernières tendances. Finitions soignées et confort assuré.', 114.000, NULL, NULL, 19, 3, 'Active', 31, '2026-12-21 00:08:22.116225+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:09:14.181789+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 'Ring', 'ACC-018', 'Un accessoire tendance qui s''accorde avec tous les styles.', 'Un accessoire tendance qui s''accorde avec tous les styles. Un design moderne inspiré des dernières tendances. Un choix sûr pour compléter votre look.', 79.000, NULL, NULL, 27, 3, 'Active', 30, '2026-12-21 00:08:20.466316+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:11:31.892965+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 'accessorie 16', 'ACC-016', 'Un détail chic qui s''accorde avec tous les styles.', 'Un détail chic qui s''accorde avec tous les styles. Disponible en quantité limitée. Livré dans une jolie pochette cadeau.', 28.000, NULL, NULL, 23, 3, 'Active', 30, '2026-12-21 00:08:19.993124+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:13:43.964434+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 'Earings', 'ACC-021', 'Un accessoire tendance idéal pour vos soirées.', 'Un accessoire tendance idéal pour vos soirées. Finitions soignées et confort assuré. Livré dans une jolie pochette cadeau.', 58.000, 50.000, NULL, 28, 3, 'Active', 29, '2026-12-21 00:08:21.274953+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:15:06.937248+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 'accessorie 17', 'ACC-017', 'Un incontournable de la saison à porter au bureau comme le week-end.', 'Un incontournable de la saison à porter au bureau comme le week-end. Un design moderne inspiré des dernières tendances. Livré dans une jolie pochette cadeau.', 108.000, NULL, NULL, 21, 3, 'Active', 30, '2026-12-21 00:08:20.256682+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.256682+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 'Hair Pin', 'ACC-022', 'Un incontournable de la saison à porter au bureau comme le week-end.', 'Un incontournable de la saison à porter au bureau comme le week-end. Léger, résistant et facile à associer. Finitions soignées et confort assuré.', 29.000, NULL, NULL, 40, 3, 'Active', 34, '2026-12-21 00:08:21.606537+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:10:02.853364+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 'Ring', 'ACC-019', 'Un bijou délicat parfait pour une idée cadeau.', 'Un bijou délicat parfait pour une idée cadeau. Disponible en quantité limitée. Finitions soignées et confort assuré.', 106.000, NULL, NULL, 30, 3, 'Active', 30, '2026-12-21 00:08:20.714697+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:11:12.87441+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (25, 'accessorie 2', 'ACC-002', 'Un incontournable de la saison qui s''accorde avec tous les styles.', 'Un incontournable de la saison qui s''accorde avec tous les styles. Léger, résistant et facile à associer. Un design moderne inspiré des dernières tendances.', 23.000, NULL, NULL, 9, 3, 'Active', 27, '2026-12-20 23:18:57.538933+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:29:05.006823+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 'sac rose 23', 'ACC-023', 'Une touche raffinée idéal pour vos soirées.', 'Une touche raffinée idéal pour vos soirées. Finitions soignées et confort assuré. Un choix sûr pour compléter votre look.', 67.000, NULL, NULL, 30, 3, 'Active', 32, '2026-12-21 00:08:21.891145+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:09:40.349921+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 'Earings purple', 'ACC-020', 'Un incontournable de la saison qui s''accorde avec tous les styles.', 'Un incontournable de la saison qui s''accorde avec tous les styles. Un choix sûr pour compléter votre look. Finitions soignées et confort assuré.', 101.000, NULL, NULL, 45, 3, 'Active', 29, '2026-12-21 00:08:20.95865+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:10:52.379255+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Products" ("Id", "Name", "Sku", "ShortDescription", "Description", "Price", "PromoPrice", "CostPrice", "StockQuantity", "LowStockThreshold", "Status", "CategoryId", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (15, 'Casio LTP', 'T60', 'Small, classic gold Casio for everyday wear.', 'A petite gold-tone case with a white sunray dial, slim gold markers and quartz movement. It''s on a black leather strap and has a simple, timeless style.', 170.000, NULL, NULL, 58, 5, 'Active', 16, '2026-12-18 00:43:03.778525+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:43:03.778525+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 
 
 --
--- Data for Name: ProductVariants; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: ProductVariants; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 9, 'M', 'bleu', NULL, 'T2', 125.000, 8, '2026-12-18 00:22:31.345404+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:22:31.345404+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 9, NULL, 'noir', NULL, 'T3', 120.000, 5, '2026-12-18 00:23:15.408046+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:23:15.408046+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 13, 'M', 'beige', NULL, 'T47', NULL, 5, '2026-12-18 00:38:24.60734+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:38:24.60734+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 15, 'L', 'gold, cream dial, brown leather', NULL, 'T62', NULL, 7, '2026-12-18 00:44:23.741801+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:44:23.741801+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 16, NULL, 'burgandy', NULL, 'T71', NULL, 8, '2026-12-18 00:47:37.401704+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:47:37.401704+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 16, NULL, 'hampagne dial, brown leather', NULL, 'T72', 130.000, 7, '2026-12-18 00:48:11.107191+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:48:11.107191+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 17, NULL, 'chocolate brown steel', NULL, 'T84', NULL, 0, '2026-12-18 00:54:01.011015+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:54:01.011015+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 17, NULL, 'rose gold', NULL, 'T81', 255.000, 7, '2026-12-18 00:54:44.508289+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:54:44.508289+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (11, 18, NULL, 'brown leather strap', NULL, 'T91', NULL, 15, '2026-12-18 01:00:08.240821+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:00:08.240821+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (12, 18, NULL, 'brown steel watch', NULL, 'T92', NULL, 4, '2026-12-18 01:01:11.101858+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:01:11.101858+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (13, 18, NULL, 'beige leather strap', NULL, 'T93', NULL, 18, '2026-12-18 01:01:32.458191+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:01:32.458191+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (10, 16, NULL, 'golden steel', NULL, 'T73', NULL, 18, '2026-12-18 00:56:33.847487+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:56:33.847487+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (15, 7, NULL, 'black', NULL, 'L1', NULL, 25, '2026-12-18 21:09:22.860405+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:09:22.860405+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (16, 7, NULL, 'rouge', NULL, 'L2', NULL, 0, '2026-12-18 21:09:36.614937+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:09:36.614937+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (17, 7, NULL, 'maron', NULL, 'L3', NULL, 14, '2026-12-18 21:09:55.947716+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:09:55.947716+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
-INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 15, 'M', 'gold, white dial, black leather', NULL, 'T61', NULL, 6, '2026-12-18 00:43:48.034391+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:43:48.034391+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 15, 'L', 'gold, cream dial, brown leather', NULL, 'T62', NULL, 6, '2026-12-18 00:44:23.741801+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:44:23.741801+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (31, 37, NULL, 'Blanc', NULL, 'ACC-014-V3', NULL, 15, '2026-12-21 00:08:19.611553+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.611553+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (32, 38, NULL, 'Bronze', NULL, 'ACC-015-V1', NULL, 10, '2026-12-21 00:08:19.774562+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.774562+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
 INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (14, 21, NULL, 'blanc', NULL, 'T121', NULL, 7, '2026-12-18 21:00:06.238696+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:00:06.238696+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (33, 38, NULL, 'Noir', NULL, 'ACC-015-V2', NULL, 7, '2026-12-21 00:08:19.790723+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.790723+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (12, 18, NULL, 'brown steel watch', NULL, 'T92', NULL, 2, '2026-12-18 01:01:11.101858+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:01:11.101858+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (18, 33, NULL, 'red', NULL, 'T1', NULL, 5, '2026-12-20 23:23:40.481149+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:23:40.481149+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (34, 38, NULL, 'Blanc', NULL, 'ACC-015-V3', NULL, 13, '2026-12-21 00:08:19.810533+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.810533+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (35, 39, 'M', 'Bronze', NULL, 'ACC-016-V1', 33.000, 9, '2026-12-21 00:08:20.031654+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.031654+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (22, 29, NULL, 'gold', NULL, 'T6', NULL, 9, '2026-12-20 23:27:49.58126+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:27:49.58126+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (19, 33, NULL, 'blue', NULL, 'T2', NULL, 8, '2026-12-20 23:23:52.886687+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:23:52.886687+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (20, 33, NULL, 'jaune', NULL, 'T3', NULL, 10, '2026-12-20 23:24:08.358871+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:24:08.358871+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 43, NULL, 'Rouge', NULL, 'ACC-020-V1', 106.000, 19, '2026-12-21 00:08:20.971113+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.971113+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (24, 34, 'L', 'Argenté', NULL, 'ACC-011-V2', NULL, 14, '2026-12-21 00:08:18.791506+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:18.791506+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (25, 35, NULL, 'Noir', 'Laiton', 'ACC-012-V1', NULL, 14, '2026-12-21 00:08:19.149758+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.149758+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (26, 35, NULL, 'Rose gold', 'Argent 925', 'ACC-012-V2', NULL, 9, '2026-12-21 00:08:19.175544+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.175544+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (27, 36, NULL, 'Doré', NULL, 'ACC-013-V1', 30.000, 18, '2026-12-21 00:08:19.415793+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.415793+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (28, 36, NULL, 'Argenté', NULL, 'ACC-013-V2', 30.000, 3, '2026-12-21 00:08:19.436942+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.436942+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (29, 37, NULL, 'Doré', NULL, 'ACC-014-V1', NULL, 9, '2026-12-21 00:08:19.56333+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.56333+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (30, 37, NULL, 'Argenté', NULL, 'ACC-014-V2', NULL, 15, '2026-12-21 00:08:19.578018+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.578018+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 39, 'Unique', 'Doré', NULL, 'ACC-016-V2', NULL, 6, '2026-12-21 00:08:20.049797+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.049797+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (37, 39, 'S', 'Rouge', NULL, 'ACC-016-V3', NULL, 8, '2026-12-21 00:08:20.069481+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.069481+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 40, NULL, 'Doré', 'Argent 925', 'ACC-017-V1', 113.000, 11, '2026-12-21 00:08:20.279658+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.279658+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 40, NULL, 'Noir', 'Acier inoxydable', 'ACC-017-V2', 113.000, 10, '2026-12-21 00:08:20.299844+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.299844+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 41, NULL, 'Blanc', NULL, 'ACC-018-V1', NULL, 5, '2026-12-21 00:08:20.484644+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.484644+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 41, NULL, 'Rouge', NULL, 'ACC-018-V2', NULL, 9, '2026-12-21 00:08:20.505346+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.505346+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 41, NULL, 'Rose gold', NULL, 'ACC-018-V3', NULL, 13, '2026-12-21 00:08:20.521837+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.521837+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 42, NULL, 'Argenté', NULL, 'ACC-019-V1', NULL, 3, '2026-12-21 00:08:20.735074+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.735074+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 42, NULL, 'Rose gold', NULL, 'ACC-019-V2', 111.000, 15, '2026-12-21 00:08:20.759855+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.759855+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 42, NULL, 'Noir', NULL, 'ACC-019-V3', 111.000, 12, '2026-12-21 00:08:20.780591+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.780591+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 17, NULL, 'rose gold', NULL, 'T81', 255.000, 6, '2026-12-18 00:54:44.508289+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:54:44.508289+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (17, 7, NULL, 'maron', NULL, 'L3', NULL, 13, '2026-12-18 21:09:55.947716+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:09:55.947716+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (11, 18, NULL, 'brown leather strap', NULL, 'T91', NULL, 14, '2026-12-18 01:00:08.240821+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 01:00:08.240821+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 9, 'M', 'bleu', NULL, 'T2', 125.000, 6, '2026-12-18 00:22:31.345404+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:22:31.345404+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (15, 7, NULL, 'black', NULL, 'L1', NULL, 24, '2026-12-18 21:09:22.860405+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:09:22.860405+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (16, 7, NULL, 'rouge', NULL, 'L2', NULL, 44, '2026-12-18 21:09:36.614937+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:09:36.614937+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 15, 'M', 'gold, white dial, black leather', NULL, 'T61', NULL, 52, '2026-12-18 00:43:48.034391+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:43:48.034391+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 43, NULL, 'Beige', NULL, 'ACC-020-V2', 106.000, 17, '2026-12-21 00:08:20.98903+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.98903+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (51, 44, NULL, 'Noir', 'Perles', 'ACC-021-V3', 63.000, 5, '2026-12-21 00:08:21.348699+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.348699+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (52, 45, NULL, 'Noir', NULL, 'ACC-022-V1', NULL, 17, '2026-12-21 00:08:21.627565+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.627565+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (56, 46, NULL, 'Rose gold', NULL, 'ACC-023-V2', NULL, 17, '2026-12-21 00:08:21.937131+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.937131+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (48, 43, NULL, 'Noir', NULL, 'ACC-020-V3', NULL, 9, '2026-12-21 00:08:21.007921+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.007921+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (49, 44, NULL, 'Blanc', 'Cuir', 'ACC-021-V1', NULL, 9, '2026-12-21 00:08:21.30095+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.30095+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (53, 45, NULL, 'Bronze', NULL, 'ACC-022-V2', NULL, 5, '2026-12-21 00:08:21.655535+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.655535+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (57, 46, NULL, 'Argenté', NULL, 'ACC-023-V3', 72.000, 5, '2026-12-21 00:08:21.952265+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.952265+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (50, 44, NULL, 'Bronze', 'Acier inoxydable', 'ACC-021-V2', 63.000, 14, '2026-12-21 00:08:21.318955+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.318955+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (54, 45, NULL, 'Rose gold', NULL, 'ACC-022-V3', 34.000, 18, '2026-12-21 00:08:21.673237+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.673237+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (58, 47, 'M', 'Doré', NULL, 'ACC-024-V1', NULL, 10, '2026-12-21 00:08:22.130999+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.130999+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (59, 47, 'Unique', 'Argenté', NULL, 'ACC-024-V2', NULL, 9, '2026-12-21 00:08:22.146891+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.146891+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (21, 29, NULL, 'argent', NULL, 'T4', NULL, 7, '2026-12-20 23:27:33.385698+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:27:33.385698+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (55, 46, NULL, 'Noir', NULL, 'ACC-023-V1', 72.000, 8, '2026-12-21 00:08:21.917125+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.917125+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductVariants" ("Id", "ProductId", "Size", "Color", "Material", "Sku", "Price", "StockQuantity", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 34, 'Unique', 'Doré', NULL, 'ACC-011-V1', NULL, 7, '2026-12-21 00:08:18.695867+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:18.695867+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
 
 
 --
--- Data for Name: CartItems; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: CartItems; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 
 
 --
--- Data for Name: Coupons; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Coupons; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 'RTR2027', 'Percentage', 20.000, '2026-12-09', '2027-02-26', 100, 0, true, '2026-12-19 05:46:19.764149+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 05:46:19.764149+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 'ETE1', 'Percentage', 10.000, '2026-12-19', '2026-12-31', 500, 2, true, '2026-12-19 05:45:45.719748+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:15:51.089299+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 'BIENVENUE10', 'Percentage', 10.000, NULL, NULL, NULL, 0, true, '2026-12-21 00:08:22.790267+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.790267+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 'FASHION15', 'Percentage', 15.000, NULL, NULL, 100, 0, true, '2026-12-21 00:08:22.864804+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.864804+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 'SOLDES30', 'Percentage', 30.000, '2026-12-21', '2027-01-20', NULL, 0, true, '2026-12-21 00:08:22.910317+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.910317+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 'FLASH40', 'Percentage', 40.000, '2026-12-21', '2026-12-24', 20, 0, true, '2026-12-21 00:08:22.946013+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.946013+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 'VIP20', 'Percentage', 20.000, NULL, NULL, 50, 0, true, '2026-12-21 00:08:22.986549+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.986549+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 'CADEAU10', 'FixedAmount', 10.000, NULL, NULL, NULL, 0, true, '2026-12-21 00:08:23.062311+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.062311+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (10, 'MOINS5', 'FixedAmount', 5.000, NULL, NULL, 200, 0, true, '2026-12-21 00:08:23.096818+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.096818+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (11, 'SAINTVALENTIN', 'Percentage', 14.000, '2027-02-07', '2027-02-14', NULL, 0, true, '2026-12-21 00:08:23.131488+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.131488+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (12, 'ANCIEN50', 'FixedAmount', 50.000, NULL, NULL, NULL, 0, false, '2026-12-21 00:08:23.171267+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.171267+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Coupons" ("Id", "Code", "Type", "Value", "StartsOn", "EndsOn", "MaxUses", "UsedCount", "IsActive", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 'NOEL25', 'Percentage', 25.000, '2026-12-21', '2026-12-31', NULL, 1, true, '2026-12-21 00:08:23.025115+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:19:59.30799+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
 
 
 --
--- Data for Name: CustomerAddresses; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: CustomerAddresses; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 1, 'bureau', 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', true, '2026-12-18 19:29:14.714639+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-18 19:29:14.714639+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 2, NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', true, '2026-12-19 00:12:42.61387+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-19 00:12:42.61387+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 3, 'Maison', 'Amira Ben Salah', '+21620111222', '12 rue de Marseille', 'Tunis', 'Tunis', '1000', true, '2026-12-20 23:37:23.33836+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:23.33836+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 4, 'Maison', 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', true, '2026-12-20 23:41:40.253562+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.253562+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 5, 'Maison', 'Sarra Jlassi', '+21625444555', '18 rue de la Corniche', 'Sousse', 'Sousse', '4000', true, '2026-12-20 23:42:22.487538+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.487538+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 6, 'Maison', 'Mariem Gharbi', '+21650555666', '7 route de Tunis', 'Sfax', 'Sfax', '3000', true, '2026-12-20 23:42:47.289468+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.289468+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."CustomerAddresses" ("Id", "CustomerId", "Label", "FullName", "Phone", "Street", "City", "Governorate", "PostalCode", "IsDefault", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 7, 'Maison', 'Nour Hammami', '+21698666777', '3 rue des Jasmins', 'Hammamet', 'Nabeul', '8050', true, '2026-12-20 23:43:16.748727+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.748727+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
 
 
 --
--- Data for Name: CustomerNotes; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: CustomerNotes; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 
 
 --
--- Data for Name: CustomerRegistrations; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: CustomerRegistrations; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, '5818f84e-858a-433e-80cb-e598ef06f268', 'sarra benslimen', 'Email', 'sara1.bs@gmail.com', NULL, '', NULL, NULL, '2026-12-18 18:23:47.260639+01', 1, 0, '2026-12-18 18:23:47.260639+01', '2026-12-19 18:23:47.260639+01', '2026-12-18 18:24:03.737596+01', '2026-12-18 18:23:47.421255+01', NULL, '2026-12-18 18:24:03.878887+01', NULL, 1);
 INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, '30aa6896-7e2f-4f6a-a31a-250c1921c1cd', 'isra Bs', 'Email', 'isra1.bs@gmail.com', NULL, '', NULL, NULL, '2026-12-19 00:10:52.443185+01', 1, 0, '2026-12-19 00:10:52.443185+01', '2026-12-20 00:10:52.443185+01', '2026-12-19 00:11:04.060706+01', '2026-12-19 00:10:52.59876+01', NULL, '2026-12-19 00:11:04.141952+01', NULL, 1);
+INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 'e95760ab-1c49-4890-a851-7eca01b0c4ca', 'Amira Ben Salah', 'Email', 'amira@client.local', NULL, '', NULL, NULL, '2026-12-20 23:36:35.685505+01', 1, 0, '2026-12-20 23:36:35.685505+01', '2026-12-21 23:36:35.685505+01', '2026-12-20 23:37:22.993867+01', '2026-12-20 23:36:35.87001+01', NULL, '2026-12-20 23:37:23.076948+01', NULL, 2);
+INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 'c4b15223-33f8-42a7-a522-4631fc50c4a1', 'Yasmine Trabelsi', 'Email', 'yasmine@client.local', NULL, '', NULL, NULL, '2026-12-20 23:40:49.558599+01', 1, 0, '2026-12-20 23:40:49.558599+01', '2026-12-21 23:40:49.558599+01', '2026-12-20 23:41:40.15639+01', '2026-12-20 23:40:49.660473+01', NULL, '2026-12-20 23:41:40.163802+01', NULL, 2);
+INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 'b2c4a1c4-bda3-487f-8064-7f7453bc7f2e', 'Sarra Jlassi', 'Email', 'sarra@client.local', NULL, '', NULL, NULL, '2026-12-20 23:41:40.91568+01', 1, 0, '2026-12-20 23:41:40.91568+01', '2026-12-21 23:41:40.91568+01', '2026-12-20 23:42:22.386342+01', '2026-12-20 23:41:41.041355+01', NULL, '2026-12-20 23:42:22.3963+01', NULL, 2);
+INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 'f21d1c54-663a-490f-a13c-2c8d3c188012', 'Mariem Gharbi', 'Email', 'mariem@client.local', NULL, '', NULL, NULL, '2026-12-20 23:42:23.186615+01', 1, 0, '2026-12-20 23:42:23.186615+01', '2026-12-21 23:42:23.186615+01', '2026-12-20 23:42:47.189375+01', '2026-12-20 23:42:23.301515+01', NULL, '2026-12-20 23:42:47.20103+01', NULL, 2);
+INSERT INTO public."CustomerRegistrations" ("Id", "PublicId", "FullName", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "CreatedAt", "ExpiresAt", "CompletedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 'a646cda7-55c9-4ca6-b399-5a4afc9a1645', 'Nour Hammami', 'Email', 'nour@client.local', NULL, '', NULL, NULL, '2026-12-20 23:42:48.470642+01', 1, 0, '2026-12-20 23:42:48.470642+01', '2026-12-21 23:42:48.470642+01', '2026-12-20 23:43:16.673766+01', '2026-12-20 23:42:48.583382+01', NULL, '2026-12-20 23:43:16.682455+01', NULL, 2);
 
 
 --
--- Data for Name: DeliveryMethods; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: DeliveryMethods; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (1, 'livraison domicile 1', NULL, 8.000, true, 0, '2026-12-18 20:09:32.129997+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 20:17:00.686464+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, 'Mon propre service de livraison', NULL, '{Ariana,"Ben Arous","La Manouba",Tunis}', NULL, NULL, 'HomeDelivery');
 INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (2, 'liv domicile 2', NULL, 8.000, true, 1, '2026-12-18 20:17:59.35338+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 20:17:59.35338+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, 'Aramex', 200.000, '{Ariana,Béja,"Ben Arous",Bizerte,Gabès,Gafsa,Jendouba,Kairouan,Kasserine,Kébili,"Le Kef",Mahdia,"La Manouba",Médenine,Monastir,Nabeul,Sfax,"Sidi Bouzid",Siliana,Sousse,Tataouine,Tozeur,Tunis,Zaghouan}', 4, 2, 'HomeDelivery');
 INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (3, 'express', 'Speed: Often same-day, next-day, or a few business days depending on the carrier, route, and customs clearance.', 9.000, true, 2, '2026-12-18 20:20:26.780496+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 20:20:26.780496+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, 'Mon propre service de livraison', 150.000, '{Ariana,"Ben Arous",Mahdia,"La Manouba",Monastir,Sousse,Tunis}', 2, 1, 'Express');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (4, 'Livraison à domicile', 'Livraison partout en Tunisie, paiement à la livraison.', 7.000, true, 0, '2026-12-20 23:36:35.318863+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:36:35.318863+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Rapid-Poste', NULL, '{Ariana,Béja,"Ben Arous",Bizerte,Gabès,Gafsa,Jendouba,Kairouan,Kasserine,Kébili,"Le Kef",Mahdia,"La Manouba",Médenine,Monastir,Nabeul,Sfax,"Sidi Bouzid",Siliana,Sousse,Tataouine,Tozeur,Tunis,Zaghouan}', 4, 2, 'HomeDelivery');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (5, 'Livraison standard', 'Partout en Tunisie, gratuite dès 150 TND.', 7.000, true, 1, '2026-12-21 00:08:23.245353+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.245353+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Aramex', 150.000, '{Ariana,Béja,"Ben Arous",Bizerte,Gabès,Gafsa,Jendouba,Kairouan,Kasserine,Kébili,"Le Kef",Mahdia,"La Manouba",Médenine,Monastir,Nabeul,Sfax,"Sidi Bouzid",Siliana,Sousse,Tataouine,Tozeur,Tunis,Zaghouan}', 4, 2, 'HomeDelivery');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (6, 'Livraison express', 'Grand Tunis, en 24 heures.', 12.000, true, 2, '2026-12-21 00:08:23.276646+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.276646+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Rapid-Poste Express', NULL, '{Ariana,"Ben Arous","La Manouba",Tunis}', 1, 1, 'Express');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (7, 'Retrait en boutique', 'À retirer à la boutique Fashion Girl, Tunis.', 0.000, true, 3, '2026-12-21 00:08:23.302475+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.302475+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Fashion Girl', NULL, '{Tunis}', 2, 1, 'StorePickup');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (8, 'Point relais', 'Retrait dans un point relais près de chez vous.', 5.000, true, 4, '2026-12-21 00:08:23.31583+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.31583+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'First Delivery', 100.000, '{Ariana,Béja,"Ben Arous",Bizerte,Gabès,Gafsa,Jendouba,Kairouan,Kasserine,Kébili,"Le Kef",Mahdia,"La Manouba",Médenine,Monastir,Nabeul,Sfax,"Sidi Bouzid",Siliana,Sousse,Tataouine,Tozeur,Tunis,Zaghouan}', 5, 2, 'RelayPoint');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (9, 'Livraison Sahel', 'Sousse, Monastir et Mahdia.', 8.000, true, 5, '2026-12-21 00:08:23.332487+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.332487+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Jax Delivery', NULL, '{Mahdia,Monastir,Sousse}', 3, 1, 'HomeDelivery');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (10, 'Livraison Sud', 'Gouvernorats du sud (bientôt disponible).', 10.000, false, 6, '2026-12-21 00:08:23.348615+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.348615+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Navex', NULL, '{Gabès,Gafsa,Kébili,Médenine,Tataouine,Tozeur}', 6, 3, 'HomeDelivery');
+INSERT INTO public."DeliveryMethods" ("Id", "Name", "Description", "Fee", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "Carrier", "FreeShippingThreshold", "Governorates", "MaxDays", "MinDays", "Type") VALUES (11, 'Livraison le jour même', 'Tunis, commande avant midi (en pause).', 15.000, false, 7, '2026-12-21 00:08:23.369124+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:23.369124+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, 'Coursier Fashion Girl', NULL, '{Tunis}', 0, 0, 'Express');
 
 
 --
--- Data for Name: Notifications; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Notifications; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (100, 'InApp', 'SubscriptionActivated', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Votre abonnement est confirmé', 'Votre paiement a été confirmé : abonnement Enterprise (mensuel) du 20/12/2026 au 20/01/2027. Merci !', '/dashboard/subscription', NULL, 'subscription:4:activated:inapp', '2026-12-20 23:50:31.030374+01', '2026-12-20 23:50:31.030374+01', NULL, 0, NULL, NULL, '2026-12-20 23:50:31.135093+01', '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '2026-12-20 23:50:31.135093+01', '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1004 — sara fashion', 'Nouvelle commande #1004 du 19/12/2026 à 03:35.
 
 Client : sarra benslimen
@@ -298,6 +620,18 @@ Total à encaisser à la livraison : 215,000 TND
 
 Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1004, 'order:1004:new:email', '2026-12-19 03:35:15.247128+01', '2026-12-19 03:35:16.277804+01', NULL, 1, NULL, NULL, '2026-12-19 03:35:15.514342+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 03:35:16.278583+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1004', 'sarra benslimen — 215,000 TND — paiement à la livraison', '/dashboard/orders/1004', 1004, 'order:1004:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:35:15.247128+01', '2026-12-19 03:35:15.247128+01', '2026-12-19 03:39:06.627873+01', 0, NULL, NULL, '2026-12-19 03:35:15.514342+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 03:39:06.631222+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1015 — sara fashion', 'Nouvelle commande #1015 du 20/12/2026 à 00:02.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — +21698754123
+Mode de livraison : liv domicile 2
+
+Articles :
+- 3 × Chemise Classique : 255,000 TND
+
+Total à encaisser à la livraison : 255,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1015, 'order:1015:new:email', '2026-12-20 00:02:21.748866+01', '2026-12-20 00:02:26.789817+01', NULL, 1, NULL, NULL, '2026-12-20 00:02:22.254825+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-20 00:02:26.791563+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (3, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1004 est confirmée', 'Bonjour sarra benslimen,
 
 Votre commande #1004 est confirmée et sera bientôt préparée.
@@ -306,6 +640,7 @@ Vous pouvez la suivre dans votre espace client.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1004, 'order:1004:Confirmed:email', '2026-12-19 03:40:43.026903+01', '2026-12-19 03:40:46.701047+01', NULL, 1, NULL, NULL, '2026-12-19 03:40:43.19676+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:40:46.701294+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (128, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1016', 'sarra benslimen — 178,000 TND — paiement à la livraison', '/dashboard/orders/1016', 1016, 'order:1016:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:11.570812+01', '2026-12-21 01:01:11.570812+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:14.202882+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:14.202882+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (4, 'Email', 'OrderConfirmed', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1003 est confirmée', 'Bonjour isra Bs,
 
 Votre commande #1003 est confirmée et sera bientôt préparée.
@@ -314,6 +649,13 @@ Vous pouvez la suivre dans votre espace client.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1003, 'order:1003:Confirmed:email', '2026-12-19 03:47:41.924175+01', '2026-12-19 03:47:47.124511+01', NULL, 1, NULL, NULL, '2026-12-19 03:47:41.983087+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:47:47.124824+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 'Email', 'OrderDelivered', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1009 est livrée', 'Bonjour sarra benslimen,
+
+Votre commande #1009 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, 1009, 'order:1009:Delivered:email', '2026-12-20 01:03:51.167811+01', '2026-12-20 01:03:55.5665+01', NULL, 1, NULL, NULL, '2026-12-20 01:03:51.171159+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:55.566651+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1015', 'isra Bs — 255,000 TND — paiement à la livraison', '/dashboard/orders/1015', 1015, 'order:1015:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 00:02:21.748866+01', '2026-12-20 00:02:21.748866+01', '2026-12-20 01:26:42.864352+01', 0, NULL, NULL, '2026-12-20 00:02:22.254825+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-20 01:26:42.864602+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (5, 'Email', 'OrderShipped', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1003 est expédiée', 'Bonjour isra Bs,
 
 Votre commande #1003 a été remise au livreur (liv domicile 2).
@@ -321,6 +663,7 @@ Préparez 54,000 TND pour le paiement à la livraison.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1003, 'order:1003:Shipped:email', '2026-12-19 03:47:54.843813+01', '2026-12-19 03:47:57.156549+01', NULL, 1, NULL, NULL, '2026-12-19 03:47:54.849271+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:47:57.15674+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1001', 'Amira Ben Salah — 131,000 TND — paiement à la livraison', '/dashboard/orders/1001', 1001, 'order:1001:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:37:23.950266+01', '2026-12-20 23:37:23.950266+01', NULL, 0, NULL, NULL, '2026-12-20 23:37:24.323371+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.323371+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1002 est confirmée', 'Bonjour sarra benslimen,
 
 Votre commande #1002 est confirmée et sera bientôt préparée.
@@ -329,6 +672,35 @@ Vous pouvez la suivre dans votre espace client.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1002, 'order:1002:Confirmed:email', '2026-12-19 03:48:18.199834+01', '2026-12-19 03:48:27.178142+01', NULL, 1, NULL, NULL, '2026-12-19 03:48:18.238844+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:48:27.178282+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (48, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1001 — Fashion Girl', 'Nouvelle commande #1001 du 20/12/2026 à 23:37.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — +21620111222
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1001, 'order:1001:new:email', '2026-12-20 23:37:23.950266+01', '2026-12-20 23:37:24.821183+01', NULL, 1, NULL, NULL, '2026-12-20 23:37:24.323371+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.821854+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (51, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1003', 'Amira Ben Salah — 104,000 TND — paiement à la livraison', '/dashboard/orders/1003', 1003, 'order:1003:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:40:49.273952+01', '2026-12-20 23:40:49.273952+01', NULL, 0, NULL, NULL, '2026-12-20 23:40:49.279557+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.279557+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (52, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1003 — Fashion Girl', 'Nouvelle commande #1003 du 20/12/2026 à 23:40.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — +21620111222
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1003, 'order:1003:new:email', '2026-12-20 23:40:49.273952+01', '2026-12-20 23:40:55.034448+01', NULL, 1, NULL, NULL, '2026-12-20 23:40:49.279557+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:55.034561+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (57, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1006', 'Yasmine Trabelsi — 73,000 TND — paiement à la livraison', '/dashboard/orders/1006', 1006, 'order:1006:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:41:40.511616+01', '2026-12-20 23:41:40.511616+01', NULL, 0, NULL, NULL, '2026-12-20 23:41:40.517729+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.517729+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (61, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1008', 'Yasmine Trabelsi — 154,000 TND — paiement à la livraison', '/dashboard/orders/1008', 1008, 'order:1008:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:41:40.755202+01', '2026-12-20 23:41:40.755202+01', NULL, 0, NULL, NULL, '2026-12-20 23:41:40.758212+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.758212+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 'Email', 'OrderShipped', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1002 est expédiée', 'Bonjour sarra benslimen,
 
 Votre commande #1002 a été remise au livreur (liv domicile 2).
@@ -336,12 +708,21 @@ Préparez 113,000 TND pour le paiement à la livraison.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1002, 'order:1002:Shipped:email', '2026-12-19 03:48:25.744929+01', '2026-12-19 03:48:27.185234+01', NULL, 1, NULL, NULL, '2026-12-19 03:48:25.748516+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:48:27.185417+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1009 est confirmée', 'Bonjour sarra benslimen,
+
+Votre commande #1009 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 178,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1009, 'order:1009:Confirmed:email', '2026-12-20 01:03:43.0278+01', '2026-12-20 01:03:45.537572+01', NULL, 1, NULL, NULL, '2026-12-20 01:03:43.051349+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:45.538903+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 'Email', 'OrderDelivered', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1002 est livrée', 'Bonjour sarra benslimen,
 
 Votre commande #1002 a été livrée. Nous espérons qu''elle vous plaît !
 
 Merci pour votre confiance,
 sara fashion', NULL, 1002, 'order:1002:Delivered:email', '2026-12-19 03:48:28.641077+01', '2026-12-19 03:48:37.208226+01', NULL, 1, NULL, NULL, '2026-12-19 03:48:28.644583+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 03:48:37.208328+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (49, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1002', 'Amira Ben Salah — 73,000 TND — paiement à la livraison', '/dashboard/orders/1002', 1002, 'order:1002:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:37:24.522818+01', '2026-12-20 23:37:24.522818+01', NULL, 0, NULL, NULL, '2026-12-20 23:37:24.530587+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.530587+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (10, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1005 — sara fashion', 'Nouvelle commande #1005 du 19/12/2026 à 03:55.
 
 Client : isra Bs
@@ -437,7 +818,7 @@ Articles :
 Total à encaisser à la livraison : 178,000 TND
 
 Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1009, 'order:1009:new:email', '2026-12-19 05:52:55.103009+01', '2026-12-19 05:52:59.476099+01', NULL, 1, NULL, NULL, '2026-12-19 05:52:55.10573+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:52:59.476316+01', NULL, 1);
-INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1010', 'sarra benslimen — 178,000 TND — paiement à la livraison', '/dashboard/orders/1010', 1010, 'order:1010:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 05:53:41.63553+01', '2026-12-19 05:53:41.63553+01', NULL, 0, NULL, NULL, '2026-12-19 05:53:41.645219+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:53:41.645219+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1010', 'sarra benslimen — 178,000 TND — paiement à la livraison', '/dashboard/orders/1010', 1010, 'order:1010:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 05:53:41.63553+01', '2026-12-19 05:53:41.63553+01', '2026-12-20 01:26:32.518313+01', 0, NULL, NULL, '2026-12-19 05:53:41.645219+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-20 01:26:32.567009+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (24, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1010 — sara fashion', 'Nouvelle commande #1010 du 19/12/2026 à 05:53.
 
 Client : sarra benslimen
@@ -451,6 +832,8 @@ Total à encaisser à la livraison : 178,000 TND
 
 Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1010, 'order:1010:new:email', '2026-12-19 05:53:41.63553+01', '2026-12-19 05:53:49.546315+01', NULL, 1, NULL, NULL, '2026-12-19 05:53:41.645219+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:53:49.546554+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (25, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1011', 'sarra benslimen — 107,000 TND — paiement à la livraison', '/dashboard/orders/1011', 1011, 'order:1011:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 06:03:28.110172+01', '2026-12-19 06:03:28.110172+01', NULL, 0, NULL, NULL, '2026-12-19 06:03:28.119673+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 06:03:28.119673+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1014', 'sarra benslimen — 62,000 TND — paiement à la livraison', '/dashboard/orders/1014', 1014, 'order:1014:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:15:51.075139+01', '2026-12-19 19:15:51.075139+01', '2026-12-20 01:26:37.931508+01', 0, NULL, NULL, '2026-12-19 19:15:51.089298+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-20 01:26:37.932186+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (53, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1004', 'Amira Ben Salah — 154,000 TND — paiement à la livraison', '/dashboard/orders/1004', 1004, 'order:1004:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:40:49.40067+01', '2026-12-20 23:40:49.40067+01', NULL, 0, NULL, NULL, '2026-12-20 23:40:49.406828+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.406828+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (26, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1011 — sara fashion', 'Nouvelle commande #1011 du 19/12/2026 à 06:03.
 
 Client : sarra benslimen
@@ -464,6 +847,7 @@ Total à encaisser à la livraison : 107,000 TND
 
 Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1011, 'order:1011:new:email', '2026-12-19 06:03:28.110172+01', '2026-12-19 06:03:30.141362+01', NULL, 1, NULL, NULL, '2026-12-19 06:03:28.119673+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 06:03:30.141438+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (27, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1012', 'sarra benslimen — 53,000 TND — paiement à la livraison', '/dashboard/orders/1012', 1012, 'order:1012:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 06:04:24.844054+01', '2026-12-19 06:04:24.844054+01', NULL, 0, NULL, NULL, '2026-12-19 06:04:24.847543+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 06:04:24.847543+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (63, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1009', 'Sarra Jlassi — 131,000 TND — paiement à la livraison', '/dashboard/orders/1009', 1009, 'order:1009:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:22.631419+01', '2026-12-20 23:42:22.631419+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:22.636088+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.636088+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (28, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1012 — sara fashion', 'Nouvelle commande #1012 du 19/12/2026 à 06:04.
 
 Client : sarra benslimen
@@ -522,7 +906,21 @@ Votre commande #1011 a été livrée. Nous espérons qu''elle vous plaît !
 
 Merci pour votre confiance,
 sara fashion', NULL, 1011, 'order:1011:Delivered:email', '2026-12-19 19:14:41.811827+01', '2026-12-19 19:14:45.596969+01', NULL, 1, NULL, NULL, '2026-12-19 19:14:41.816709+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:14:45.597162+01', NULL, 1);
-INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1014', 'sarra benslimen — 62,000 TND — paiement à la livraison', '/dashboard/orders/1014', 1014, 'order:1014:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:15:51.075139+01', '2026-12-19 19:15:51.075139+01', NULL, 0, NULL, NULL, '2026-12-19 19:15:51.089298+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:15:51.089298+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1010 est confirmée', 'Bonjour sarra benslimen,
+
+Votre commande #1010 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 178,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1010, 'order:1010:Confirmed:email', '2026-12-20 01:03:39.97257+01', '2026-12-20 01:03:45.520641+01', NULL, 1, NULL, NULL, '2026-12-20 01:03:40.548995+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:45.521848+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 'Email', 'OrderShipped', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1009 est expédiée', 'Bonjour sarra benslimen,
+
+Votre commande #1009 a été remise au livreur (liv domicile 2).
+Préparez 178,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1009, 'order:1009:Shipped:email', '2026-12-20 01:03:47.537858+01', '2026-12-20 01:03:55.560887+01', NULL, 1, NULL, NULL, '2026-12-20 01:03:47.542258+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:55.56097+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (37, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1014 — sara fashion', 'Nouvelle commande #1014 du 19/12/2026 à 19:15.
 
 Client : sarra benslimen
@@ -535,6 +933,7 @@ Articles :
 Total à encaisser à la livraison : 62,000 TND
 
 Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1014, 'order:1014:new:email', '2026-12-19 19:15:51.075139+01', '2026-12-19 19:15:55.683857+01', NULL, 1, NULL, NULL, '2026-12-19 19:15:51.089299+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:15:55.684055+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (101, 'Email', 'SubscriptionActivated', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Votre abonnement est confirmé — TuniShop', 'Votre paiement a été confirmé : abonnement Enterprise (mensuel) du 20/12/2026 au 20/01/2027. Merci !', NULL, NULL, 'subscription:4:activated:email', '2026-12-20 23:50:31.030374+01', '2026-12-20 23:50:36.053912+01', NULL, 1, NULL, NULL, '2026-12-20 23:50:31.135098+01', '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '2026-12-20 23:50:36.054016+01', NULL, 2);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1014 est confirmée', 'Bonjour sarra benslimen,
 
 Votre commande #1014 est confirmée et sera bientôt préparée.
@@ -543,6 +942,14 @@ Vous pouvez la suivre dans votre espace client.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1014, 'order:1014:Confirmed:email', '2026-12-19 19:18:17.694416+01', '2026-12-19 19:18:25.930442+01', NULL, 1, NULL, NULL, '2026-12-19 19:18:17.759021+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:18:25.934623+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 'Email', 'OrderConfirmed', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1015 est confirmée', 'Bonjour isra Bs,
+
+Votre commande #1015 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 255,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1015, 'order:1015:Confirmed:email', '2026-12-20 01:26:47.173287+01', '2026-12-20 01:26:54.531904+01', NULL, 1, NULL, NULL, '2026-12-20 01:26:47.446455+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:26:54.532483+01', NULL, 1);
 INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 'Email', 'OrderShipped', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1014 est expédiée', 'Bonjour sarra benslimen,
 
 Votre commande #1014 a été remise au livreur (liv domicile 2).
@@ -550,13 +957,791 @@ Préparez 62,000 TND pour le paiement à la livraison.
 
 Merci pour votre confiance,
 sara fashion', NULL, 1014, 'order:1014:Shipped:email', '2026-12-19 19:18:37.385971+01', '2026-12-19 19:18:45.999331+01', NULL, 1, NULL, NULL, '2026-12-19 19:18:37.391765+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:18:45.99948+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (50, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1002 — Fashion Girl', 'Nouvelle commande #1002 du 20/12/2026 à 23:37.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — +21620111222
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1002, 'order:1002:new:email', '2026-12-20 23:37:24.522818+01', '2026-12-20 23:37:24.828581+01', NULL, 1, NULL, NULL, '2026-12-20 23:37:24.530588+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.828667+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (54, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1004 — Fashion Girl', 'Nouvelle commande #1004 du 20/12/2026 à 23:40.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — +21620111222
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1004, 'order:1004:new:email', '2026-12-20 23:40:49.40067+01', '2026-12-20 23:40:55.041738+01', NULL, 1, NULL, NULL, '2026-12-20 23:40:49.406829+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:55.041879+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (55, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1005', 'Yasmine Trabelsi — 131,000 TND — paiement à la livraison', '/dashboard/orders/1005', 1005, 'order:1005:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:41:40.395433+01', '2026-12-20 23:41:40.395433+01', NULL, 0, NULL, NULL, '2026-12-20 23:41:40.401009+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.401009+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (59, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1007', 'Yasmine Trabelsi — 104,000 TND — paiement à la livraison', '/dashboard/orders/1007', 1007, 'order:1007:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:41:40.634844+01', '2026-12-20 23:41:40.634844+01', NULL, 0, NULL, NULL, '2026-12-20 23:41:40.639291+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.639291+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (56, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1005 — Fashion Girl', 'Nouvelle commande #1005 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — +21622333444
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1005, 'order:1005:new:email', '2026-12-20 23:41:40.395433+01', '2026-12-20 23:41:45.158271+01', NULL, 1, NULL, NULL, '2026-12-20 23:41:40.401009+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:45.158679+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (60, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1007 — Fashion Girl', 'Nouvelle commande #1007 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — +21622333444
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1007, 'order:1007:new:email', '2026-12-20 23:41:40.634844+01', '2026-12-20 23:41:45.17599+01', NULL, 1, NULL, NULL, '2026-12-20 23:41:40.639292+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:45.176128+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (62, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1008 — Fashion Girl', 'Nouvelle commande #1008 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — +21622333444
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1008, 'order:1008:new:email', '2026-12-20 23:41:40.755202+01', '2026-12-20 23:41:45.183886+01', NULL, 1, NULL, NULL, '2026-12-20 23:41:40.758216+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:45.184051+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (58, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1006 — Fashion Girl', 'Nouvelle commande #1006 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — +21622333444
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1006, 'order:1006:new:email', '2026-12-20 23:41:40.511616+01', '2026-12-20 23:41:45.16537+01', NULL, 1, NULL, NULL, '2026-12-20 23:41:40.51773+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:45.16589+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (65, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1010', 'Sarra Jlassi — 73,000 TND — paiement à la livraison', '/dashboard/orders/1010', 1010, 'order:1010:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:22.787127+01', '2026-12-20 23:42:22.787127+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:22.79105+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.79105+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (69, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1012', 'Sarra Jlassi — 154,000 TND — paiement à la livraison', '/dashboard/orders/1012', 1012, 'order:1012:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:23.029917+01', '2026-12-20 23:42:23.029917+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:23.036368+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:23.036368+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (66, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1010 — Fashion Girl', 'Nouvelle commande #1010 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — +21625444555
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1010, 'order:1010:new:email', '2026-12-20 23:42:22.787127+01', '2026-12-20 23:42:25.245481+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:22.79105+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:25.245612+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (70, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1012 — Fashion Girl', 'Nouvelle commande #1012 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — +21625444555
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1012, 'order:1012:new:email', '2026-12-20 23:42:23.029917+01', '2026-12-20 23:42:25.26451+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:23.036368+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:25.26474+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (73, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1014', 'Mariem Gharbi — 73,000 TND — paiement à la livraison', '/dashboard/orders/1014', 1014, 'order:1014:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:48.003964+01', '2026-12-20 23:42:48.003964+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:48.014148+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.014148+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (77, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1016', 'Mariem Gharbi — 154,000 TND — paiement à la livraison', '/dashboard/orders/1016', 1016, 'order:1016:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:48.328431+01', '2026-12-20 23:42:48.328431+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:48.331582+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.331582+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (74, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1014 — Fashion Girl', 'Nouvelle commande #1014 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — +21650555666
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1014, 'order:1014:new:email', '2026-12-20 23:42:48.003964+01', '2026-12-20 23:42:55.30848+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:48.014148+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:55.30856+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (87, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1021', 'Amira Ben Salah — 28,000 TND — paiement à la livraison', '/dashboard/orders/1021', 1021, 'order:1021:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:46:56.197809+01', '2026-12-20 23:46:56.197809+01', NULL, 0, NULL, NULL, '2026-12-20 23:46:56.226004+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:46:56.226004+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (88, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1021 — Fashion Girl', 'Nouvelle commande #1021 du 20/12/2026 à 23:46.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — +21620111222
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 28,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1021, 'order:1021:new:email', '2026-12-20 23:46:56.197809+01', '2026-12-20 23:47:05.614802+01', NULL, 1, NULL, NULL, '2026-12-20 23:46:56.226004+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:47:05.614922+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (90, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1022 — Fashion Girl', 'Nouvelle commande #1022 du 20/12/2026 à 23:49.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — +21622333444
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 2 × accessorie 10 (blue) : 230,000 TND
+- 1 × accessorie 10 (jaune) : 115,000 TND
+- 1 × accessorie 3 : 45,000 TND
+
+Total à encaisser à la livraison : 397,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1022, 'order:1022:new:email', '2026-12-20 23:49:01.831113+01', '2026-12-20 23:49:05.804772+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:01.834924+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:05.804881+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (89, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1022', 'Yasmine Trabelsi — 397,000 TND — paiement à la livraison', '/dashboard/orders/1022', 1022, 'order:1022:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:01.831113+01', '2026-12-20 23:49:01.831113+01', '2026-12-20 23:49:10.94766+01', 0, NULL, NULL, '2026-12-20 23:49:01.834924+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:10.948535+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (93, 'Email', 'OrderDelivered', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1022 est livrée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1022 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1022, 'order:1022:Delivered:email', '2026-12-20 23:49:23.254141+01', '2026-12-20 23:49:25.910903+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:23.257423+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:25.911096+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (94, 'Email', 'OrderConfirmed', 'Sent', NULL, 'amira@client.local', 'Votre commande #1021 est confirmée', 'Bonjour Amira Ben Salah,
+
+Votre commande #1021 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 28,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1021, 'order:1021:Confirmed:email', '2026-12-20 23:49:30.091441+01', '2026-12-20 23:49:35.931374+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:30.103864+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:35.932198+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (67, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1011', 'Sarra Jlassi — 104,000 TND — paiement à la livraison', '/dashboard/orders/1011', 1011, 'order:1011:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:22.900276+01', '2026-12-20 23:42:22.900276+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:22.905823+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.905823+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (103, 'Email', 'OrderShipped', 'Sent', NULL, 'sarra@client.local', 'Votre commande #1009 est expédiée', 'Bonjour Sarra Jlassi,
+
+Votre commande #1009 a été remise au livreur (Livraison à domicile).
+Préparez 131,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1009, 'order:1009:Shipped:email', '2026-12-21 00:17:26.457331+01', '2026-12-21 00:17:28.44351+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:26.469961+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:28.4436+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (64, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1009 — Fashion Girl', 'Nouvelle commande #1009 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — +21625444555
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1009, 'order:1009:new:email', '2026-12-20 23:42:22.631419+01', '2026-12-20 23:42:25.236436+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:22.636088+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:25.236655+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (68, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1011 — Fashion Girl', 'Nouvelle commande #1011 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — +21625444555
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1011, 'order:1011:new:email', '2026-12-20 23:42:22.900276+01', '2026-12-20 23:42:25.254852+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:22.905824+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:25.254995+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (71, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1013', 'Mariem Gharbi — 131,000 TND — paiement à la livraison', '/dashboard/orders/1013', 1013, 'order:1013:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:47.555897+01', '2026-12-20 23:42:47.555897+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:47.599514+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.599514+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (75, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1015', 'Mariem Gharbi — 104,000 TND — paiement à la livraison', '/dashboard/orders/1015', 1015, 'order:1015:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:42:48.18132+01', '2026-12-20 23:42:48.18132+01', NULL, 0, NULL, NULL, '2026-12-20 23:42:48.188828+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.188828+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (115, 'Email', 'OrderDelivered', 'Sent', NULL, 'mariem@client.local', 'Votre commande #1014 est livrée', 'Bonjour Mariem Gharbi,
+
+Votre commande #1014 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1014, 'order:1014:Delivered:email', '2026-12-21 00:18:01.88248+01', '2026-12-21 00:18:08.605087+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:01.885086+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:08.605165+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (72, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1013 — Fashion Girl', 'Nouvelle commande #1013 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — +21650555666
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1013, 'order:1013:new:email', '2026-12-20 23:42:47.555897+01', '2026-12-20 23:42:55.302524+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:47.599514+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:55.302701+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (116, 'Email', 'OrderConfirmed', 'Sent', NULL, 'amira@client.local', 'Votre commande #1003 est confirmée', 'Bonjour Amira Ben Salah,
+
+Votre commande #1003 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1003, 'order:1003:Confirmed:email', '2026-12-21 00:18:06.626309+01', '2026-12-21 00:18:08.614841+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:06.656099+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:08.615469+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (76, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1015 — Fashion Girl', 'Nouvelle commande #1015 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — +21650555666
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1015, 'order:1015:new:email', '2026-12-20 23:42:48.18132+01', '2026-12-20 23:42:55.314075+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:48.188828+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:55.314168+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (79, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1017', 'Nour Hammami — 131,000 TND — paiement à la livraison', '/dashboard/orders/1017', 1017, 'order:1017:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:43:16.869468+01', '2026-12-20 23:43:16.869468+01', NULL, 0, NULL, NULL, '2026-12-20 23:43:16.872499+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.872499+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (83, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1019', 'Nour Hammami — 104,000 TND — paiement à la livraison', '/dashboard/orders/1019', 1019, 'order:1019:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:43:17.038139+01', '2026-12-20 23:43:17.038139+01', NULL, 0, NULL, NULL, '2026-12-20 23:43:17.04441+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.04441+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (130, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1017', 'sarra benslimen — 310,000 TND — paiement à la livraison', '/dashboard/orders/1017', 1017, 'order:1017:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:15.775261+01', '2026-12-21 01:01:15.775261+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:15.792347+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.792347+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (80, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1017 — Fashion Girl', 'Nouvelle commande #1017 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — +21698666777
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1017, 'order:1017:new:email', '2026-12-20 23:43:16.869468+01', '2026-12-20 23:43:25.364366+01', NULL, 1, NULL, NULL, '2026-12-20 23:43:16.872499+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:25.36446+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (84, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1019 — Fashion Girl', 'Nouvelle commande #1019 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — +21698666777
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1019, 'order:1019:new:email', '2026-12-20 23:43:17.038139+01', '2026-12-20 23:43:25.371151+01', NULL, 1, NULL, NULL, '2026-12-20 23:43:17.044411+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:25.371323+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (158, 'Email', 'OrderShipped', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1018 est expédiée', 'Bonjour sarra benslimen,
+
+Votre commande #1018 a été remise au livreur (liv domicile 2).
+Préparez 269,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1018, 'order:1018:Shipped:email', '2026-12-21 01:02:24.48465+01', '2026-12-21 01:02:32.751545+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:24.486531+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:32.751631+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (78, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1016 — Fashion Girl', 'Nouvelle commande #1016 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — +21650555666
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1016, 'order:1016:new:email', '2026-12-20 23:42:48.328431+01', '2026-12-20 23:42:55.320373+01', NULL, 1, NULL, NULL, '2026-12-20 23:42:48.331582+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:55.321358+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (81, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1018', 'Nour Hammami — 73,000 TND — paiement à la livraison', '/dashboard/orders/1018', 1018, 'order:1018:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:43:16.941911+01', '2026-12-20 23:43:16.941911+01', NULL, 0, NULL, NULL, '2026-12-20 23:43:16.944539+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.944539+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (102, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sarra@client.local', 'Votre commande #1009 est confirmée', 'Bonjour Sarra Jlassi,
+
+Votre commande #1009 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 131,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1009, 'order:1009:Confirmed:email', '2026-12-21 00:17:23.159244+01', '2026-12-21 00:17:28.437713+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:23.202781+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:28.437785+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (85, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1020', 'Nour Hammami — 154,000 TND — paiement à la livraison', '/dashboard/orders/1020', 1020, 'order:1020:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:43:17.144334+01', '2026-12-20 23:43:17.144334+01', NULL, 0, NULL, NULL, '2026-12-20 23:43:17.152764+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.152764+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (104, 'Email', 'OrderDelivered', 'Sent', NULL, 'sarra@client.local', 'Votre commande #1009 est livrée', 'Bonjour Sarra Jlassi,
+
+Votre commande #1009 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1009, 'order:1009:Delivered:email', '2026-12-21 00:17:28.335942+01', '2026-12-21 00:17:28.450245+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:28.341026+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:28.450427+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (82, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1018 — Fashion Girl', 'Nouvelle commande #1018 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — +21698666777
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1018, 'order:1018:new:email', '2026-12-20 23:43:16.941911+01', '2026-12-20 23:43:25.368002+01', NULL, 1, NULL, NULL, '2026-12-20 23:43:16.94454+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:25.368136+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (86, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1020 — Fashion Girl', 'Nouvelle commande #1020 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — +21698666777
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1020, 'order:1020:new:email', '2026-12-20 23:43:17.144334+01', '2026-12-20 23:43:25.38243+01', NULL, 1, NULL, NULL, '2026-12-20 23:43:17.152765+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:25.382545+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (107, 'Email', 'OrderDelivered', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1007 est livrée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1007 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1007, 'order:1007:Delivered:email', '2026-12-21 00:17:35.174319+01', '2026-12-21 00:17:38.491581+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:35.178801+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:38.491769+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (91, 'Email', 'OrderConfirmed', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1022 est confirmée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1022 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 397,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1022, 'order:1022:Confirmed:email', '2026-12-20 23:49:14.828205+01', '2026-12-20 23:49:15.867468+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:14.932217+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:15.867592+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (92, 'Email', 'OrderShipped', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1022 est expédiée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1022 a été remise au livreur (Livraison à domicile).
+Préparez 397,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1022, 'order:1022:Shipped:email', '2026-12-20 23:49:19.896583+01', '2026-12-20 23:49:25.898325+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:19.901712+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:25.898463+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (112, 'Email', 'OrderDelivered', 'Sent', NULL, 'sarra@client.local', 'Votre commande #1012 est livrée', 'Bonjour Sarra Jlassi,
+
+Votre commande #1012 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1012, 'order:1012:Delivered:email', '2026-12-21 00:17:52.907415+01', '2026-12-21 00:17:58.561297+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:52.912246+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:58.561422+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (98, 'Email', 'OrderConfirmed', 'Sent', NULL, 'nour@client.local', 'Votre commande #1018 est confirmée', 'Bonjour Nour Hammami,
+
+Votre commande #1018 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 73,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1018, 'order:1018:Confirmed:email', '2026-12-20 23:49:45.245229+01', '2026-12-20 23:49:45.977912+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:45.27359+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:45.978058+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (118, 'Email', 'OrderDelivered', 'Sent', NULL, 'amira@client.local', 'Votre commande #1003 est livrée', 'Bonjour Amira Ben Salah,
+
+Votre commande #1003 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1003, 'order:1003:Delivered:email', '2026-12-21 00:18:16.414855+01', '2026-12-21 00:18:18.638846+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:16.417316+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:18.638983+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (119, 'Email', 'OrderConfirmed', 'Sent', NULL, 'mariem@client.local', 'Votre commande #1015 est confirmée', 'Bonjour Mariem Gharbi,
+
+Votre commande #1015 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1015, 'order:1015:Confirmed:email', '2026-12-21 00:18:22.016763+01', '2026-12-21 00:18:28.693154+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:22.039035+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:28.693268+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (120, 'Email', 'OrderShipped', 'Sent', NULL, 'mariem@client.local', 'Votre commande #1015 est expédiée', 'Bonjour Mariem Gharbi,
+
+Votre commande #1015 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1015, 'order:1015:Shipped:email', '2026-12-21 00:18:25.208857+01', '2026-12-21 00:18:28.70252+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:25.21152+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:28.702659+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (127, 'Email', 'OrderDelivered', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1023 est livrée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1023 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1023, 'order:1023:Delivered:email', '2026-12-21 00:20:18.611837+01', '2026-12-21 00:20:18.911376+01', NULL, 1, NULL, NULL, '2026-12-21 00:20:18.617781+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:18.911864+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (159, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1016 est confirmée', 'Bonjour sarra benslimen,
+
+Votre commande #1016 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 178,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1016, 'order:1016:Confirmed:email', '2026-12-21 01:02:28.470329+01', '2026-12-21 01:02:32.759974+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:28.501518+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:32.760069+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (95, 'Email', 'OrderConfirmed', 'Sent', NULL, 'nour@client.local', 'Votre commande #1020 est confirmée', 'Bonjour Nour Hammami,
+
+Votre commande #1020 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 154,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1020, 'order:1020:Confirmed:email', '2026-12-20 23:49:32.642497+01', '2026-12-20 23:49:35.939632+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:32.677574+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:35.939826+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (105, 'Email', 'OrderConfirmed', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1007 est confirmée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1007 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1007, 'order:1007:Confirmed:email', '2026-12-21 00:17:30.134723+01', '2026-12-21 00:17:38.477506+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:30.16312+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:38.477662+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (97, 'Email', 'OrderShipped', 'Sent', NULL, 'nour@client.local', 'Votre commande #1019 est expédiée', 'Bonjour Nour Hammami,
+
+Votre commande #1019 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1019, 'order:1019:Shipped:email', '2026-12-20 23:49:42.777686+01', '2026-12-20 23:49:45.972853+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:42.781891+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:45.972941+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (109, 'Email', 'OrderConfirmed', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1005 est confirmée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1005 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 131,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1005, 'order:1005:Confirmed:email', '2026-12-21 00:17:41.520596+01', '2026-12-21 00:17:48.526955+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:41.548471+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:48.527079+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (110, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sarra@client.local', 'Votre commande #1012 est confirmée', 'Bonjour Sarra Jlassi,
+
+Votre commande #1012 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 154,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1012, 'order:1012:Confirmed:email', '2026-12-21 00:17:48.105936+01', '2026-12-21 00:17:48.536315+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:48.12844+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:48.536478+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (111, 'Email', 'OrderShipped', 'Sent', NULL, 'sarra@client.local', 'Votre commande #1012 est expédiée', 'Bonjour Sarra Jlassi,
+
+Votre commande #1012 a été remise au livreur (Livraison à domicile).
+Préparez 154,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1012, 'order:1012:Shipped:email', '2026-12-21 00:17:51.710236+01', '2026-12-21 00:17:58.555256+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:51.7155+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:58.555354+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (114, 'Email', 'OrderShipped', 'Sent', NULL, 'mariem@client.local', 'Votre commande #1014 est expédiée', 'Bonjour Mariem Gharbi,
+
+Votre commande #1014 a été remise au livreur (Livraison à domicile).
+Préparez 73,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1014, 'order:1014:Shipped:email', '2026-12-21 00:18:00.475435+01', '2026-12-21 00:18:08.599768+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:00.479012+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:08.599898+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (121, 'Email', 'OrderShipped', 'Sent', NULL, 'nour@client.local', 'Votre commande #1020 est expédiée', 'Bonjour Nour Hammami,
+
+Votre commande #1020 a été remise au livreur (Livraison à domicile).
+Préparez 154,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1020, 'order:1020:Shipped:email', '2026-12-21 00:18:33.004068+01', '2026-12-21 00:18:38.732235+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:33.007471+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:38.732406+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (123, 'InApp', 'NewOrder', 'Sent', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 'Nouvelle commande #1023', 'Yasmine Trabelsi — 235,750 TND — paiement à la livraison', '/dashboard/orders/1023', 1023, 'order:1023:new:inapp:6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:19:59.279247+01', '2026-12-21 00:19:59.279247+01', '2026-12-21 00:20:05.563122+01', 0, NULL, NULL, '2026-12-21 00:19:59.307989+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:20:05.563249+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (124, 'Email', 'NewOrder', 'Sent', NULL, 'fashiongirl@tunishop.local', 'Nouvelle commande #1023 — Fashion Girl', 'Nouvelle commande #1023 du 21/12/2026 à 00:19.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — +21622333444
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × sac rose 23 (Noir) : 72,000 TND
+- 1 × Earings purple (Rouge) : 106,000 TND
+- 1 × accessorie 11 (Unique / Doré) : 60,000 TND
+- 1 × accessorie 5 : 67,000 TND
+
+Total à encaisser à la livraison : 235,750 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1023, 'order:1023:new:email', '2026-12-21 00:19:59.279247+01', '2026-12-21 00:20:08.840037+01', NULL, 1, NULL, NULL, '2026-12-21 00:19:59.30799+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:20:08.840202+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (96, 'Email', 'OrderConfirmed', 'Sent', NULL, 'nour@client.local', 'Votre commande #1019 est confirmée', 'Bonjour Nour Hammami,
+
+Votre commande #1019 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1019, 'order:1019:Confirmed:email', '2026-12-20 23:49:39.194012+01', '2026-12-20 23:49:45.959812+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:39.253896+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:45.95989+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (106, 'Email', 'OrderShipped', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1007 est expédiée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1007 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1007, 'order:1007:Shipped:email', '2026-12-21 00:17:33.425282+01', '2026-12-21 00:17:38.486175+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:33.428225+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:38.486405+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (99, 'Email', 'OrderConfirmed', 'Sent', NULL, 'nour@client.local', 'Votre commande #1017 est confirmée', 'Bonjour Nour Hammami,
+
+Votre commande #1017 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 131,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1017, 'order:1017:Confirmed:email', '2026-12-20 23:49:47.714406+01', '2026-12-20 23:49:56.002464+01', NULL, 1, NULL, NULL, '2026-12-20 23:49:47.788528+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:56.002633+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (108, 'Email', 'OrderConfirmed', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1006 est confirmée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1006 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 73,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1006, 'order:1006:Confirmed:email', '2026-12-21 00:17:38.499696+01', '2026-12-21 00:17:48.520085+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:38.529857+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:48.520236+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (160, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1017 est confirmée', 'Bonjour sarra benslimen,
+
+Votre commande #1017 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 310,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1017, 'order:1017:Confirmed:email', '2026-12-21 01:02:33.405337+01', '2026-12-21 01:02:42.781775+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:33.421245+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:42.781848+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (113, 'Email', 'OrderConfirmed', 'Sent', NULL, 'mariem@client.local', 'Votre commande #1014 est confirmée', 'Bonjour Mariem Gharbi,
+
+Votre commande #1014 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 73,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1014, 'order:1014:Confirmed:email', '2026-12-21 00:17:55.467723+01', '2026-12-21 00:17:58.571081+01', NULL, 1, NULL, NULL, '2026-12-21 00:17:55.498943+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:58.571222+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (161, 'Email', 'OrderDelivered', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1018 est livrée', 'Bonjour sarra benslimen,
+
+Votre commande #1018 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, 1018, 'order:1018:Delivered:email', '2026-12-21 01:02:35.553278+01', '2026-12-21 01:02:42.78916+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:35.556237+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:42.789213+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (132, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1018', 'sarra benslimen — 269,000 TND — paiement à la livraison', '/dashboard/orders/1018', 1018, 'order:1018:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:15.895426+01', '2026-12-21 01:01:15.895426+01', '2026-12-21 01:03:25.672978+01', 0, NULL, NULL, '2026-12-21 01:01:15.902077+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:03:25.673068+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (117, 'Email', 'OrderShipped', 'Sent', NULL, 'amira@client.local', 'Votre commande #1003 est expédiée', 'Bonjour Amira Ben Salah,
+
+Votre commande #1003 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1003, 'order:1003:Shipped:email', '2026-12-21 00:18:13.05133+01', '2026-12-21 00:18:18.631248+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:13.053988+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:18.631428+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (122, 'Email', 'OrderDelivered', 'Sent', NULL, 'nour@client.local', 'Votre commande #1020 est livrée', 'Bonjour Nour Hammami,
+
+Votre commande #1020 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1020, 'order:1020:Delivered:email', '2026-12-21 00:18:34.812168+01', '2026-12-21 00:18:38.738322+01', NULL, 1, NULL, NULL, '2026-12-21 00:18:34.814856+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:38.738447+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (125, 'Email', 'OrderConfirmed', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1023 est confirmée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1023 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 235,750 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1023, 'order:1023:Confirmed:email', '2026-12-21 00:20:11.662645+01', '2026-12-21 00:20:18.873136+01', NULL, 1, NULL, NULL, '2026-12-21 00:20:11.709916+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:18.87332+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (126, 'Email', 'OrderShipped', 'Sent', NULL, 'yasmine@client.local', 'Votre commande #1023 est expédiée', 'Bonjour Yasmine Trabelsi,
+
+Votre commande #1023 a été remise au livreur (Livraison à domicile).
+Préparez 235,750 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, 1023, 'order:1023:Shipped:email', '2026-12-21 00:20:16.439009+01', '2026-12-21 00:20:18.890865+01', NULL, 1, NULL, NULL, '2026-12-21 00:20:16.442311+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:18.891109+01', NULL, 2);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (134, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1019', 'sarra benslimen — 109,000 TND — paiement à la livraison', '/dashboard/orders/1019', 1019, 'order:1019:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:15.988516+01', '2026-12-21 01:01:15.988516+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:15.990839+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.990839+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (138, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1021', 'isra Bs — 216,000 TND — paiement à la livraison', '/dashboard/orders/1021', 1021, 'order:1021:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:16.254572+01', '2026-12-21 01:01:16.254572+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:16.258349+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.258349+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (131, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1017 — sara fashion', 'Nouvelle commande #1017 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — +21698384088
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × women ''s watch (rose gold) : 255,000 TND
+- 1 × Lunettes Soleil (black) : 55,000 TND
+
+Total à encaisser à la livraison : 310,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1017, 'order:1017:new:email', '2026-12-21 01:01:15.775261+01', '2026-12-21 01:01:22.485292+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:15.792347+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:22.485478+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (136, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1020', 'isra Bs — 255,000 TND — paiement à la livraison', '/dashboard/orders/1020', 1020, 'order:1020:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:16.161572+01', '2026-12-21 01:01:16.161572+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:16.164765+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.164765+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (156, 'Email', 'OrderDelivered', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1019 est livrée', 'Bonjour sarra benslimen,
+
+Votre commande #1019 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, 1019, 'order:1019:Delivered:email', '2026-12-21 01:02:19.906566+01', '2026-12-21 01:02:22.729949+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:19.910231+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:22.730053+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (140, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1022', 'isra Bs — 359,000 TND — paiement à la livraison', '/dashboard/orders/1022', 1022, 'order:1022:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:16.334886+01', '2026-12-21 01:01:16.334886+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:16.338032+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.338032+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (135, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1019 — sara fashion', 'Nouvelle commande #1019 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — +21698384088
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Lunettes Soleil (maron) : 55,000 TND
+- 1 × Game of Thrones: Westeros Map Galaxy Cases : 46,000 TND
+
+Total à encaisser à la livraison : 109,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1019, 'order:1019:new:email', '2026-12-21 01:01:15.988516+01', '2026-12-21 01:01:22.509353+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:15.99084+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:22.509485+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (162, 'Email', 'OrderShipped', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1015 est expédiée', 'Bonjour isra Bs,
+
+Votre commande #1015 a été remise au livreur (liv domicile 2).
+Préparez 255,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1015, 'order:1015:Shipped:email', '2026-12-21 01:02:44.802613+01', '2026-12-21 01:02:52.803805+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:44.804612+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:52.803866+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (137, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1020 — sara fashion', 'Nouvelle commande #1020 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — +21698754123
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Casio LTP (L / gold, cream dial, brown leather) : 170,000 TND
+- 1 × Chemise Classique : 85,000 TND
+
+Total à encaisser à la livraison : 255,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1020, 'order:1020:new:email', '2026-12-21 01:01:16.161572+01', '2026-12-21 01:01:22.514188+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:16.164765+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:22.514327+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (141, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1022 — sara fashion', 'Nouvelle commande #1022 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — +21698754123
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Montre argente : 189,000 TND
+- 1 × Casio LTP (M / gold, white dial, black leather) : 170,000 TND
+
+Total à encaisser à la livraison : 359,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1022, 'order:1022:new:email', '2026-12-21 01:01:16.334886+01', '2026-12-21 01:01:22.52843+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:16.338033+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:22.528582+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (147, 'Email', 'OrderConfirmed', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1022 est confirmée', 'Bonjour isra Bs,
+
+Votre commande #1022 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 359,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1022, 'order:1022:Confirmed:email', '2026-12-21 01:01:55.400364+01', '2026-12-21 01:02:02.604429+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:55.415781+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:02.604773+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (142, 'InApp', 'NewOrder', 'Sent', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 'Nouvelle commande #1023', 'isra Bs — 179,000 TND — paiement à la livraison', '/dashboard/orders/1023', 1023, 'order:1023:new:inapp:57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:16.440374+01', '2026-12-21 01:01:16.440374+01', NULL, 0, NULL, NULL, '2026-12-21 01:01:16.452412+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.452412+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (129, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1016 — sara fashion', 'Nouvelle commande #1016 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — +21698384088
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Page 3 – Casio MTP-V300D-1A (black dial) (M / bleu) : 125,000 TND
+- 1 × phone case : 45,000 TND
+
+Total à encaisser à la livraison : 178,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1016, 'order:1016:new:email', '2026-12-21 01:01:11.570812+01', '2026-12-21 01:01:22.474355+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:14.202883+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:22.474473+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (133, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1018 — sara fashion', 'Nouvelle commande #1018 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — +21698384088
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × CILOA vintage watch (brown leather strap) : 170,000 TND
+- 1 × Robe chick : 99,000 TND
+
+Total à encaisser à la livraison : 269,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1018, 'order:1018:new:email', '2026-12-21 01:01:15.895426+01', '2026-12-21 01:01:22.500993+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:15.902078+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:22.501121+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (139, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1021 — sara fashion', 'Nouvelle commande #1021 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — +21698754123
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × geaoge RR martin watch by Blancpain : 170,000 TND
+- 1 × Game of Thrones: Westeros Map Galaxy Cases : 46,000 TND
+
+Total à encaisser à la livraison : 216,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1021, 'order:1021:new:email', '2026-12-21 01:01:16.254572+01', '2026-12-21 01:01:22.520227+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:16.258349+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:22.520565+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (143, 'Email', 'NewOrder', 'Sent', NULL, 'nom@email.com', 'Nouvelle commande #1023 — sara fashion', 'Nouvelle commande #1023 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — +21698754123
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Game of Thrones: Westeros Map Galaxy Cases : 46,000 TND
+- 1 × Page 3 – Casio MTP-V300D-1A (black dial) (M / bleu) : 125,000 TND
+
+Total à encaisser à la livraison : 179,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, 1023, 'order:1023:new:email', '2026-12-21 01:01:16.440374+01', '2026-12-21 01:01:22.532316+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:16.452412+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:22.532413+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (144, 'Email', 'OrderConfirmed', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1023 est confirmée', 'Bonjour isra Bs,
+
+Votre commande #1023 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 179,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1023, 'order:1023:Confirmed:email', '2026-12-21 01:01:49.030833+01', '2026-12-21 01:01:52.582228+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:49.067351+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:52.5823+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (145, 'Email', 'OrderShipped', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1023 est expédiée', 'Bonjour isra Bs,
+
+Votre commande #1023 a été remise au livreur (liv domicile 2).
+Préparez 179,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1023, 'order:1023:Shipped:email', '2026-12-21 01:01:52.465877+01', '2026-12-21 01:01:52.586279+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:52.467929+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:52.586365+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (146, 'Email', 'OrderDelivered', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1023 est livrée', 'Bonjour isra Bs,
+
+Votre commande #1023 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, 1023, 'order:1023:Delivered:email', '2026-12-21 01:01:53.556691+01', '2026-12-21 01:02:02.594392+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:53.56625+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:02.594547+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (148, 'Email', 'OrderShipped', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1022 est expédiée', 'Bonjour isra Bs,
+
+Votre commande #1022 a été remise au livreur (liv domicile 2).
+Préparez 359,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1022, 'order:1022:Shipped:email', '2026-12-21 01:01:59.333465+01', '2026-12-21 01:02:02.612636+01', NULL, 1, NULL, NULL, '2026-12-21 01:01:59.33542+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:02.612875+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (149, 'Email', 'OrderConfirmed', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1021 est confirmée', 'Bonjour isra Bs,
+
+Votre commande #1021 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 216,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1021, 'order:1021:Confirmed:email', '2026-12-21 01:02:00.803026+01', '2026-12-21 01:02:02.624528+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:00.815102+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:02.625487+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (151, 'Email', 'OrderDelivered', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1021 est livrée', 'Bonjour isra Bs,
+
+Votre commande #1021 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, 1021, 'order:1021:Delivered:email', '2026-12-21 01:02:07.114583+01', '2026-12-21 01:02:12.686805+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:07.116705+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:12.686877+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (154, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1019 est confirmée', 'Bonjour sarra benslimen,
+
+Votre commande #1019 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 109,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1019, 'order:1019:Confirmed:email', '2026-12-21 01:02:14.65991+01', '2026-12-21 01:02:22.720651+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:14.671881+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:22.720734+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (150, 'Email', 'OrderShipped', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1021 est expédiée', 'Bonjour isra Bs,
+
+Votre commande #1021 a été remise au livreur (liv domicile 2).
+Préparez 216,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1021, 'order:1021:Shipped:email', '2026-12-21 01:02:05.753796+01', '2026-12-21 01:02:12.683298+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:05.757388+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:12.683368+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (155, 'Email', 'OrderShipped', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1019 est expédiée', 'Bonjour sarra benslimen,
+
+Votre commande #1019 a été remise au livreur (liv domicile 2).
+Préparez 109,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1019, 'order:1019:Shipped:email', '2026-12-21 01:02:17.850752+01', '2026-12-21 01:02:22.725401+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:17.852886+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:22.725456+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (152, 'Email', 'OrderConfirmed', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1020 est confirmée', 'Bonjour isra Bs,
+
+Votre commande #1020 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 255,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1020, 'order:1020:Confirmed:email', '2026-12-21 01:02:09.42038+01', '2026-12-21 01:02:12.69026+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:09.445951+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:12.690325+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (153, 'Email', 'OrderShipped', 'Sent', NULL, 'isra1.bs@gmail.com', 'Votre commande #1020 est expédiée', 'Bonjour isra Bs,
+
+Votre commande #1020 a été remise au livreur (liv domicile 2).
+Préparez 255,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1020, 'order:1020:Shipped:email', '2026-12-21 01:02:11.84546+01', '2026-12-21 01:02:12.694551+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:11.850514+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:12.69463+01', NULL, 1);
+INSERT INTO public."Notifications" ("Id", "Channel", "Type", "Status", "RecipientUserId", "Destination", "Title", "Body", "Link", "OrderNumber", "DedupeKey", "CreatedAt", "SentAt", "ReadAt", "Attempts", "NextAttemptAt", "LastError", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (157, 'Email', 'OrderConfirmed', 'Sent', NULL, 'sara1.bs@gmail.com', 'Votre commande #1018 est confirmée', 'Bonjour sarra benslimen,
+
+Votre commande #1018 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 269,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, 1018, 'order:1018:Confirmed:email', '2026-12-21 01:02:21.637953+01', '2026-12-21 01:02:22.733399+01', NULL, 1, NULL, NULL, '2026-12-21 01:02:21.656925+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:22.733475+01', NULL, 1);
 
 
 --
--- Data for Name: Orders; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Orders; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (1, 1001, 1, 'de50862c-33fa-4d31-ae77-21659924c3b7', 'Pending', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 720.000, 0.000, 0.000, 720.000, NULL, '2026-12-18 20:24:22.843918+01', '2026-12-18 20:24:23.088474+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-18 20:24:23.088474+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (15, 1015, 2, 'bca1df8b-24e2-4690-9361-09e509ae28f0', 'Shipped', 'CashOnDelivery', 'isra Bs', 'isra1.bs@gmail.com', NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', 'liv domicile 2', '2 à 4 jours', 255.000, 0.000, 0.000, 255.000, NULL, '2026-12-20 00:02:21.748866+01', '2026-12-20 00:02:22.254813+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:02:44.804615+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-20 01:26:47.173287+01', NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (4, 1004, 1, '0afa2392-a8b9-4b43-8f80-fbfa7872c3f1', 'Preparing', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 215.000, 0.000, 0.000, 215.000, NULL, '2026-12-19 03:35:15.247128+01', '2026-12-19 03:35:15.514332+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 03:41:24.184699+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-19 03:40:43.026903+01', NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (2, 1002, 1, '76a4c8c6-4ab2-499c-a47f-e58d61158b71', 'Delivered', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 105.000, 0.000, 8.000, 113.000, NULL, '2026-12-18 21:19:09.959335+01', '2026-12-18 21:19:09.962411+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 03:48:28.644588+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-19 03:48:18.199834+01', NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (5, 1005, 2, 'd018301a-3954-472a-8237-2aa7f57bc082', 'Confirmed', 'CashOnDelivery', 'isra Bs', 'isra1.bs@gmail.com', NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', 'liv domicile 2', '2 à 4 jours', 245.000, 0.000, 0.000, 245.000, NULL, '2026-12-19 03:55:00.406087+01', '2026-12-19 03:55:01.04158+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-19 03:55:35.243116+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-19 03:55:35.195172+01', NULL, NULL);
@@ -564,22 +1749,54 @@ INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "St
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (6, 1006, 1, '2c9e4d3b-612e-4b5d-b11f-fc5b1336d370', 'Shipped', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 170.000, 0.000, 8.000, 178.000, NULL, '2026-12-19 04:44:01.146793+01', '2026-12-19 04:44:01.152808+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 04:44:25.171473+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-19 04:44:18.216078+01', NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (7, 1007, 1, '2fb31a6a-fc8b-4fa7-99b4-2d518b22ae79', 'Pending', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 60.000, 0.000, 8.000, 68.000, NULL, '2026-12-19 05:48:13.212326+01', '2026-12-19 05:48:13.471544+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:48:13.471544+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1, NULL, NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (8, 1008, 1, 'a18e97f8-7ea0-466c-8312-7cf6cd787766', 'Pending', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 45.000, 0.000, 8.000, 53.000, NULL, '2026-12-19 05:50:59.968625+01', '2026-12-19 05:50:59.97351+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:50:59.97351+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1, NULL, NULL, NULL);
-INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (9, 1009, 1, 'e4640f7d-5338-430e-9f03-f4a752c1094c', 'Pending', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 170.000, 0.000, 8.000, 178.000, NULL, '2026-12-19 05:52:55.103009+01', '2026-12-19 05:52:55.105725+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:52:55.105725+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1, NULL, NULL, NULL);
-INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (10, 1010, 1, '161c7884-b0ac-4149-9d48-691b87db96de', 'Pending', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 170.000, 0.000, 8.000, 178.000, NULL, '2026-12-19 05:53:41.63553+01', '2026-12-19 05:53:41.645184+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:53:41.645184+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1, NULL, NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (13, 1013, 1, '061b7ed9-8677-4954-b37e-c5978cd5f80c', 'Cancelled', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 129.000, 12.900, 8.000, 124.100, NULL, '2026-12-19 19:08:18.525343+01', '2026-12-19 19:08:18.575056+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:13:22.106765+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, NULL, NULL, 'ETE1');
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (12, 1012, 1, 'c212797e-fd8d-44c2-a60d-48bc613f8d88', 'Cancelled', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 45.000, 0.000, 8.000, 53.000, NULL, '2026-12-19 06:04:24.844054+01', '2026-12-19 06:04:24.847534+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:13:51.935633+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, NULL, NULL, NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (11, 1011, 1, 'ee614453-4653-4a81-a4be-0de214589014', 'Returned', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 99.000, 0.000, 8.000, 107.000, NULL, '2026-12-19 06:03:28.110172+01', '2026-12-19 06:03:28.119668+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:14:46.138883+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-19 19:14:32.515199+01', '2026-12-19 19:14:46.113283+01', NULL);
 INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (14, 1014, 1, 'a1201d45-f98f-41f2-a162-186410dbd26d', 'Returned', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 60.000, 6.000, 8.000, 62.000, NULL, '2026-12-19 19:15:51.075139+01', '2026-12-19 19:15:51.089292+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:24:10.884426+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-19 19:18:17.694416+01', '2026-12-19 19:24:10.852294+01', 'ETE1');
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (10, 1010, 1, '161c7884-b0ac-4149-9d48-691b87db96de', 'Confirmed', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 170.000, 0.000, 8.000, 178.000, NULL, '2026-12-19 05:53:41.63553+01', '2026-12-19 05:53:41.645184+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-20 01:03:40.549004+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-20 01:03:39.97257+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (19, 1004, 3, 'fe281a97-990a-47e5-a49f-8addcf07a5f8', 'Pending', 'CashOnDelivery', 'Amira Ben Salah', 'amira@client.local', NULL, 'Amira Ben Salah', '+21620111222', '12 rue de Marseille', 'Tunis', 'Tunis', '1000', 'Livraison à domicile', '2 à 4 jours', 147.000, 0.000, 7.000, 154.000, NULL, '2026-12-20 23:40:49.40067+01', '2026-12-20 23:40:49.406794+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.406794+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (9, 1009, 1, 'e4640f7d-5338-430e-9f03-f4a752c1094c', 'Delivered', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 170.000, 0.000, 8.000, 178.000, NULL, '2026-12-19 05:52:55.103009+01', '2026-12-19 05:52:55.105725+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-20 01:03:51.171165+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-20 01:03:43.0278+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (16, 1001, 3, 'e1551f77-bb79-4514-acc9-746909104bd0', 'Pending', 'CashOnDelivery', 'Amira Ben Salah', 'amira@client.local', NULL, 'Amira Ben Salah', '+21620111222', '12 rue de Marseille', 'Tunis', 'Tunis', '1000', 'Livraison à domicile', '2 à 4 jours', 124.000, 0.000, 7.000, 131.000, NULL, '2026-12-20 23:37:23.950266+01', '2026-12-20 23:37:24.323364+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.323364+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (17, 1002, 3, '212953d5-a9c2-4e4a-a9a5-6a37a4c6fd96', 'Pending', 'CashOnDelivery', 'Amira Ben Salah', 'amira@client.local', NULL, 'Amira Ben Salah', '+21620111222', '12 rue de Marseille', 'Tunis', 'Tunis', '1000', 'Livraison à domicile', '2 à 4 jours', 66.000, 0.000, 7.000, 73.000, NULL, '2026-12-20 23:37:24.522818+01', '2026-12-20 23:37:24.530579+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.530579+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (20, 1005, 4, 'a8e4466e-7432-4e52-a32b-b45a13b5b88a', 'Preparing', 'CashOnDelivery', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', 'Livraison à domicile', '2 à 4 jours', 124.000, 0.000, 7.000, 131.000, NULL, '2026-12-20 23:41:40.395433+01', '2026-12-20 23:41:40.401005+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:17:44.245573+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:17:41.520596+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (18, 1003, 3, '4417b962-4134-4e4f-a16d-f06c1ed991d5', 'Delivered', 'CashOnDelivery', 'Amira Ben Salah', 'amira@client.local', NULL, 'Amira Ben Salah', '+21620111222', '12 rue de Marseille', 'Tunis', 'Tunis', '1000', 'Livraison à domicile', '2 à 4 jours', 97.000, 0.000, 7.000, 104.000, NULL, '2026-12-20 23:40:49.273952+01', '2026-12-20 23:40:49.279551+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-21 00:18:16.417322+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:18:06.626309+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (23, 1008, 4, '00a0771c-4a42-493f-b4cb-85ae30dfc2af', 'Pending', 'CashOnDelivery', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', 'Livraison à domicile', '2 à 4 jours', 147.000, 0.000, 7.000, 154.000, NULL, '2026-12-20 23:41:40.755202+01', '2026-12-20 23:41:40.758208+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.758208+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (25, 1010, 5, '683ba8b3-40db-4480-875a-d40a735b246b', 'Pending', 'CashOnDelivery', 'Sarra Jlassi', 'sarra@client.local', NULL, 'Sarra Jlassi', '+21625444555', '18 rue de la Corniche', 'Sousse', 'Sousse', '4000', 'Livraison à domicile', '2 à 4 jours', 66.000, 0.000, 7.000, 73.000, NULL, '2026-12-20 23:42:22.787127+01', '2026-12-20 23:42:22.79104+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.79104+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (26, 1011, 5, '48d18cac-8a9e-45cf-980e-ec7647daccdd', 'Pending', 'CashOnDelivery', 'Sarra Jlassi', 'sarra@client.local', NULL, 'Sarra Jlassi', '+21625444555', '18 rue de la Corniche', 'Sousse', 'Sousse', '4000', 'Livraison à domicile', '2 à 4 jours', 97.000, 0.000, 7.000, 104.000, NULL, '2026-12-20 23:42:22.900276+01', '2026-12-20 23:42:22.905766+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.905766+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (30, 1015, 6, '14e9cfeb-1c6c-4b42-bf0b-25fb8001ae21', 'Shipped', 'CashOnDelivery', 'Mariem Gharbi', 'mariem@client.local', NULL, 'Mariem Gharbi', '+21650555666', '7 route de Tunis', 'Sfax', 'Sfax', '3000', 'Livraison à domicile', '2 à 4 jours', 97.000, 0.000, 7.000, 104.000, NULL, '2026-12-20 23:42:48.18132+01', '2026-12-20 23:42:48.188822+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-21 00:18:25.211523+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:18:22.016763+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (28, 1013, 6, '7a7dfd7e-db5b-4da6-88c0-e27cb11e34ce', 'Pending', 'CashOnDelivery', 'Mariem Gharbi', 'mariem@client.local', NULL, 'Mariem Gharbi', '+21650555666', '7 route de Tunis', 'Sfax', 'Sfax', '3000', 'Livraison à domicile', '2 à 4 jours', 124.000, 0.000, 7.000, 131.000, NULL, '2026-12-20 23:42:47.555897+01', '2026-12-20 23:42:47.599503+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.599503+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (35, 1020, 7, '803bc90c-96c0-410f-8fa0-f3724451553d', 'Delivered', 'CashOnDelivery', 'Nour Hammami', 'nour@client.local', NULL, 'Nour Hammami', '+21698666777', '3 rue des Jasmins', 'Hammamet', 'Nabeul', '8050', 'Livraison à domicile', '2 à 4 jours', 147.000, 0.000, 7.000, 154.000, NULL, '2026-12-20 23:43:17.144334+01', '2026-12-20 23:43:17.152754+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-21 00:18:34.81486+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-20 23:49:32.642497+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (31, 1016, 6, '8b73316b-6638-4c00-bbda-d5629efcfdd5', 'Pending', 'CashOnDelivery', 'Mariem Gharbi', 'mariem@client.local', NULL, 'Mariem Gharbi', '+21650555666', '7 route de Tunis', 'Sfax', 'Sfax', '3000', 'Livraison à domicile', '2 à 4 jours', 147.000, 0.000, 7.000, 154.000, NULL, '2026-12-20 23:42:48.328431+01', '2026-12-20 23:42:48.331576+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.331576+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2, NULL, NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (38, 1023, 4, '83fb5057-3563-4532-b507-9bac56523fd4', 'Delivered', 'CashOnDelivery', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', 'Livraison à domicile', '2 à 4 jours', 305.000, 76.250, 7.000, 235.750, NULL, '2026-12-21 00:19:59.279247+01', '2026-12-21 00:19:59.307981+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:20:18.617785+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:20:11.662645+01', NULL, 'NOEL25');
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (36, 1021, 3, 'c927d2b9-80fa-436b-8c03-7cf5a69268dd', 'Confirmed', 'CashOnDelivery', 'Amira Ben Salah', 'amira@client.local', NULL, 'Amira Ben Salah', '+21620111222', '12 rue de Marseille', 'Tunis', 'Tunis', '1000', 'Livraison à domicile', '2 à 4 jours', 21.000, 0.000, 7.000, 28.000, NULL, '2026-12-20 23:46:56.197809+01', '2026-12-20 23:46:56.22592+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:49:30.103867+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-20 23:49:30.091441+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (37, 1022, 4, '67fad866-aa6e-436f-b631-26a53c56b1e1', 'Delivered', 'CashOnDelivery', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', 'Livraison à domicile', '2 à 4 jours', 390.000, 0.000, 7.000, 397.000, NULL, '2026-12-20 23:49:01.831113+01', '2026-12-20 23:49:01.834919+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:23.257427+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-20 23:49:14.828205+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (39, 1016, 1, 'eb6cd81f-2c8a-44bb-8f51-33c48230f4e9', 'Preparing', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 170.000, 0.000, 8.000, 178.000, NULL, '2026-12-21 01:01:11.570812+01', '2026-12-21 01:01:14.202875+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:02:30.221414+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:02:28.470329+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (40, 1017, 1, '5e5b39ad-3646-4819-9fd4-0bea9128febd', 'Confirmed', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 310.000, 0.000, 0.000, 310.000, NULL, '2026-12-21 01:01:15.775261+01', '2026-12-21 01:01:15.792337+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:02:33.421262+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:02:33.405337+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (34, 1019, 7, '70bdb4a0-e97d-453f-82fc-64e801643dc6', 'Shipped', 'CashOnDelivery', 'Nour Hammami', 'nour@client.local', NULL, 'Nour Hammami', '+21698666777', '3 rue des Jasmins', 'Hammamet', 'Nabeul', '8050', 'Livraison à domicile', '2 à 4 jours', 97.000, 0.000, 7.000, 104.000, NULL, '2026-12-20 23:43:17.038139+01', '2026-12-20 23:43:17.044396+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:49:42.781894+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-20 23:49:39.194012+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (33, 1018, 7, '89bccb05-6adc-4fb1-b884-ebcaa590c1ce', 'Confirmed', 'CashOnDelivery', 'Nour Hammami', 'nour@client.local', NULL, 'Nour Hammami', '+21698666777', '3 rue des Jasmins', 'Hammamet', 'Nabeul', '8050', 'Livraison à domicile', '2 à 4 jours', 66.000, 0.000, 7.000, 73.000, NULL, '2026-12-20 23:43:16.941911+01', '2026-12-20 23:43:16.944533+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:49:45.273598+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-20 23:49:45.245229+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (32, 1017, 7, '9f1577d9-f9fd-45df-af0e-16e31e5673c3', 'Preparing', 'CashOnDelivery', 'Nour Hammami', 'nour@client.local', NULL, 'Nour Hammami', '+21698666777', '3 rue des Jasmins', 'Hammamet', 'Nabeul', '8050', 'Livraison à domicile', '2 à 4 jours', 124.000, 0.000, 7.000, 131.000, NULL, '2026-12-20 23:43:16.869468+01', '2026-12-20 23:43:16.872488+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:49:49.329181+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-20 23:49:47.714406+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (24, 1009, 5, '4f6e2cfb-c6ac-4999-abc0-b07085ffdb9e', 'Delivered', 'CashOnDelivery', 'Sarra Jlassi', 'sarra@client.local', NULL, 'Sarra Jlassi', '+21625444555', '18 rue de la Corniche', 'Sousse', 'Sousse', '4000', 'Livraison à domicile', '2 à 4 jours', 124.000, 0.000, 7.000, 131.000, NULL, '2026-12-20 23:42:22.631419+01', '2026-12-20 23:42:22.636081+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-21 00:17:28.341029+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:17:23.159244+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (22, 1007, 4, '77fd60e3-8e94-4550-a432-7b3940f0bdfa', 'Delivered', 'CashOnDelivery', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', 'Livraison à domicile', '2 à 4 jours', 97.000, 0.000, 7.000, 104.000, NULL, '2026-12-20 23:41:40.634844+01', '2026-12-20 23:41:40.639287+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:17:35.178804+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:17:30.134723+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (21, 1006, 4, '1e7a4562-f594-4211-a11c-571f04152d2a', 'Confirmed', 'CashOnDelivery', 'Yasmine Trabelsi', 'yasmine@client.local', NULL, 'Yasmine Trabelsi', '+21622333444', '5 avenue Habib Bourguiba', 'Ariana', 'Ariana', '2080', 'Livraison à domicile', '2 à 4 jours', 66.000, 0.000, 7.000, 73.000, NULL, '2026-12-20 23:41:40.511616+01', '2026-12-20 23:41:40.517717+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:17:38.52986+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:17:38.499696+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (27, 1012, 5, 'd4856207-a4ab-426d-bbfa-3f59e748f22e', 'Delivered', 'CashOnDelivery', 'Sarra Jlassi', 'sarra@client.local', NULL, 'Sarra Jlassi', '+21625444555', '18 rue de la Corniche', 'Sousse', 'Sousse', '4000', 'Livraison à domicile', '2 à 4 jours', 147.000, 0.000, 7.000, 154.000, NULL, '2026-12-20 23:42:23.029917+01', '2026-12-20 23:42:23.036361+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-21 00:17:52.91225+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:17:48.105936+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (29, 1014, 6, '4f57a63e-8edb-476b-ab6e-194438233586', 'Delivered', 'CashOnDelivery', 'Mariem Gharbi', 'mariem@client.local', NULL, 'Mariem Gharbi', '+21650555666', '7 route de Tunis', 'Sfax', 'Sfax', '3000', 'Livraison à domicile', '2 à 4 jours', 66.000, 0.000, 7.000, 73.000, NULL, '2026-12-20 23:42:48.003964+01', '2026-12-20 23:42:48.014094+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-21 00:18:01.885091+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2, '2026-12-21 00:17:55.467723+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (45, 1022, 2, '6eb079a7-8319-4151-a924-dc9a7000b026', 'Shipped', 'CashOnDelivery', 'isra Bs', 'isra1.bs@gmail.com', NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', 'liv domicile 2', '2 à 4 jours', 359.000, 0.000, 0.000, 359.000, NULL, '2026-12-21 01:01:16.334886+01', '2026-12-21 01:01:16.338029+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:59.335426+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:01:55.400364+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (43, 1020, 2, 'e862f49d-b877-4fcf-8442-8e0d911a6856', 'Shipped', 'CashOnDelivery', 'isra Bs', 'isra1.bs@gmail.com', NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', 'liv domicile 2', '2 à 4 jours', 255.000, 0.000, 0.000, 255.000, NULL, '2026-12-21 01:01:16.161572+01', '2026-12-21 01:01:16.16476+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:02:11.850522+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:02:09.42038+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (46, 1023, 2, 'd0198682-27dc-4f70-80ed-c44d263df4c8', 'Delivered', 'CashOnDelivery', 'isra Bs', 'isra1.bs@gmail.com', NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', 'liv domicile 2', '2 à 4 jours', 171.000, 0.000, 8.000, 179.000, NULL, '2026-12-21 01:01:16.440374+01', '2026-12-21 01:01:16.452404+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:53.566258+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:01:49.030833+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (44, 1021, 2, 'fe463bea-c34b-4e6c-bd9f-cb6691521ed5', 'Delivered', 'CashOnDelivery', 'isra Bs', 'isra1.bs@gmail.com', NULL, 'isra Bs', '+21698754123', 'jomhouria', 'earth', 'Médenine', '1555', 'liv domicile 2', '2 à 4 jours', 216.000, 0.000, 0.000, 216.000, NULL, '2026-12-21 01:01:16.254572+01', '2026-12-21 01:01:16.258344+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:02:07.116708+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:02:00.803026+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (42, 1019, 1, 'fe4f6ba8-c2cf-4b1c-95bd-a01b331fd086', 'Delivered', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 101.000, 0.000, 8.000, 109.000, NULL, '2026-12-21 01:01:15.988516+01', '2026-12-21 01:01:15.990835+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:02:19.910234+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:02:14.65991+01', NULL, NULL);
+INSERT INTO public."Orders" ("Id", "Number", "CustomerId", "IdempotencyKey", "Status", "PaymentMethod", "CustomerName", "CustomerEmail", "CustomerPhone", "ShippingFullName", "ShippingPhone", "ShippingStreet", "ShippingCity", "ShippingGovernorate", "ShippingPostalCode", "DeliveryMethodName", "DeliveryEstimatedDelay", "Subtotal", "Discount", "DeliveryFee", "Total", "CustomerNote", "PlacedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "StockDeductedAt", "StockRestoredAt", "CouponCode") VALUES (41, 1018, 1, 'e4c750d2-9769-436b-8e68-994daf7d85cd', 'Delivered', 'CashOnDelivery', 'sarra benslimen', 'sara1.bs@gmail.com', NULL, 'sarra benslimen', '+21698384088', 'rue public 5066', 'teboubla', 'Monastir', '5066', 'liv domicile 2', '2 à 4 jours', 269.000, 0.000, 0.000, 269.000, NULL, '2026-12-21 01:01:15.895426+01', '2026-12-21 01:01:15.90207+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:02:35.556283+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, '2026-12-21 01:02:21.637953+01', NULL, NULL);
 
 
 --
--- Data for Name: OrderComments; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: OrderComments; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
+INSERT INTO public."OrderComments" ("Id", "OrderId", "AuthorUserId", "AuthorName", "Text", "CreatedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 15, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'sara', '666666667777777777', '2026-12-20 01:27:10.759499+01', '2026-12-20 01:27:10.789904+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:27:10.789904+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 
 
 --
--- Data for Name: OrderItems; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: OrderItems; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 1, 19, NULL, 'Wuliu browline round glasses', NULL, 'T100', 75.000, 4, 300.000, '2026-12-18 20:24:23.088516+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-18 20:24:23.088516+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
@@ -601,10 +1818,75 @@ INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "Pro
 INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (17, 12, 23, NULL, 'phone case', NULL, 'T123', 45.000, 1, 45.000, '2026-12-19 06:04:24.847537+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 06:04:24.847537+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (18, 13, 5, NULL, 'Baskets Urban', NULL, 'HOM-001', 129.000, 1, 129.000, '2026-12-19 19:08:18.575065+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:08:18.575065+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (19, 14, 21, 14, 'iphone use case', 'blanc', 'T121', 60.000, 1, 60.000, '2026-12-19 19:15:51.089297+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:15:51.089297+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (20, 15, 4, NULL, 'Chemise Classique', NULL, 'FEM-003', 85.000, 3, 255.000, '2026-12-20 00:02:22.254818+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-20 00:02:22.254818+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (21, 16, 24, NULL, 'accessorie 1', NULL, 'ACC-001', 101.000, 1, 101.000, '2026-12-20 23:37:24.323368+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.323368+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (22, 16, 25, NULL, 'accessorie 2', NULL, 'ACC-002', 23.000, 1, 23.000, '2026-12-20 23:37:24.323369+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.323369+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 17, 26, NULL, 'accessorie 3', NULL, 'ACC-003', 45.000, 1, 45.000, '2026-12-20 23:37:24.530584+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.530584+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (24, 17, 27, NULL, 'accessorie 4', NULL, 'ACC-004', 21.000, 1, 21.000, '2026-12-20 23:37:24.530585+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.530585+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (25, 18, 28, NULL, 'accessorie 5', NULL, 'ACC-005', 67.000, 1, 67.000, '2026-12-20 23:40:49.279555+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.279555+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (26, 18, 29, 21, 'accessorie 6', 'argent', 'T4', 30.000, 1, 30.000, '2026-12-20 23:40:49.279555+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.279555+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (27, 19, 30, NULL, 'accessorie 7', NULL, 'ACC-007', 39.000, 1, 39.000, '2026-12-20 23:40:49.406821+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.406821+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (28, 19, 31, NULL, 'accessorie 8', NULL, 'ACC-008', 108.000, 1, 108.000, '2026-12-20 23:40:49.406823+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.406823+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (29, 20, 24, NULL, 'accessorie 1', NULL, 'ACC-001', 101.000, 1, 101.000, '2026-12-20 23:41:40.401007+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.401007+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (30, 20, 25, NULL, 'accessorie 2', NULL, 'ACC-002', 23.000, 1, 23.000, '2026-12-20 23:41:40.401008+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.401008+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (31, 21, 26, NULL, 'accessorie 3', NULL, 'ACC-003', 45.000, 1, 45.000, '2026-12-20 23:41:40.517723+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.517723+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (32, 21, 27, NULL, 'accessorie 4', NULL, 'ACC-004', 21.000, 1, 21.000, '2026-12-20 23:41:40.517724+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.517724+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (33, 22, 28, NULL, 'accessorie 5', NULL, 'ACC-005', 67.000, 1, 67.000, '2026-12-20 23:41:40.639289+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.639289+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (34, 22, 29, 21, 'accessorie 6', 'argent', 'T4', 30.000, 1, 30.000, '2026-12-20 23:41:40.63929+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.63929+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (35, 23, 30, NULL, 'accessorie 7', NULL, 'ACC-007', 39.000, 1, 39.000, '2026-12-20 23:41:40.758211+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.758211+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 23, 31, NULL, 'accessorie 8', NULL, 'ACC-008', 108.000, 1, 108.000, '2026-12-20 23:41:40.758211+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.758211+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (37, 24, 24, NULL, 'accessorie 1', NULL, 'ACC-001', 101.000, 1, 101.000, '2026-12-20 23:42:22.636086+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.636086+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 24, 25, NULL, 'accessorie 2', NULL, 'ACC-002', 23.000, 1, 23.000, '2026-12-20 23:42:22.636086+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.636086+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 25, 26, NULL, 'accessorie 3', NULL, 'ACC-003', 45.000, 1, 45.000, '2026-12-20 23:42:22.791046+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.791046+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 25, 27, NULL, 'accessorie 4', NULL, 'ACC-004', 21.000, 1, 21.000, '2026-12-20 23:42:22.791048+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.791048+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 26, 28, NULL, 'accessorie 5', NULL, 'ACC-005', 67.000, 1, 67.000, '2026-12-20 23:42:22.905803+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.905803+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 26, 29, 21, 'accessorie 6', 'argent', 'T4', 30.000, 1, 30.000, '2026-12-20 23:42:22.905804+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.905804+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 28, 24, NULL, 'accessorie 1', NULL, 'ACC-001', 101.000, 1, 101.000, '2026-12-20 23:42:47.599511+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.599511+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 28, 25, NULL, 'accessorie 2', NULL, 'ACC-002', 23.000, 1, 23.000, '2026-12-20 23:42:47.599511+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.599511+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (49, 30, 28, NULL, 'accessorie 5', NULL, 'ACC-005', 67.000, 1, 67.000, '2026-12-20 23:42:48.188826+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.188826+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (50, 30, 29, 21, 'accessorie 6', 'argent', 'T4', 30.000, 1, 30.000, '2026-12-20 23:42:48.188827+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.188827+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (53, 32, 24, NULL, 'accessorie 1', NULL, 'ACC-001', 101.000, 1, 101.000, '2026-12-20 23:43:16.872493+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.872493+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (54, 32, 25, NULL, 'accessorie 2', NULL, 'ACC-002', 23.000, 1, 23.000, '2026-12-20 23:43:16.872494+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.872494+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (57, 34, 28, NULL, 'accessorie 5', NULL, 'ACC-005', 67.000, 1, 67.000, '2026-12-20 23:43:17.044404+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.044404+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (58, 34, 29, 21, 'accessorie 6', 'argent', 'T4', 30.000, 1, 30.000, '2026-12-20 23:43:17.044406+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.044406+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 27, 30, NULL, 'accessorie 7', NULL, 'ACC-007', 39.000, 1, 39.000, '2026-12-20 23:42:23.036365+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:23.036365+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 27, 31, NULL, 'accessorie 8', NULL, 'ACC-008', 108.000, 1, 108.000, '2026-12-20 23:42:23.036365+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:23.036365+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 29, 26, NULL, 'accessorie 3', NULL, 'ACC-003', 45.000, 1, 45.000, '2026-12-20 23:42:48.01414+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.01414+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (48, 29, 27, NULL, 'accessorie 4', NULL, 'ACC-004', 21.000, 1, 21.000, '2026-12-20 23:42:48.014141+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.014141+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (51, 31, 30, NULL, 'accessorie 7', NULL, 'ACC-007', 39.000, 1, 39.000, '2026-12-20 23:42:48.33158+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.33158+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (52, 31, 31, NULL, 'accessorie 8', NULL, 'ACC-008', 108.000, 1, 108.000, '2026-12-20 23:42:48.33158+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.33158+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (55, 33, 26, NULL, 'accessorie 3', NULL, 'ACC-003', 45.000, 1, 45.000, '2026-12-20 23:43:16.944536+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.944536+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (56, 33, 27, NULL, 'accessorie 4', NULL, 'ACC-004', 21.000, 1, 21.000, '2026-12-20 23:43:16.944537+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.944537+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (59, 35, 30, NULL, 'accessorie 7', NULL, 'ACC-007', 39.000, 1, 39.000, '2026-12-20 23:43:17.152759+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.152759+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (60, 35, 31, NULL, 'accessorie 8', NULL, 'ACC-008', 108.000, 1, 108.000, '2026-12-20 23:43:17.15276+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.15276+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (61, 36, 27, NULL, 'accessorie 4', NULL, 'ACC-004', 21.000, 1, 21.000, '2026-12-20 23:46:56.225991+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:46:56.225991+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (62, 37, 33, 19, 'accessorie 10', 'blue', 'T2', 115.000, 2, 230.000, '2026-12-20 23:49:01.834923+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:01.834923+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (63, 37, 33, 20, 'accessorie 10', 'jaune', 'T3', 115.000, 1, 115.000, '2026-12-20 23:49:01.834923+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:01.834923+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (64, 37, 26, NULL, 'accessorie 3', NULL, 'ACC-003', 45.000, 1, 45.000, '2026-12-20 23:49:01.834923+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:01.834923+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (65, 38, 46, 55, 'sac rose 23', 'Noir', 'ACC-023-V1', 72.000, 1, 72.000, '2026-12-21 00:19:59.307986+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:19:59.307986+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (66, 38, 43, 46, 'Earings purple', 'Rouge', 'ACC-020-V1', 106.000, 1, 106.000, '2026-12-21 00:19:59.307986+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:19:59.307986+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (67, 38, 34, 23, 'accessorie 11', 'Unique / Doré', 'ACC-011-V1', 60.000, 1, 60.000, '2026-12-21 00:19:59.307986+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:19:59.307986+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (68, 38, 28, NULL, 'accessorie 5', NULL, 'ACC-005', 67.000, 1, 67.000, '2026-12-21 00:19:59.307987+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:19:59.307987+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (69, 39, 9, 1, 'Page 3 – Casio MTP-V300D-1A (black dial)', 'M / bleu', 'T2', 125.000, 1, 125.000, '2026-12-21 01:01:14.20288+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:14.20288+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (70, 39, 23, NULL, 'phone case', NULL, 'T123', 45.000, 1, 45.000, '2026-12-21 01:01:14.20288+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:14.20288+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (71, 40, 17, 9, 'women ''s watch', 'rose gold', 'T81', 255.000, 1, 255.000, '2026-12-21 01:01:15.792345+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.792345+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (72, 40, 7, 15, 'Lunettes Soleil', 'black', 'L1', 55.000, 1, 55.000, '2026-12-21 01:01:15.792345+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.792345+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (73, 41, 18, 11, 'CILOA vintage watch', 'brown leather strap', 'T91', 170.000, 1, 170.000, '2026-12-21 01:01:15.902073+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.902073+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (74, 41, 2, NULL, 'Robe chick', NULL, 'FEM-001', 99.000, 1, 99.000, '2026-12-21 01:01:15.902074+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.902074+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (75, 42, 7, 17, 'Lunettes Soleil', 'maron', 'L3', 55.000, 1, 55.000, '2026-12-21 01:01:15.990838+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.990838+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (76, 42, 20, NULL, 'Game of Thrones: Westeros Map Galaxy Cases', NULL, 'T110', 46.000, 1, 46.000, '2026-12-21 01:01:15.990838+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.990838+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (77, 43, 15, 5, 'Casio LTP', 'L / gold, cream dial, brown leather', 'T62', 170.000, 1, 170.000, '2026-12-21 01:01:16.164763+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.164763+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (78, 43, 4, NULL, 'Chemise Classique', NULL, 'FEM-003', 85.000, 1, 85.000, '2026-12-21 01:01:16.164764+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.164764+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (79, 44, 12, NULL, 'geaoge RR martin watch by Blancpain', NULL, 'T45', 170.000, 1, 170.000, '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (80, 44, 20, NULL, 'Game of Thrones: Westeros Map Galaxy Cases', NULL, 'T110', 46.000, 1, 46.000, '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (81, 45, 8, NULL, 'Montre argente', NULL, 'ACC-002', 189.000, 1, 189.000, '2026-12-21 01:01:16.338031+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.338031+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (82, 45, 15, 4, 'Casio LTP', 'M / gold, white dial, black leather', 'T61', 170.000, 1, 170.000, '2026-12-21 01:01:16.338031+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.338031+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (83, 46, 20, NULL, 'Game of Thrones: Westeros Map Galaxy Cases', NULL, 'T110', 46.000, 1, 46.000, '2026-12-21 01:01:16.45241+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.45241+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderItems" ("Id", "OrderId", "ProductId", "VariantId", "ProductName", "VariantLabel", "Sku", "UnitPrice", "Quantity", "LineTotal", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (84, 46, 9, 1, 'Page 3 – Casio MTP-V300D-1A (black dial)', 'M / bleu', 'T2', 125.000, 1, 125.000, '2026-12-21 01:01:16.452411+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.452411+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
 
 
 --
--- Data for Name: OrderStatusHistory; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: OrderStatusHistory; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 1, NULL, 'Pending', '2026-12-18 20:24:22.843918+01', '835741e1-be38-433a-970f-282be0e9ad7a', 'Commande passée par le client.', '2026-12-18 20:24:23.088521+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-18 20:24:23.088521+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
@@ -647,16 +1929,126 @@ INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatu
 INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 14, 'Confirmed', 'Preparing', '2026-12-19 19:18:35.477229+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-19 19:18:35.477553+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:18:35.477553+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 14, 'Preparing', 'Shipped', '2026-12-19 19:18:37.385971+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-19 19:18:37.39177+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:18:37.39177+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 14, 'Shipped', 'Returned', '2026-12-19 19:24:10.852294+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-19 19:24:10.868515+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:24:10.868515+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 15, NULL, 'Pending', '2026-12-20 00:02:21.748866+01', '348a793e-83f6-45b3-a8df-504516e737ea', 'Commande passée par le client.', '2026-12-20 00:02:22.25482+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-20 00:02:22.25482+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 10, 'Pending', 'Confirmed', '2026-12-20 01:03:39.97257+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:03:40.306493+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:40.306493+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 9, 'Pending', 'Confirmed', '2026-12-20 01:03:43.0278+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:03:43.043356+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:43.043356+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 9, 'Confirmed', 'Preparing', '2026-12-20 01:03:44.992308+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:03:44.996412+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:44.996412+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 9, 'Preparing', 'Shipped', '2026-12-20 01:03:47.537858+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:03:47.542291+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:47.542291+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 9, 'Shipped', 'Delivered', '2026-12-20 01:03:51.167811+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:03:51.171164+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:51.171164+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 15, 'Pending', 'Confirmed', '2026-12-20 01:26:47.173287+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:26:47.356684+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:26:47.356684+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (48, 15, 'Confirmed', 'Preparing', '2026-12-20 01:26:50.85574+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-20 01:26:50.858673+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:26:50.858673+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (49, 16, NULL, 'Pending', '2026-12-20 23:37:23.950266+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Commande passée par le client.', '2026-12-20 23:37:24.32337+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.32337+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (50, 17, NULL, 'Pending', '2026-12-20 23:37:24.522818+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Commande passée par le client.', '2026-12-20 23:37:24.530586+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.530586+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (51, 18, NULL, 'Pending', '2026-12-20 23:40:49.273952+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Commande passée par le client.', '2026-12-20 23:40:49.279557+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.279557+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (52, 19, NULL, 'Pending', '2026-12-20 23:40:49.40067+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Commande passée par le client.', '2026-12-20 23:40:49.406826+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.406826+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (53, 20, NULL, 'Pending', '2026-12-20 23:41:40.395433+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Commande passée par le client.', '2026-12-20 23:41:40.401008+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.401008+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (54, 21, NULL, 'Pending', '2026-12-20 23:41:40.511616+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Commande passée par le client.', '2026-12-20 23:41:40.517728+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.517728+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (55, 22, NULL, 'Pending', '2026-12-20 23:41:40.634844+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Commande passée par le client.', '2026-12-20 23:41:40.63929+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.63929+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (56, 23, NULL, 'Pending', '2026-12-20 23:41:40.755202+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Commande passée par le client.', '2026-12-20 23:41:40.758212+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.758212+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (57, 24, NULL, 'Pending', '2026-12-20 23:42:22.631419+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'Commande passée par le client.', '2026-12-20 23:42:22.636088+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.636088+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (58, 25, NULL, 'Pending', '2026-12-20 23:42:22.787127+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'Commande passée par le client.', '2026-12-20 23:42:22.791049+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.791049+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (59, 26, NULL, 'Pending', '2026-12-20 23:42:22.900276+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'Commande passée par le client.', '2026-12-20 23:42:22.905809+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.905809+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (60, 27, NULL, 'Pending', '2026-12-20 23:42:23.029917+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'Commande passée par le client.', '2026-12-20 23:42:23.036367+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:23.036367+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (61, 28, NULL, 'Pending', '2026-12-20 23:42:47.555897+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'Commande passée par le client.', '2026-12-20 23:42:47.599513+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.599513+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (62, 29, NULL, 'Pending', '2026-12-20 23:42:48.003964+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'Commande passée par le client.', '2026-12-20 23:42:48.014145+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.014145+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (63, 30, NULL, 'Pending', '2026-12-20 23:42:48.18132+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'Commande passée par le client.', '2026-12-20 23:42:48.188828+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.188828+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (64, 31, NULL, 'Pending', '2026-12-20 23:42:48.328431+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'Commande passée par le client.', '2026-12-20 23:42:48.331581+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.331581+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (65, 32, NULL, 'Pending', '2026-12-20 23:43:16.869468+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'Commande passée par le client.', '2026-12-20 23:43:16.872495+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.872495+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (66, 33, NULL, 'Pending', '2026-12-20 23:43:16.941911+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'Commande passée par le client.', '2026-12-20 23:43:16.944539+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.944539+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (67, 34, NULL, 'Pending', '2026-12-20 23:43:17.038139+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'Commande passée par le client.', '2026-12-20 23:43:17.044409+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.044409+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (68, 35, NULL, 'Pending', '2026-12-20 23:43:17.144334+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 'Commande passée par le client.', '2026-12-20 23:43:17.152763+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.152763+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (69, 36, NULL, 'Pending', '2026-12-20 23:46:56.197809+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'Commande passée par le client.', '2026-12-20 23:46:56.226002+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:46:56.226002+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (70, 37, NULL, 'Pending', '2026-12-20 23:49:01.831113+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Commande passée par le client.', '2026-12-20 23:49:01.834924+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:01.834924+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (71, 37, 'Pending', 'Confirmed', '2026-12-20 23:49:14.828205+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:14.865606+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:14.865606+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (72, 37, 'Confirmed', 'Preparing', '2026-12-20 23:49:17.025739+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:17.030605+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:17.030605+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (73, 37, 'Preparing', 'Shipped', '2026-12-20 23:49:19.896583+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:19.901717+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:19.901717+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (74, 37, 'Shipped', 'Delivered', '2026-12-20 23:49:23.254141+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:23.257426+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:23.257426+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (75, 36, 'Pending', 'Confirmed', '2026-12-20 23:49:30.091441+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:30.096682+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:30.096682+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (78, 34, 'Pending', 'Confirmed', '2026-12-20 23:49:39.194012+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:39.202546+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:39.202546+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (81, 33, 'Pending', 'Confirmed', '2026-12-20 23:49:45.245229+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:45.25111+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:45.25111+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (76, 35, 'Pending', 'Confirmed', '2026-12-20 23:49:32.642497+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:32.657803+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:32.657803+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (80, 34, 'Preparing', 'Shipped', '2026-12-20 23:49:42.777686+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:42.781894+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:42.781894+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (83, 32, 'Confirmed', 'Preparing', '2026-12-20 23:49:49.328563+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:49.329177+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:49.329177+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (77, 35, 'Confirmed', 'Preparing', '2026-12-20 23:49:34.855481+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:34.857625+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:34.857625+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (79, 34, 'Confirmed', 'Preparing', '2026-12-20 23:49:40.654719+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:40.655351+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:40.655351+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (82, 32, 'Pending', 'Confirmed', '2026-12-20 23:49:47.714406+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-20 23:49:47.721562+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:47.721562+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (84, 24, 'Pending', 'Confirmed', '2026-12-21 00:17:23.159244+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:23.175816+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:23.175816+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (85, 24, 'Confirmed', 'Preparing', '2026-12-21 00:17:24.939519+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:24.939897+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:24.939897+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (86, 24, 'Preparing', 'Shipped', '2026-12-21 00:17:26.457331+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:26.469968+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:26.469968+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (87, 24, 'Shipped', 'Delivered', '2026-12-21 00:17:28.335942+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:28.341029+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:28.341029+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (88, 22, 'Pending', 'Confirmed', '2026-12-21 00:17:30.134723+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:30.13978+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:30.13978+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (89, 22, 'Confirmed', 'Preparing', '2026-12-21 00:17:31.908547+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:31.909055+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:31.909055+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (90, 22, 'Preparing', 'Shipped', '2026-12-21 00:17:33.425282+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:33.428229+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:33.428229+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (91, 22, 'Shipped', 'Delivered', '2026-12-21 00:17:35.174319+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:35.178804+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:35.178804+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (92, 21, 'Pending', 'Confirmed', '2026-12-21 00:17:38.499696+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:38.504908+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:38.504908+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (93, 20, 'Pending', 'Confirmed', '2026-12-21 00:17:41.520596+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:41.526588+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:41.526588+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (94, 20, 'Confirmed', 'Preparing', '2026-12-21 00:17:44.245169+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:44.245567+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:44.245567+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (95, 27, 'Pending', 'Confirmed', '2026-12-21 00:17:48.105936+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:48.111763+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:48.111763+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (96, 27, 'Confirmed', 'Preparing', '2026-12-21 00:17:50.383949+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:50.384362+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:50.384362+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (97, 27, 'Preparing', 'Shipped', '2026-12-21 00:17:51.710236+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:51.715505+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:51.715505+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (98, 27, 'Shipped', 'Delivered', '2026-12-21 00:17:52.907415+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:52.91225+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:52.91225+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (99, 29, 'Pending', 'Confirmed', '2026-12-21 00:17:55.467723+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:55.472684+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:55.472684+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (100, 29, 'Confirmed', 'Preparing', '2026-12-21 00:17:56.984748+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:17:56.986297+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:56.986297+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (101, 29, 'Preparing', 'Shipped', '2026-12-21 00:18:00.475435+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:00.479017+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:00.479017+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (102, 29, 'Shipped', 'Delivered', '2026-12-21 00:18:01.88248+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:01.88509+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:01.88509+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (103, 18, 'Pending', 'Confirmed', '2026-12-21 00:18:06.626309+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:06.631186+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:06.631186+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (104, 18, 'Confirmed', 'Preparing', '2026-12-21 00:18:10.651257+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:10.652179+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:10.652179+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (105, 18, 'Preparing', 'Shipped', '2026-12-21 00:18:13.05133+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:13.053994+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:13.053994+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (106, 18, 'Shipped', 'Delivered', '2026-12-21 00:18:16.414855+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:16.417321+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:16.417321+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (107, 30, 'Pending', 'Confirmed', '2026-12-21 00:18:22.016763+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:22.024093+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:22.024093+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (108, 30, 'Confirmed', 'Preparing', '2026-12-21 00:18:23.70334+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:23.703548+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:23.703548+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (109, 30, 'Preparing', 'Shipped', '2026-12-21 00:18:25.208857+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:25.211523+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:25.211523+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (110, 35, 'Preparing', 'Shipped', '2026-12-21 00:18:33.004068+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:33.007475+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:33.007475+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (111, 35, 'Shipped', 'Delivered', '2026-12-21 00:18:34.812168+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:18:34.81486+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:34.81486+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (112, 38, NULL, 'Pending', '2026-12-21 00:19:59.279247+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'Commande passée par le client.', '2026-12-21 00:19:59.307987+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:19:59.307987+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (113, 38, 'Pending', 'Confirmed', '2026-12-21 00:20:11.662645+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:20:11.672975+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:11.672975+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (114, 38, 'Confirmed', 'Preparing', '2026-12-21 00:20:14.135835+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:20:14.136402+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:14.136402+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (115, 38, 'Preparing', 'Shipped', '2026-12-21 00:20:16.439009+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:20:16.442315+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:16.442315+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (116, 38, 'Shipped', 'Delivered', '2026-12-21 00:20:18.611837+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, '2026-12-21 00:20:18.617785+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:18.617785+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (117, 39, NULL, 'Pending', '2026-12-21 01:01:11.570812+01', '835741e1-be38-433a-970f-282be0e9ad7a', 'Commande passée par le client.', '2026-12-21 01:01:14.202881+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:14.202881+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (118, 40, NULL, 'Pending', '2026-12-21 01:01:15.775261+01', '835741e1-be38-433a-970f-282be0e9ad7a', 'Commande passée par le client.', '2026-12-21 01:01:15.792346+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.792346+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (120, 42, NULL, 'Pending', '2026-12-21 01:01:15.988516+01', '835741e1-be38-433a-970f-282be0e9ad7a', 'Commande passée par le client.', '2026-12-21 01:01:15.990839+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.990839+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (121, 43, NULL, 'Pending', '2026-12-21 01:01:16.161572+01', '348a793e-83f6-45b3-a8df-504516e737ea', 'Commande passée par le client.', '2026-12-21 01:01:16.164765+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.164765+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (123, 45, NULL, 'Pending', '2026-12-21 01:01:16.334886+01', '348a793e-83f6-45b3-a8df-504516e737ea', 'Commande passée par le client.', '2026-12-21 01:01:16.338032+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.338032+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (129, 45, 'Pending', 'Confirmed', '2026-12-21 01:01:55.400364+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:55.40328+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:55.40328+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (133, 44, 'Confirmed', 'Preparing', '2026-12-21 01:02:02.594406+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:02.594748+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:02.594748+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (142, 42, 'Shipped', 'Delivered', '2026-12-21 01:02:19.906566+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:19.910234+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:19.910234+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (119, 41, NULL, 'Pending', '2026-12-21 01:01:15.895426+01', '835741e1-be38-433a-970f-282be0e9ad7a', 'Commande passée par le client.', '2026-12-21 01:01:15.902075+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.902075+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (122, 44, NULL, 'Pending', '2026-12-21 01:01:16.254572+01', '348a793e-83f6-45b3-a8df-504516e737ea', 'Commande passée par le client.', '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (124, 46, NULL, 'Pending', '2026-12-21 01:01:16.440374+01', '348a793e-83f6-45b3-a8df-504516e737ea', 'Commande passée par le client.', '2026-12-21 01:01:16.452411+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.452411+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (125, 46, 'Pending', 'Confirmed', '2026-12-21 01:01:49.030833+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:49.044562+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:49.044562+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (126, 46, 'Confirmed', 'Preparing', '2026-12-21 01:01:50.911387+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:50.913201+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:50.913201+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (127, 46, 'Preparing', 'Shipped', '2026-12-21 01:01:52.465877+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:52.467935+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:52.467935+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (128, 46, 'Shipped', 'Delivered', '2026-12-21 01:01:53.556691+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:53.566257+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:53.566257+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (130, 45, 'Confirmed', 'Preparing', '2026-12-21 01:01:57.294182+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:57.294465+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:57.294465+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (131, 45, 'Preparing', 'Shipped', '2026-12-21 01:01:59.333465+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:01:59.335426+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:59.335426+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (132, 44, 'Pending', 'Confirmed', '2026-12-21 01:02:00.803026+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:00.808233+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:00.808233+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (134, 44, 'Preparing', 'Shipped', '2026-12-21 01:02:05.753796+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:05.757415+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:05.757415+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (135, 44, 'Shipped', 'Delivered', '2026-12-21 01:02:07.114583+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:07.116708+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:07.116708+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (136, 43, 'Pending', 'Confirmed', '2026-12-21 01:02:09.42038+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:09.428482+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:09.428482+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (137, 43, 'Confirmed', 'Preparing', '2026-12-21 01:02:10.845697+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:10.846157+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:10.846157+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (138, 43, 'Preparing', 'Shipped', '2026-12-21 01:02:11.84546+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:11.850521+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:11.850521+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (139, 42, 'Pending', 'Confirmed', '2026-12-21 01:02:14.65991+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:14.663072+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:14.663072+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (140, 42, 'Confirmed', 'Preparing', '2026-12-21 01:02:16.521198+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:16.522818+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:16.522818+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (141, 42, 'Preparing', 'Shipped', '2026-12-21 01:02:17.850752+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:17.85289+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:17.85289+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (143, 41, 'Pending', 'Confirmed', '2026-12-21 01:02:21.637953+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:21.644309+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:21.644309+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (144, 41, 'Confirmed', 'Preparing', '2026-12-21 01:02:23.027887+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:23.028203+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:23.028203+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (145, 41, 'Preparing', 'Shipped', '2026-12-21 01:02:24.48465+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:24.486536+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:24.486536+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (146, 39, 'Pending', 'Confirmed', '2026-12-21 01:02:28.470329+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:28.489509+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:28.489509+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (147, 39, 'Confirmed', 'Preparing', '2026-12-21 01:02:30.221133+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:30.221412+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:30.221412+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (148, 40, 'Pending', 'Confirmed', '2026-12-21 01:02:33.405337+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:33.411923+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:33.411923+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (149, 41, 'Shipped', 'Delivered', '2026-12-21 01:02:35.553278+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:35.556283+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:35.556283+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."OrderStatusHistory" ("Id", "OrderId", "FromStatus", "ToStatus", "ChangedAt", "ChangedByUserId", "Note", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (150, 15, 'Preparing', 'Shipped', '2026-12-21 01:02:44.802613+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, '2026-12-21 01:02:44.804615+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:44.804615+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 
 
 --
--- Data for Name: PasswordResetCodes; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: PasswordResetCodes; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 
 
 --
--- Data for Name: Payments; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Payments; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 1, 'CashOnDelivery', 'Pending', 720.000, NULL, '2026-12-18 20:24:23.088519+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-18 20:24:23.088519+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
@@ -667,23 +2059,56 @@ INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "P
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (6, 6, 'CashOnDelivery', 'Pending', 178.000, NULL, '2026-12-19 04:44:01.152812+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 04:44:01.152812+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (7, 7, 'CashOnDelivery', 'Pending', 68.000, NULL, '2026-12-19 05:48:13.471552+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:48:13.471552+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 8, 'CashOnDelivery', 'Pending', 53.000, NULL, '2026-12-19 05:50:59.973521+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:50:59.973521+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
-INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 9, 'CashOnDelivery', 'Pending', 178.000, NULL, '2026-12-19 05:52:55.105729+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:52:55.105729+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (10, 10, 'CashOnDelivery', 'Pending', 178.000, NULL, '2026-12-19 05:53:41.645217+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 05:53:41.645217+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (13, 13, 'CashOnDelivery', 'Failed', 124.100, NULL, '2026-12-19 19:08:18.575065+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:13:22.106765+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (12, 12, 'CashOnDelivery', 'Failed', 53.000, NULL, '2026-12-19 06:04:24.847538+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:13:51.935634+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (37, 37, 'CashOnDelivery', 'Paid', 397.000, '2026-12-20 23:49:23.254141+01', '2026-12-20 23:49:01.834924+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:49:23.257427+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (11, 11, 'CashOnDelivery', 'Refunded', 107.000, '2026-12-19 19:14:41.811827+01', '2026-12-19 06:03:28.119672+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:14:46.123955+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (14, 14, 'CashOnDelivery', 'Failed', 62.000, NULL, '2026-12-19 19:15:51.089297+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-19 19:24:10.868518+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (15, 15, 'CashOnDelivery', 'Pending', 255.000, NULL, '2026-12-20 00:02:22.254819+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-20 00:02:22.254819+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (9, 9, 'CashOnDelivery', 'Paid', 178.000, '2026-12-20 01:03:51.167811+01', '2026-12-19 05:52:55.105729+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-20 01:03:51.171166+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (16, 16, 'CashOnDelivery', 'Pending', 131.000, NULL, '2026-12-20 23:37:24.32337+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.32337+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (17, 17, 'CashOnDelivery', 'Pending', 73.000, NULL, '2026-12-20 23:37:24.530586+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:37:24.530586+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (19, 19, 'CashOnDelivery', 'Pending', 154.000, NULL, '2026-12-20 23:40:49.406824+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:40:49.406824+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (20, 20, 'CashOnDelivery', 'Pending', 131.000, NULL, '2026-12-20 23:41:40.401008+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.401008+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (21, 21, 'CashOnDelivery', 'Pending', 73.000, NULL, '2026-12-20 23:41:40.517726+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.517726+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (23, 23, 'CashOnDelivery', 'Pending', 154.000, NULL, '2026-12-20 23:41:40.758212+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-20 23:41:40.758212+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (25, 25, 'CashOnDelivery', 'Pending', 73.000, NULL, '2026-12-20 23:42:22.791049+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.791049+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (26, 26, 'CashOnDelivery', 'Pending', 104.000, NULL, '2026-12-20 23:42:22.905807+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-20 23:42:22.905807+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (28, 28, 'CashOnDelivery', 'Pending', 131.000, NULL, '2026-12-20 23:42:47.599513+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:47.599513+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (30, 30, 'CashOnDelivery', 'Pending', 104.000, NULL, '2026-12-20 23:42:48.188827+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.188827+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (31, 31, 'CashOnDelivery', 'Pending', 154.000, NULL, '2026-12-20 23:42:48.331581+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-20 23:42:48.331581+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (32, 32, 'CashOnDelivery', 'Pending', 131.000, NULL, '2026-12-20 23:43:16.872494+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.872494+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (33, 33, 'CashOnDelivery', 'Pending', 73.000, NULL, '2026-12-20 23:43:16.944538+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:16.944538+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (34, 34, 'CashOnDelivery', 'Pending', 104.000, NULL, '2026-12-20 23:43:17.044407+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-20 23:43:17.044407+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 36, 'CashOnDelivery', 'Pending', 28.000, NULL, '2026-12-20 23:46:56.225992+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-20 23:46:56.225992+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (24, 24, 'CashOnDelivery', 'Paid', 131.000, '2026-12-21 00:17:28.335942+01', '2026-12-20 23:42:22.636087+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-21 00:17:28.34103+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (22, 22, 'CashOnDelivery', 'Paid', 104.000, '2026-12-21 00:17:35.174319+01', '2026-12-20 23:41:40.63929+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:17:35.178805+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (27, 27, 'CashOnDelivery', 'Paid', 154.000, '2026-12-21 00:17:52.907415+01', '2026-12-20 23:42:23.036366+01', 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', '2026-12-21 00:17:52.91225+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (29, 29, 'CashOnDelivery', 'Paid', 73.000, '2026-12-21 00:18:01.88248+01', '2026-12-20 23:42:48.014143+01', 'bd241638-f794-4ea9-a9db-731d9aa1f85f', '2026-12-21 00:18:01.885091+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (18, 18, 'CashOnDelivery', 'Paid', 104.000, '2026-12-21 00:18:16.414855+01', '2026-12-20 23:40:49.279556+01', '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '2026-12-21 00:18:16.417323+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (35, 35, 'CashOnDelivery', 'Paid', 154.000, '2026-12-21 00:18:34.812168+01', '2026-12-20 23:43:17.152762+01', 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '2026-12-21 00:18:34.814861+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 38, 'CashOnDelivery', 'Paid', 235.750, '2026-12-21 00:20:18.611837+01', '2026-12-21 00:19:59.307987+01', '2e5b38c5-3e76-4233-8c69-d22583e3f957', '2026-12-21 00:20:18.617786+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 39, 'CashOnDelivery', 'Pending', 178.000, NULL, '2026-12-21 01:01:14.202881+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:14.202881+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 40, 'CashOnDelivery', 'Pending', 310.000, NULL, '2026-12-21 01:01:15.792346+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:01:15.792346+01', '835741e1-be38-433a-970f-282be0e9ad7a', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 43, 'CashOnDelivery', 'Pending', 255.000, NULL, '2026-12-21 01:01:16.164764+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.164764+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 44, 'CashOnDelivery', 'Paid', 216.000, '2026-12-21 01:02:07.114583+01', '2026-12-21 01:01:16.258348+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:02:07.116709+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 42, 'CashOnDelivery', 'Paid', 109.000, '2026-12-21 01:02:19.906566+01', '2026-12-21 01:01:15.990839+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:02:19.910234+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 41, 'CashOnDelivery', 'Paid', 269.000, '2026-12-21 01:02:35.553278+01', '2026-12-21 01:01:15.902075+01', '835741e1-be38-433a-970f-282be0e9ad7a', '2026-12-21 01:02:35.556285+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 45, 'CashOnDelivery', 'Pending', 359.000, NULL, '2026-12-21 01:01:16.338032+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:16.338032+01', '348a793e-83f6-45b3-a8df-504516e737ea', 1);
+INSERT INTO public."Payments" ("Id", "OrderId", "Method", "Status", "Amount", "PaidAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 46, 'CashOnDelivery', 'Paid', 179.000, '2026-12-21 01:01:53.556691+01', '2026-12-21 01:01:16.452411+01', '348a793e-83f6-45b3-a8df-504516e737ea', '2026-12-21 01:01:53.566259+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 
 
 --
--- Data for Name: PendingRegistrations; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: PendingRegistrations; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."PendingRegistrations" ("Id", "PublicId", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "VerifiedAt", "TicketHash", "TicketExpiresAt", "CreatedAt", "ExpiresAt", "CompletedAt") VALUES (1, 'a73011fa-a031-4abe-b885-1b7329be3866', 'Email', 'nom@email.com', NULL, '', NULL, NULL, '2026-12-17 18:57:52.941339+01', 1, 1, '2026-12-17 18:59:26.02613+01', NULL, NULL, '2026-12-17 18:57:52.941339+01', '2026-12-18 18:57:52.941339+01', '2026-12-17 19:00:50.769695+01');
+INSERT INTO public."PendingRegistrations" ("Id", "PublicId", "Channel", "Email", "Phone", "PasswordHash", "CodeHash", "CodeExpiresAt", "LastCodeSentAt", "CodesSent", "FailedAttempts", "VerifiedAt", "TicketHash", "TicketExpiresAt", "CreatedAt", "ExpiresAt", "CompletedAt") VALUES (2, '17c2a2d2-dfa2-41e0-8c72-e8d9fead64a1', 'Email', 'fashiongirl@tunishop.local', NULL, '', NULL, NULL, '2026-12-20 23:17:45.641208+01', 1, 0, '2026-12-20 23:18:53.723014+01', NULL, NULL, '2026-12-20 23:17:45.641208+01', '2026-12-21 23:17:45.641208+01', '2026-12-20 23:18:53.855528+01');
 
 
 --
--- Data for Name: Plans; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Plans; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."Plans" ("Id", "Name", "MonthlyPrice", "YearlyPrice", "MaxProducts", "MaxUsers", "IsActive", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy") VALUES (1, 'Starter', 110.000, 1100.000, 100, 2, true, 1, '2026-12-17 04:01:00.418529+01', NULL, '2026-12-17 04:01:00.418529+01', NULL);
@@ -692,7 +2117,7 @@ INSERT INTO public."Plans" ("Id", "Name", "MonthlyPrice", "YearlyPrice", "MaxPro
 
 
 --
--- Data for Name: ProductImages; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: ProductImages; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (8, 11, 'stores/1/products/11/0d317aa3cf7743189752e03d2dc13727.png', 'stores/1/products/11/0d317aa3cf7743189752e03d2dc13727_thumb.png', 'image/png', 391, 584, 276383, 'classical men watch.PNG', true, 0, '2026-12-18 00:33:18.477112+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 00:33:18.477112+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
@@ -727,10 +2152,55 @@ INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailK
 INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (33, 7, 'stores/1/products/7/11917e2b3ebd4234b826b30af46b4637.png', 'stores/1/products/7/11917e2b3ebd4234b826b30af46b4637_thumb.png', 'image/png', 678, 517, 245485, 'soleil.PNG', false, 2, '2026-12-18 21:13:01.539591+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:13:01.539591+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (34, 3, 'stores/1/products/3/d2cdcb7e339a4c9e9af0ce238978d378.png', 'stores/1/products/3/d2cdcb7e339a4c9e9af0ce238978d378_thumb.png', 'image/png', 459, 588, 307668, 'phone case blue.PNG', true, 0, '2026-12-18 21:14:28.987814+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:14:28.987814+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (35, 2, 'stores/1/products/2/ba498d865028462dbd59533b4a6f5cce.png', 'stores/1/products/2/ba498d865028462dbd59533b4a6f5cce_thumb.png', 'image/png', 403, 605, 519344, 'phone case 2.PNG', true, 0, '2026-12-18 21:15:57.343497+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-18 21:15:57.343497+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (36, 24, 'stores/2/products/24/e977f99890ed469d8bd2f83656bf379c.png', 'stores/2/products/24/e977f99890ed469d8bd2f83656bf379c_thumb.png', 'image/png', 613, 627, 532675, '1.PNG', true, 0, '2026-12-20 23:18:57.461169+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:57.461169+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (37, 25, 'stores/2/products/25/589a9d2c27914581b88bfecf9794a389.png', 'stores/2/products/25/589a9d2c27914581b88bfecf9794a389_thumb.png', 'image/png', 525, 590, 341333, '10.PNG', true, 0, '2026-12-20 23:18:57.812888+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:57.812888+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (38, 26, 'stores/2/products/26/62a6a5cfb1254220a5010e128344c24a.png', 'stores/2/products/26/62a6a5cfb1254220a5010e128344c24a_thumb.png', 'image/png', 507, 617, 607493, '2.PNG', true, 0, '2026-12-20 23:18:58.192862+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:58.192862+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (39, 27, 'stores/2/products/27/9bb2ffa13aa3413b8aa17d9843e7b836.png', 'stores/2/products/27/9bb2ffa13aa3413b8aa17d9843e7b836_thumb.png', 'image/png', 480, 522, 481934, '3.PNG', true, 0, '2026-12-20 23:18:58.549502+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:58.549502+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (40, 28, 'stores/2/products/28/ed7623be133345ba8a2e3e073c520b79.png', 'stores/2/products/28/ed7623be133345ba8a2e3e073c520b79_thumb.png', 'image/png', 437, 676, 334250, '4.PNG', true, 0, '2026-12-20 23:18:58.850335+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:58.850335+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (41, 29, 'stores/2/products/29/0a31a6d8ad074a4ca5c9705a8fa5cc10.png', 'stores/2/products/29/0a31a6d8ad074a4ca5c9705a8fa5cc10_thumb.png', 'image/png', 651, 601, 681189, '5.PNG', true, 0, '2026-12-20 23:18:59.332393+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:59.332393+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (42, 30, 'stores/2/products/30/e55bfe1d4beb48248023998bcc5f8628.png', 'stores/2/products/30/e55bfe1d4beb48248023998bcc5f8628_thumb.png', 'image/png', 541, 613, 449362, '6.PNG', true, 0, '2026-12-20 23:18:59.711178+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:59.711178+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 31, 'stores/2/products/31/295ba7649dca45e7b9ba140ebf1dbb7a.png', 'stores/2/products/31/295ba7649dca45e7b9ba140ebf1dbb7a_thumb.png', 'image/png', 502, 609, 419593, '7.PNG', true, 0, '2026-12-20 23:18:59.999052+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:59.999052+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 32, 'stores/2/products/32/58d99091a76c4e0194498422696b477e.png', 'stores/2/products/32/58d99091a76c4e0194498422696b477e_thumb.png', 'image/png', 659, 521, 289200, '8.PNG', true, 0, '2026-12-20 23:19:00.350063+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:19:00.350063+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 33, 'stores/2/products/33/2aeaf3ab31114ab7896ab7ed9a295435.png', 'stores/2/products/33/2aeaf3ab31114ab7896ab7ed9a295435_thumb.png', 'image/png', 658, 477, 363236, '9.PNG', true, 0, '2026-12-20 23:19:00.701702+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:19:00.701702+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 33, 'stores/2/products/33/73033d2c472c4912b16531531f3524c3.png', 'stores/2/products/33/73033d2c472c4912b16531531f3524c3_thumb.png', 'image/png', 659, 521, 289200, '8.PNG', false, 1, '2026-12-20 23:23:25.620281+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:23:25.620281+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 34, 'stores/2/products/34/001a0896fd3b4da5aafcdc6b984737d9.png', 'stores/2/products/34/001a0896fd3b4da5aafcdc6b984737d9_thumb.png', 'image/png', 488, 465, 299464, 'bag 2.PNG', true, 0, '2026-12-21 00:08:19.054167+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.054167+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (48, 35, 'stores/2/products/35/51f7defb0f0345cda186e213f75442e9.png', 'stores/2/products/35/51f7defb0f0345cda186e213f75442e9_thumb.png', 'image/png', 492, 524, 318658, 'bag 3.PNG', true, 0, '2026-12-21 00:08:19.35563+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.35563+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (49, 36, 'stores/2/products/36/895d4503f479479092c83addb7099ec2.png', 'stores/2/products/36/895d4503f479479092c83addb7099ec2_thumb.png', 'image/png', 274, 542, 200918, 'bag.PNG', true, 0, '2026-12-21 00:08:19.517169+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.517169+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (50, 37, 'stores/2/products/37/a03d89a1c6e843ba80fb1ae0a0bfa14b.png', 'stores/2/products/37/a03d89a1c6e843ba80fb1ae0a0bfa14b_thumb.png', 'image/png', 406, 345, 151548, 'bague 2.PNG', true, 0, '2026-12-21 00:08:19.715678+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.715678+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (51, 38, 'stores/2/products/38/0ba5c8dff4ee41b8b3935b3fc46842a3.png', 'stores/2/products/38/0ba5c8dff4ee41b8b3935b3fc46842a3_thumb.png', 'image/png', 413, 551, 195480, 'bague 3.PNG', true, 0, '2026-12-21 00:08:19.976519+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.976519+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (52, 39, 'stores/2/products/39/42a3dfef9f0345b980737584baca99e9.png', 'stores/2/products/39/42a3dfef9f0345b980737584baca99e9_thumb.png', 'image/png', 333, 579, 257375, 'bague 4.PNG', true, 0, '2026-12-21 00:08:20.231209+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.231209+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (53, 40, 'stores/2/products/40/24d29a3b7b3a49c88d46f55ba88b07a8.png', 'stores/2/products/40/24d29a3b7b3a49c88d46f55ba88b07a8_thumb.png', 'image/png', 595, 425, 259290, 'bague.PNG', true, 0, '2026-12-21 00:08:20.449408+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.449408+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (54, 41, 'stores/2/products/41/e1c2a7018b164338ac19e0ccd61a3ae6.png', 'stores/2/products/41/e1c2a7018b164338ac19e0ccd61a3ae6_thumb.png', 'image/png', 511, 583, 414549, 'bagues 2.PNG', true, 0, '2026-12-21 00:08:20.696183+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.696183+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (55, 42, 'stores/2/products/42/473de5565921490886344475b6a44bba.png', 'stores/2/products/42/473de5565921490886344475b6a44bba_thumb.png', 'image/png', 509, 576, 283926, 'bagues.PNG', true, 0, '2026-12-21 00:08:20.945344+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.945344+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (58, 45, 'stores/2/products/45/eaee7966e9614c31bd459fb292bacf26.png', 'stores/2/products/45/eaee7966e9614c31bd459fb292bacf26_thumb.png', 'image/png', 459, 599, 448176, 'hair pin.PNG', true, 0, '2026-12-21 00:08:21.870148+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.870148+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (60, 47, 'stores/2/products/47/47115e5902f4484e86fba4cc4c979534.png', 'stores/2/products/47/47115e5902f4484e86fba4cc4c979534_thumb.png', 'image/png', 487, 615, 467227, 'sac.PNG', true, 0, '2026-12-21 00:08:22.326247+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.326247+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (56, 43, 'stores/2/products/43/804d9a5ae8f243d39bce9c01de15b1ae.png', 'stores/2/products/43/804d9a5ae8f243d39bce9c01de15b1ae_thumb.png', 'image/png', 490, 596, 483754, 'earings 2.PNG', true, 0, '2026-12-21 00:08:21.249827+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.249827+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (59, 46, 'stores/2/products/46/b6c3d00caf4543758727f2886bc0d66e.png', 'stores/2/products/46/b6c3d00caf4543758727f2886bc0d66e_thumb.png', 'image/png', 501, 590, 310122, 'sac 2.PNG', true, 0, '2026-12-21 00:08:22.100102+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.100102+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."ProductImages" ("Id", "ProductId", "StorageKey", "ThumbnailKey", "ContentType", "Width", "Height", "SizeBytes", "OriginalFileName", "IsPrimary", "SortOrder", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (57, 44, 'stores/2/products/44/4ad37099a8ea4959984041e4d8593ddb.png', 'stores/2/products/44/4ad37099a8ea4959984041e4d8593ddb_thumb.png', 'image/png', 519, 591, 279780, 'earings.PNG', true, 0, '2026-12-21 00:08:21.584474+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.584474+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
 
 
 --
--- Data for Name: RefreshTokens; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: ProductViews; Type: TABLE DATA; Schema: public; Owner: postgres
+--
+
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (1, 1, 22, 'f7d67d37-8ad0-41ed-99f0-4599d9ea978c', '2026-12-20', '2026-12-20 00:30:38.562099+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (2, 1, 21, 'fac34fc7-19be-48ea-9d10-e7751464fcfa', '2026-12-20', '2026-12-20 00:31:43.110147+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (3, 1, 20, 'f7d67d37-8ad0-41ed-99f0-4599d9ea978c', '2026-12-20', '2026-12-20 00:32:07.05514+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (7, 2, 28, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:46:42.880574+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (8, 2, 27, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:46:46.787269+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (9, 2, 29, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:47:18.393136+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (10, 2, 25, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:48:26.381222+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (11, 2, 32, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:48:38.442369+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (12, 2, 33, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:48:41.508941+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (13, 2, 26, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:48:52.515752+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (14, 2, 46, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-21', '2026-12-21 00:19:11.079937+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (15, 2, 43, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-21', '2026-12-21 00:19:19.490224+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (16, 2, 34, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-21', '2026-12-21 00:19:33.820551+01');
+INSERT INTO public."ProductViews" ("Id", "StoreId", "ProductId", "VisitorId", "Day", "ViewedAt") VALUES (17, 2, 28, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-21', '2026-12-21 00:19:39.927798+01');
+
+
+--
+-- Data for Name: RefreshTokens; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'C3AEA4803210D9F8D11438A4C39E66A4238B344927B96B7323BD3AD6B8AA8E5C', 1, '2026-12-17 19:00:51.315533+01', '2026-12-31 19:00:51.315533+01', '::1', '2026-12-17 19:01:07.915613+01', NULL, 'logout');
@@ -841,7 +2311,6 @@ INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "Cre
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (108, '835741e1-be38-433a-970f-282be0e9ad7a', 'EE73ADCB2BFBA27E32A13B214C934E18338346EB3A687F121C72E8A76AD6BF1C', 1, '2026-12-19 05:51:55.251782+01', '2027-01-02 05:51:55.251782+01', '::1', '2026-12-19 05:52:34.01011+01', '118A9886E65E1019B3F94E2024C40E2CC7260A69ED36714C665284C93FE978D9', 'rotated');
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (104, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '0BFDA404C2892BCAD55722A557A86FFF8F0132A89782EBD8385C985E6A6BB65B', 1, '2026-12-19 05:45:00.620158+01', '2027-01-02 05:45:00.620158+01', '::1', '2026-12-19 05:54:14.533206+01', 'B13C3EB5AA71B7BB8CC88BF0A93E23709263F67A9886157BE724938FC64D2486', 'rotated');
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (102, '348a793e-83f6-45b3-a8df-504516e737ea', '4C9702B934A609D3FE25383AA939D299D26F56F310320B18B8ABFF803A7784FA', 1, '2026-12-19 04:58:40.050734+01', '2027-01-02 04:58:40.050734+01', '::1', '2026-12-19 06:01:22.526899+01', 'F30667FF70FD66A1D96061D1A26CD9F8D04B0D50C4E57BE85077D3C93FA6C5B6', 'rotated');
-INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (111, '348a793e-83f6-45b3-a8df-504516e737ea', 'F30667FF70FD66A1D96061D1A26CD9F8D04B0D50C4E57BE85077D3C93FA6C5B6', 1, '2026-12-19 06:01:22.528989+01', '2027-01-02 06:01:22.528989+01', '::1', NULL, NULL, NULL);
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (110, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'B13C3EB5AA71B7BB8CC88BF0A93E23709263F67A9886157BE724938FC64D2486', 1, '2026-12-19 05:54:14.53586+01', '2027-01-02 05:54:14.53586+01', '::1', '2026-12-19 06:03:36.709405+01', '6AAAA986D2C3AC40D45E82D8360E109AD6C88B1D7F524991872C0AD816556D03', 'rotated');
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (112, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '6AAAA986D2C3AC40D45E82D8360E109AD6C88B1D7F524991872C0AD816556D03', 1, '2026-12-19 06:03:36.711342+01', '2027-01-02 06:03:36.711342+01', '::1', '2026-12-19 06:03:47.518559+01', '08E3535EF23BBF49B0492F7D30E598D1DAA84B7E543DF29E79B15BF811F529C3', 'rotated');
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (109, '835741e1-be38-433a-970f-282be0e9ad7a', '118A9886E65E1019B3F94E2024C40E2CC7260A69ED36714C665284C93FE978D9', 1, '2026-12-19 05:52:34.011717+01', '2027-01-02 05:52:34.011717+01', '::1', '2026-12-19 19:07:15.00756+01', '9A669C8032DC8C53E19ADBAF4173A8FC1E384C91155B7D2AD7D9EE9C46BF6C15', 'rotated');
@@ -852,13 +2321,168 @@ INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "Cre
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (118, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2EC7BC28F7E8D33E11C13611925B31F095BBD02B5C1C8ECA198196E45CFB9DAF', 1, '2026-12-19 19:15:00.819489+01', '2027-01-02 19:15:00.819489+01', '::1', '2026-12-19 19:15:04.232734+01', '537A8B3AA4EBC9E67ECDDDC8D9DFA5AAA8B8792987295CD211DB9E16CE0EB618', 'rotated');
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (114, '835741e1-be38-433a-970f-282be0e9ad7a', '9A669C8032DC8C53E19ADBAF4173A8FC1E384C91155B7D2AD7D9EE9C46BF6C15', 1, '2026-12-19 19:07:15.124314+01', '2027-01-02 19:07:15.124314+01', '::1', '2026-12-19 19:15:05.081528+01', '9D44273EF69169C1AA0FB485512164DEDF2FF7B4A4B8B61CF9046539C100C684', 'rotated');
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (119, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '537A8B3AA4EBC9E67ECDDDC8D9DFA5AAA8B8792987295CD211DB9E16CE0EB618', 1, '2026-12-19 19:15:04.23702+01', '2027-01-02 19:15:04.23702+01', '::1', '2026-12-19 19:15:57.174078+01', 'B1EDB4880BE42720AE4B61C22300B44A17C0EDB34BF2A0C2E5494C064F15FDC9', 'rotated');
-INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (121, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'B1EDB4880BE42720AE4B61C22300B44A17C0EDB34BF2A0C2E5494C064F15FDC9', 1, '2026-12-19 19:15:57.180425+01', '2027-01-02 19:15:57.180425+01', '::1', NULL, NULL, NULL);
 INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (120, '835741e1-be38-433a-970f-282be0e9ad7a', '9D44273EF69169C1AA0FB485512164DEDF2FF7B4A4B8B61CF9046539C100C684', 1, '2026-12-19 19:15:05.084655+01', '2027-01-02 19:15:05.084655+01', '::1', '2026-12-19 19:26:08.525479+01', '3B39699C1E922D064B9AC43DCD978D3673E944D34EFF6009EE8602096A848BA3', 'rotated');
-INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (122, '835741e1-be38-433a-970f-282be0e9ad7a', '3B39699C1E922D064B9AC43DCD978D3673E944D34EFF6009EE8602096A848BA3', 1, '2026-12-19 19:26:08.533424+01', '2027-01-02 19:26:08.533424+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (122, '835741e1-be38-433a-970f-282be0e9ad7a', '3B39699C1E922D064B9AC43DCD978D3673E944D34EFF6009EE8602096A848BA3', 1, '2026-12-19 19:26:08.533424+01', '2027-01-02 19:26:08.533424+01', '::1', '2026-12-19 20:59:17.235889+01', '6EC27806DA77CB1BFF25AB2CD62B6AB8DEF0B5A34648E4B10B16F317A9288ABD', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (121, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'B1EDB4880BE42720AE4B61C22300B44A17C0EDB34BF2A0C2E5494C064F15FDC9', 1, '2026-12-19 19:15:57.180425+01', '2027-01-02 19:15:57.180425+01', '::1', '2026-12-19 20:59:23.190532+01', '70D156E57C0764DFD322889A83E18EDB4E64C908C43E31F2E09D0A06D676DD1E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (124, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '70D156E57C0764DFD322889A83E18EDB4E64C908C43E31F2E09D0A06D676DD1E', 1, '2026-12-19 20:59:23.192305+01', '2027-01-02 20:59:23.192305+01', '::1', '2026-12-19 21:53:20.277587+01', '423A996343CF7E2C43F9E9421E410F354334E9947B01101C193FB9371C2E67B1', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (123, '835741e1-be38-433a-970f-282be0e9ad7a', '6EC27806DA77CB1BFF25AB2CD62B6AB8DEF0B5A34648E4B10B16F317A9288ABD', 1, '2026-12-19 20:59:17.248167+01', '2027-01-02 20:59:17.248167+01', '::1', '2026-12-19 21:53:27.963103+01', '6D304F2993319C0D80487CF642AFA6D69238B373719D58187F8CEBA219C04AFA', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (125, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '423A996343CF7E2C43F9E9421E410F354334E9947B01101C193FB9371C2E67B1', 1, '2026-12-19 21:53:20.415718+01', '2027-01-02 21:53:20.415718+01', '::1', '2026-12-19 22:01:19.636101+01', '8B9C61E73D63D4EDDC102465EFCD4B1DE6390EBC69C826B90BE2986F91B55ABD', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (127, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '8B9C61E73D63D4EDDC102465EFCD4B1DE6390EBC69C826B90BE2986F91B55ABD', 1, '2026-12-19 22:01:19.66235+01', '2027-01-02 22:01:19.66235+01', '::1', '2026-12-19 22:08:04.840942+01', '77E2F03E736D4D800FAB43DA9EFD97AEAAA3C9A8F9ED0FE05D22F28D07DEEAE2', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (128, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '77E2F03E736D4D800FAB43DA9EFD97AEAAA3C9A8F9ED0FE05D22F28D07DEEAE2', 1, '2026-12-19 22:08:04.889401+01', '2027-01-02 22:08:04.889401+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (111, '348a793e-83f6-45b3-a8df-504516e737ea', 'F30667FF70FD66A1D96061D1A26CD9F8D04B0D50C4E57BE85077D3C93FA6C5B6', 1, '2026-12-19 06:01:22.528989+01', '2027-01-02 06:01:22.528989+01', '::1', '2026-12-19 23:48:46.262978+01', '8983A461384508790A0426305EB6AF1C16AEE378D2F08BAAEAB96FCB89EFFC3D', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (129, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '93A7F1EFFDE089BC0BF06036FB6298F0BCCC9BD60D36A04C915D8968077BD418', 1, '2026-12-19 23:04:20.4697+01', '2027-01-02 23:04:20.4697+01', '::1', '2026-12-19 23:23:38.504495+01', 'BC3530A2BD2E70D4D9FE7A70640FAD291FA97E82DBC2284AC23EFAECCA13B0F8', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (130, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'BC3530A2BD2E70D4D9FE7A70640FAD291FA97E82DBC2284AC23EFAECCA13B0F8', 1, '2026-12-19 23:23:38.577705+01', '2027-01-02 23:23:38.577705+01', '::1', '2026-12-19 23:43:03.799493+01', '2FEF42C2D321FD150AC7A341493B53DAC26EA04021598A249567EB4A450153BF', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (131, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2FEF42C2D321FD150AC7A341493B53DAC26EA04021598A249567EB4A450153BF', 1, '2026-12-19 23:43:03.802745+01', '2027-01-02 23:43:03.802745+01', '::1', '2026-12-19 23:48:16.551752+01', 'E194D1BE83CC0D16ACE6DB72959CA7C1BF10A08323863FD4E4FB50F9A8321151', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (126, '835741e1-be38-433a-970f-282be0e9ad7a', '6D304F2993319C0D80487CF642AFA6D69238B373719D58187F8CEBA219C04AFA', 1, '2026-12-19 21:53:27.967902+01', '2027-01-02 21:53:27.967902+01', '::1', '2026-12-19 23:48:40.062555+01', '99A7868E7F4DD9AE36E6975E8E75836F6A310EFAB6C536B8CF2D6938723E3CF2', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (132, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'E194D1BE83CC0D16ACE6DB72959CA7C1BF10A08323863FD4E4FB50F9A8321151', 1, '2026-12-19 23:48:16.56102+01', '2027-01-02 23:48:16.56102+01', '::1', '2026-12-19 23:55:39.88697+01', 'F0EEA7E80E8F294B6B489015623293587F9F05BD545D92B20D0EA3058F444488', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (135, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'F0EEA7E80E8F294B6B489015623293587F9F05BD545D92B20D0EA3058F444488', 1, '2026-12-19 23:55:39.908739+01', '2027-01-02 23:55:39.908739+01', '::1', '2026-12-20 00:00:32.954781+01', '820FE5EE72D6045CA900108F8E7A6E4644E5984DCBC90B6F03F280E61760595F', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (136, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '820FE5EE72D6045CA900108F8E7A6E4644E5984DCBC90B6F03F280E61760595F', 1, '2026-12-20 00:00:32.963363+01', '2027-01-03 00:00:32.963363+01', '::1', '2026-12-20 00:00:57.25643+01', '43B37379C7065F2FDD009702EF9E931AEA689A60230081EEC6F27B5827D597F4', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (133, '835741e1-be38-433a-970f-282be0e9ad7a', '99A7868E7F4DD9AE36E6975E8E75836F6A310EFAB6C536B8CF2D6938723E3CF2', 1, '2026-12-19 23:48:40.06453+01', '2027-01-02 23:48:40.06453+01', '::1', '2026-12-20 00:13:19.408522+01', '3FD3916BA2896476CB2B32A09AA267E7593F0D52B30499FD918ADF5ABDFB28F9', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (137, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '43B37379C7065F2FDD009702EF9E931AEA689A60230081EEC6F27B5827D597F4', 1, '2026-12-20 00:00:57.258875+01', '2027-01-03 00:00:57.258875+01', '::1', '2026-12-20 00:16:28.151237+01', 'ED6EB57DE1ACE8DB80AFB2053FE5FB39502C88D256ACDD8E41CED115E8D76DA0', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (139, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'ED6EB57DE1ACE8DB80AFB2053FE5FB39502C88D256ACDD8E41CED115E8D76DA0', 1, '2026-12-20 00:16:28.163145+01', '2027-01-03 00:16:28.163145+01', '::1', '2026-12-20 00:28:16.506992+01', '896FBFD16B61193528E59B34FDBBC5B7A6D601E69F16CA9280C37BCDE72F1E85', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (134, '348a793e-83f6-45b3-a8df-504516e737ea', '8983A461384508790A0426305EB6AF1C16AEE378D2F08BAAEAB96FCB89EFFC3D', 1, '2026-12-19 23:48:46.26932+01', '2027-01-02 23:48:46.26932+01', '::1', '2026-12-20 00:28:17.983756+01', '0F878E952B3E525577EC588B3E71419F9669C1918CA4CC5E0B7540F7D2A5FBFB', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (140, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '896FBFD16B61193528E59B34FDBBC5B7A6D601E69F16CA9280C37BCDE72F1E85', 1, '2026-12-20 00:28:16.511591+01', '2027-01-03 00:28:16.511591+01', '::1', '2026-12-20 00:30:20.836118+01', 'ECDD718BF237DD3278CC4710CFFBA516AFA4E79F38F835A10D8E56D5E437000A', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (138, '835741e1-be38-433a-970f-282be0e9ad7a', '3FD3916BA2896476CB2B32A09AA267E7593F0D52B30499FD918ADF5ABDFB28F9', 1, '2026-12-20 00:13:19.425652+01', '2027-01-03 00:13:19.425652+01', '::1', '2026-12-20 00:30:25.229649+01', 'D3370095926A549593167B0A43A686803E3FA5F09D7D5810AEF6634B27569831', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (142, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'ECDD718BF237DD3278CC4710CFFBA516AFA4E79F38F835A10D8E56D5E437000A', 1, '2026-12-20 00:30:20.83846+01', '2027-01-03 00:30:20.83846+01', '::1', '2026-12-20 00:30:42.546878+01', 'FCEBC6043BC105A0E1B7884757535996239440138767172927A1A4D344E1DF3F', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (144, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'FCEBC6043BC105A0E1B7884757535996239440138767172927A1A4D344E1DF3F', 1, '2026-12-20 00:30:42.549334+01', '2027-01-03 00:30:42.549334+01', '::1', '2026-12-20 00:30:52.649821+01', '79092E19CF5CBF91C7E639F96C7422E87CE7EA300B9FE6403C8359AD3FB3CAEC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (143, '835741e1-be38-433a-970f-282be0e9ad7a', 'D3370095926A549593167B0A43A686803E3FA5F09D7D5810AEF6634B27569831', 1, '2026-12-20 00:30:25.237156+01', '2027-01-03 00:30:25.237156+01', '::1', '2026-12-20 00:31:43.051776+01', '195A092F58A081D32C75CF44E773A54D5681DF7F922E1385E8B74FF28155D237', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (145, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '79092E19CF5CBF91C7E639F96C7422E87CE7EA300B9FE6403C8359AD3FB3CAEC', 1, '2026-12-20 00:30:52.653486+01', '2027-01-03 00:30:52.653486+01', '::1', '2026-12-20 00:42:18.358974+01', 'DE8B1A83DE4413016638C7C2EE6CB5A9BE490E832FD8AD91E886BBD2ED9E9DE8', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (146, '835741e1-be38-433a-970f-282be0e9ad7a', '195A092F58A081D32C75CF44E773A54D5681DF7F922E1385E8B74FF28155D237', 1, '2026-12-20 00:31:43.054147+01', '2027-01-03 00:31:43.054147+01', '::1', '2026-12-20 00:42:19.665088+01', '101AE2EBA0AC08F2E677972A490D59DC93831518A361F34AF522C1627DF6DF37', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (141, '348a793e-83f6-45b3-a8df-504516e737ea', '0F878E952B3E525577EC588B3E71419F9669C1918CA4CC5E0B7540F7D2A5FBFB', 1, '2026-12-20 00:28:17.988704+01', '2027-01-03 00:28:17.988704+01', '::1', '2026-12-20 00:42:20.425382+01', '9B508044A9F38B3633AB4F11C048BC1DAC22D05DCA9D02AE57D7946D8D409183', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (147, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'DE8B1A83DE4413016638C7C2EE6CB5A9BE490E832FD8AD91E886BBD2ED9E9DE8', 1, '2026-12-20 00:42:18.374883+01', '2027-01-03 00:42:18.374883+01', '::1', '2026-12-20 00:43:09.656058+01', '4B546AC2042229BB69C0218F2C7C382DFB2AC2496E069536976F4DA48AE94A95', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (150, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '4B546AC2042229BB69C0218F2C7C382DFB2AC2496E069536976F4DA48AE94A95', 1, '2026-12-20 00:43:09.660389+01', '2027-01-03 00:43:09.660389+01', '::1', '2026-12-20 00:43:29.448549+01', '2D86EF584F4F57AB0C690B66F9B46C2B657986969B093F5D769C870A81A68097', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (151, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2D86EF584F4F57AB0C690B66F9B46C2B657986969B093F5D769C870A81A68097', 1, '2026-12-20 00:43:29.450931+01', '2027-01-03 00:43:29.450931+01', '::1', '2026-12-20 00:44:08.917452+01', 'DFF51B5095CB79729D3268F31BA497EB6268333B786BFB82630342A975A2DB8C', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (152, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'DFF51B5095CB79729D3268F31BA497EB6268333B786BFB82630342A975A2DB8C', 1, '2026-12-20 00:44:08.919742+01', '2027-01-03 00:44:08.919742+01', '::1', '2026-12-20 00:47:28.997812+01', '2C6D5FFC54E8D452521A18F803F61E5F77507F34EDD792D24AF8E4CD971F259C', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (153, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2C6D5FFC54E8D452521A18F803F61E5F77507F34EDD792D24AF8E4CD971F259C', 1, '2026-12-20 00:47:29.002585+01', '2027-01-03 00:47:29.002585+01', '::1', '2026-12-20 00:47:35.226761+01', '9C52035EAB748A62E188F408010948AC6DD7150C92597FD1A6FD752EE8F059D7', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (149, '348a793e-83f6-45b3-a8df-504516e737ea', '9B508044A9F38B3633AB4F11C048BC1DAC22D05DCA9D02AE57D7946D8D409183', 1, '2026-12-20 00:42:20.429533+01', '2027-01-03 00:42:20.429533+01', '::1', '2026-12-20 00:52:53.539901+01', '93278D7DA8EED247EF9E0CEA8514F8E5290936732A1787912EA21E6ADEAECD26', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (155, '348a793e-83f6-45b3-a8df-504516e737ea', '93278D7DA8EED247EF9E0CEA8514F8E5290936732A1787912EA21E6ADEAECD26', 1, '2026-12-20 00:52:53.624975+01', '2027-01-03 00:52:53.624975+01', '::1', '2026-12-20 00:52:58.965272+01', '5709B9C818458D346FBCC5DF4C6D9AEE598D01BFB94608A5691B7D58871D52AE', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (148, '835741e1-be38-433a-970f-282be0e9ad7a', '101AE2EBA0AC08F2E677972A490D59DC93831518A361F34AF522C1627DF6DF37', 1, '2026-12-20 00:42:19.670408+01', '2027-01-03 00:42:19.670408+01', '::1', '2026-12-20 00:58:33.417578+01', '90865B64A1961CEEEC6F8A46C2C51BA55A6AAD8EEAAA5604259C81BB4E7EE4BC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (154, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '9C52035EAB748A62E188F408010948AC6DD7150C92597FD1A6FD752EE8F059D7', 1, '2026-12-20 00:47:35.228947+01', '2027-01-03 00:47:35.228947+01', '::1', '2026-12-20 00:58:37.238669+01', '159F2E78D6C1DCC075A044CAF39D58ADADAB9B762C51682DD70F22E2DA0C6A84', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (158, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '159F2E78D6C1DCC075A044CAF39D58ADADAB9B762C51682DD70F22E2DA0C6A84', 1, '2026-12-20 00:58:37.242046+01', '2027-01-03 00:58:37.242046+01', '::1', '2026-12-20 01:03:09.3103+01', '3A13E58A0DF13C054CF43A705434A9625AFD60F797D039FBBCB57AD20689A181', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (159, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '3A13E58A0DF13C054CF43A705434A9625AFD60F797D039FBBCB57AD20689A181', 1, '2026-12-20 01:03:09.318709+01', '2027-01-03 01:03:09.318709+01', '::1', '2026-12-20 01:04:33.173026+01', '8CF72FB890CC0065A3AD374E8706B2D4D6F4C18D192B09F506D59203B9F128EE', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (156, '348a793e-83f6-45b3-a8df-504516e737ea', '5709B9C818458D346FBCC5DF4C6D9AEE598D01BFB94608A5691B7D58871D52AE', 1, '2026-12-20 00:52:58.971224+01', '2027-01-03 00:52:58.971224+01', '::1', '2026-12-20 23:07:59.319624+01', 'A34BC84ED210E72FF511ABB2D692BD14C8B8340C2CD4ACDEDE70959D66C49E5C', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (192, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '20F3649C098073924CDCABA57DE1319DDC66D6F5AB55888E9AF56177BCBCB121', 2, '2026-12-20 23:36:34.587337+01', '2027-01-03 23:36:34.587337+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (157, '835741e1-be38-433a-970f-282be0e9ad7a', '90865B64A1961CEEEC6F8A46C2C51BA55A6AAD8EEAAA5604259C81BB4E7EE4BC', 1, '2026-12-20 00:58:33.455052+01', '2027-01-03 00:58:33.455052+01', '::1', '2026-12-20 01:04:32.337951+01', '1E235637777DE4AC45DD72E4D939BEE1163EF45E6A4D86B4524584754D656020', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (161, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '8CF72FB890CC0065A3AD374E8706B2D4D6F4C18D192B09F506D59203B9F128EE', 1, '2026-12-20 01:04:33.176478+01', '2027-01-03 01:04:33.176478+01', '::1', '2026-12-20 01:16:19.422484+01', '0256DDB870613D24EA057F48840EC24CC15A7CD312F83B1292FE4A1DA5A4A06E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (160, '835741e1-be38-433a-970f-282be0e9ad7a', '1E235637777DE4AC45DD72E4D939BEE1163EF45E6A4D86B4524584754D656020', 1, '2026-12-20 01:04:32.342754+01', '2027-01-03 01:04:32.342754+01', '::1', '2026-12-20 01:18:57.56623+01', 'AE8503E574E0A6C600268FBF92D0383E19296EEAA82EFC543AE29FF07E833786', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (162, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '0256DDB870613D24EA057F48840EC24CC15A7CD312F83B1292FE4A1DA5A4A06E', 1, '2026-12-20 01:16:19.535923+01', '2027-01-03 01:16:19.535923+01', '::1', '2026-12-20 01:24:22.62842+01', '6D4EE5D30DC3C9517102FE345CB1C81CD02A72F763A0C511C79EBD2C022CB97B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (165, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '6D4EE5D30DC3C9517102FE345CB1C81CD02A72F763A0C511C79EBD2C022CB97B', 1, '2026-12-20 01:24:22.634011+01', '2027-01-03 01:24:22.634011+01', '::1', '2026-12-20 01:27:24.049281+01', 'E25A2A86D24867C6EBE0A6964F554A4FCAFF5E6D23CA530952F92DD021AF4DCB', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (164, '835741e1-be38-433a-970f-282be0e9ad7a', 'AE8503E574E0A6C600268FBF92D0383E19296EEAA82EFC543AE29FF07E833786', 1, '2026-12-20 01:18:57.567661+01', '2027-01-03 01:18:57.567661+01', '::1', '2026-12-20 01:29:58.699557+01', '97F183AD81A852594E3EE4BC8E22AE30D56FCE89D2C5C6858B17FCFBEECACAD0', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (166, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'E25A2A86D24867C6EBE0A6964F554A4FCAFF5E6D23CA530952F92DD021AF4DCB', 1, '2026-12-20 01:27:24.062804+01', '2027-01-03 01:27:24.062804+01', '::1', '2026-12-20 01:29:59.916328+01', '1120D0A7B828248478CB472685D67A70C759155F82EC28BB1F2C4FB28962CA5F', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (168, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '1120D0A7B828248478CB472685D67A70C759155F82EC28BB1F2C4FB28962CA5F', 1, '2026-12-20 01:29:59.918553+01', '2027-01-03 01:29:59.918553+01', '::1', '2026-12-20 01:40:41.84782+01', 'BE9A4AAB6EAB7675904F0437BD9390A7B906080F0B64B4714E537F2EFB95815F', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (167, '835741e1-be38-433a-970f-282be0e9ad7a', '97F183AD81A852594E3EE4BC8E22AE30D56FCE89D2C5C6858B17FCFBEECACAD0', 1, '2026-12-20 01:29:58.70112+01', '2027-01-03 01:29:58.70112+01', '::1', '2026-12-20 01:40:53.185556+01', 'D9E78AE50C8F8C3B3F0D12C1AC07F6DC77728609BB57E56A00C0FF3F64CCD3D4', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (170, '835741e1-be38-433a-970f-282be0e9ad7a', 'D9E78AE50C8F8C3B3F0D12C1AC07F6DC77728609BB57E56A00C0FF3F64CCD3D4', 1, '2026-12-20 01:40:53.188676+01', '2027-01-03 01:40:53.188676+01', '::1', '2026-12-20 04:07:16.064539+01', '7E88B6B0F0B4E05E364852FE78750646DD127CEBFAEC2B499C574F559F9138A0', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (169, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'BE9A4AAB6EAB7675904F0437BD9390A7B906080F0B64B4714E537F2EFB95815F', 1, '2026-12-20 01:40:41.858623+01', '2027-01-03 01:40:41.858623+01', '::1', '2026-12-20 04:07:18.660174+01', 'B38ACA26F5A7DFA241FBF08C5DF54D1A10122F98D8D0ADDFEADB6AE292A3234B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (172, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'B38ACA26F5A7DFA241FBF08C5DF54D1A10122F98D8D0ADDFEADB6AE292A3234B', 1, '2026-12-20 04:07:18.662533+01', '2027-01-03 04:07:18.662533+01', '::1', '2026-12-20 23:06:52.941912+01', '5F580A5F6A410E8D0CE7B9884ACA6D8445CEFA9697CCE6F0D366DCD8BD294C30', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (173, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '5F580A5F6A410E8D0CE7B9884ACA6D8445CEFA9697CCE6F0D366DCD8BD294C30', 1, '2026-12-20 23:06:53.245676+01', '2027-01-03 23:06:53.245676+01', '::1', '2026-12-20 23:06:56.503361+01', '99672B21626205AE22E1FE77E38D8D7680C07A7093EC654E7198897092BD8FE0', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (171, '835741e1-be38-433a-970f-282be0e9ad7a', '7E88B6B0F0B4E05E364852FE78750646DD127CEBFAEC2B499C574F559F9138A0', 1, '2026-12-20 04:07:16.082769+01', '2027-01-03 04:07:16.082769+01', '::1', '2026-12-20 23:06:56.861532+01', 'DC933FC0A0225E236A66A2BE622449BD0480F00B1689AC2257FA86484C30D208', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (163, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '98E239CE10759A2031E085C9B381FC16E8A3724002C03632F2F91E3EB3451491', NULL, '2026-12-20 01:16:23.891311+01', '2027-01-03 01:16:23.891311+01', '::1', '2026-12-20 23:07:59.620613+01', 'B2B90E252119017C196CEB2EAA994E6F5005F395BC39AD0AB656CF6F12DA21AC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (175, '835741e1-be38-433a-970f-282be0e9ad7a', 'DC933FC0A0225E236A66A2BE622449BD0480F00B1689AC2257FA86484C30D208', 1, '2026-12-20 23:06:56.865511+01', '2027-01-03 23:06:56.865511+01', '::1', '2026-12-20 23:08:08.911597+01', 'C6F8B47F128390DA2D70A94404BD88AF8FC49C677DC6DF6103564BD97A7332BC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (174, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '99672B21626205AE22E1FE77E38D8D7680C07A7093EC654E7198897092BD8FE0', 1, '2026-12-20 23:06:56.506858+01', '2027-01-03 23:06:56.506858+01', '::1', '2026-12-20 23:08:14.107848+01', 'BEC0B8F1303BECD9C9989A531A70702CA9803F07796952A4748433ACFF4D083F', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (179, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'BEC0B8F1303BECD9C9989A531A70702CA9803F07796952A4748433ACFF4D083F', 1, '2026-12-20 23:08:14.115903+01', '2027-01-03 23:08:14.115903+01', '::1', '2026-12-20 23:08:57.017485+01', '9CB7A788883BF2E8E8842FDD7C5410E44EAB6EAA1B15A50BBD9EA36E7C78807B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (180, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '9CB7A788883BF2E8E8842FDD7C5410E44EAB6EAA1B15A50BBD9EA36E7C78807B', 1, '2026-12-20 23:08:57.020381+01', '2027-01-03 23:08:57.020381+01', '::1', '2026-12-20 23:09:03.013172+01', '1632B3DDF7BB19FF39DA1017BBDD3BC004231EB378F77AEB4E89362D6B001E18', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (181, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '1632B3DDF7BB19FF39DA1017BBDD3BC004231EB378F77AEB4E89362D6B001E18', 1, '2026-12-20 23:09:03.024117+01', '2027-01-03 23:09:03.024117+01', '::1', '2026-12-20 23:15:22.935284+01', '3D730582AB2E083B40F9CA6C0DA9465D40AD3E1A578B0A633761766DFDF0DF5C', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (183, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'AE88BC28BB7CA0C7FF0A292E18712137E6705D08B5B3C531D4855EE15B1110C2', 2, '2026-12-20 23:18:54.679978+01', '2027-01-03 23:18:54.679978+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (178, '835741e1-be38-433a-970f-282be0e9ad7a', 'C6F8B47F128390DA2D70A94404BD88AF8FC49C677DC6DF6103564BD97A7332BC', 1, '2026-12-20 23:08:08.923333+01', '2027-01-03 23:08:08.923333+01', '::1', '2026-12-20 23:19:20.198948+01', '4367047BBBFFC448BB3D5954A9174C5328CA66677661A59D9095FBDE5F8C97AA', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (182, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '3D730582AB2E083B40F9CA6C0DA9465D40AD3E1A578B0A633761766DFDF0DF5C', 1, '2026-12-20 23:15:22.981167+01', '2027-01-03 23:15:22.981167+01', '::1', '2026-12-20 23:19:22.960345+01', '4F79D86C26B8CD709691D5679ECE09E73B0FD4704C08ED72C5F5CE6F8F199181', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (176, '348a793e-83f6-45b3-a8df-504516e737ea', 'A34BC84ED210E72FF511ABB2D692BD14C8B8340C2CD4ACDEDE70959D66C49E5C', 1, '2026-12-20 23:07:59.325391+01', '2027-01-03 23:07:59.325391+01', '::1', '2026-12-20 23:20:16.233089+01', 'A7715CA9D82730FC66A0DE87E38D0C7F78DBACB1FF3573A623B9869EB2EC9608', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (177, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'B2B90E252119017C196CEB2EAA994E6F5005F395BC39AD0AB656CF6F12DA21AC', NULL, '2026-12-20 23:07:59.624591+01', '2027-01-03 23:07:59.624591+01', '::1', '2026-12-20 23:20:31.447611+01', 'B5BC3328C33C339EE4A78311789297138D11453D6171389AF3088B556B1F0540', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (187, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'B5BC3328C33C339EE4A78311789297138D11453D6171389AF3088B556B1F0540', NULL, '2026-12-20 23:20:31.454739+01', '2027-01-03 23:20:31.454739+01', '::1', '2026-12-20 23:20:38.20992+01', '60EBEB6AE2490419BA3F12C9A94FF81DC400EF0571921E9E73F3BFE1E8B332BE', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (185, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '4F79D86C26B8CD709691D5679ECE09E73B0FD4704C08ED72C5F5CE6F8F199181', 1, '2026-12-20 23:19:22.964959+01', '2027-01-03 23:19:22.964959+01', '::1', '2026-12-20 23:31:51.390127+01', '416DC2DC3E8F2FFD2B6C9DCB12596F5C8094199354E08C86FB14576A6AB39BFD', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (188, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '60EBEB6AE2490419BA3F12C9A94FF81DC400EF0571921E9E73F3BFE1E8B332BE', NULL, '2026-12-20 23:20:38.214611+01', '2027-01-03 23:20:38.214611+01', '::1', '2026-12-20 23:33:48.41664+01', 'D1FAB32CCB8CFACDEA011DF6378E78271438B4FA24A9C7DF3BDB851340A97C75', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (189, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '400A0C11264E9DAD9E23DCBE3D8C2569831A9EFD55D2BBA08532A31F8CA68868', 2, '2026-12-20 23:22:01.734324+01', '2027-01-03 23:22:01.734324+01', '::1', '2026-12-20 23:37:59.209923+01', '4964F7FA76D95706A393704DB7209322DE13AA8FFB6D53928E5B06BD4EE52EB3', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (184, '835741e1-be38-433a-970f-282be0e9ad7a', '4367047BBBFFC448BB3D5954A9174C5328CA66677661A59D9095FBDE5F8C97AA', 1, '2026-12-20 23:19:20.21983+01', '2027-01-03 23:19:20.21983+01', '::1', '2026-12-20 23:38:31.67335+01', 'F3B730D4E7A8FBE1C041227C504FDA2F4CD6CCE8A288B9817A239157D63BC88E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (186, '348a793e-83f6-45b3-a8df-504516e737ea', 'A7715CA9D82730FC66A0DE87E38D0C7F78DBACB1FF3573A623B9869EB2EC9608', 1, '2026-12-20 23:20:16.235125+01', '2027-01-03 23:20:16.235125+01', '::1', '2026-12-21 00:30:44.36376+01', '6AAD1D618E5D576E2705557107E38DC479131DD57D1F148991CBED7A71A51848', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (190, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '416DC2DC3E8F2FFD2B6C9DCB12596F5C8094199354E08C86FB14576A6AB39BFD', 1, '2026-12-20 23:31:51.395368+01', '2027-01-03 23:31:51.395368+01', '::1', '2026-12-20 23:36:56.313925+01', 'FE05E9DAF133FD1680EBD389FB6AE46AC3BC0424D70061FCD62F95A76417492A', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (194, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'B9B56E767B1184D388F3B722DB147906B0E1572BAB41BE38CBCE6D10C004AF3A', 2, '2026-12-20 23:37:23.09839+01', '2027-01-03 23:37:23.09839+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (197, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'A2883158E02AB0281766DCB9AA341A55F7403A8F15C11CFA8571555D6C323AD2', 2, '2026-12-20 23:39:44.240872+01', '2027-01-03 23:39:44.240872+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (198, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '07C867D114820A8E14F1603A5DF1D7062DFBD02531A646E0721A2E33EABCD77C', 2, '2026-12-20 23:39:45.120621+01', '2027-01-03 23:39:45.120621+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (199, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '528EE2BA7114D97025A0DC6050321CC138170C536F6C4F4CF7ADCB7B73A017D7', 2, '2026-12-20 23:40:48.546866+01', '2027-01-03 23:40:48.546866+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (200, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '422E8687895F2DC037185529855A00D519CECD63BA6379490E5354116E315D46', 2, '2026-12-20 23:40:49.051893+01', '2027-01-03 23:40:49.051893+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (201, '2e5b38c5-3e76-4233-8c69-d22583e3f957', '4590B04088112F0422165A121806C128395768507905E6BF108302A7779A4045', 2, '2026-12-20 23:41:40.168632+01', '2027-01-03 23:41:40.168632+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (202, 'c8708fa3-a0a0-454d-a8e9-379f6820e2f1', 'F6B739B266E30F78572DDA077998B36F26D336F941872B1AB2221117F8E401D0', 2, '2026-12-20 23:42:22.405043+01', '2027-01-03 23:42:22.405043+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (203, 'bd241638-f794-4ea9-a9db-731d9aa1f85f', 'DE569E2CC8EB352D4E8F2FBE4C484FF7801E287DB0D75AEF75D0648822D7416F', 2, '2026-12-20 23:42:47.205864+01', '2027-01-03 23:42:47.205864+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (204, 'fc4ff593-5b2c-4f2f-8f8e-ba1f7d95c546', '7DD0C78323EE2D64327E5D5DD6AE29FB28851B74B3EE09252CCB83FDF6F7685B', 2, '2026-12-20 23:43:16.687816+01', '2027-01-03 23:43:16.687816+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (205, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', '997B1698B75886CBBBC054AC1CA81FE214F846E6293905F671A639A8A2606C12', 2, '2026-12-20 23:46:21.198672+01', '2027-01-03 23:46:21.198672+01', '::1', '2026-12-20 23:47:32.580208+01', 'AC9D77CE8CB590F1D4E1AAC83660D71362316519B75C07471144A0F9F3846E35', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (206, '9a1afa62-bc41-413a-9f66-3bfc5ab2149c', 'AC9D77CE8CB590F1D4E1AAC83660D71362316519B75C07471144A0F9F3846E35', 2, '2026-12-20 23:47:32.584937+01', '2027-01-03 23:47:32.584937+01', '::1', '2026-12-20 23:47:38.102262+01', NULL, 'logout');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (191, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'D1FAB32CCB8CFACDEA011DF6378E78271438B4FA24A9C7DF3BDB851340A97C75', NULL, '2026-12-20 23:33:48.421971+01', '2027-01-03 23:33:48.421971+01', '::1', '2026-12-20 23:50:21.861801+01', 'FC67585E162D6DBC1F84334E2CE12B76EF226D1DF1E5AFE4607E7FAB50C8E2FC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (195, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '4964F7FA76D95706A393704DB7209322DE13AA8FFB6D53928E5B06BD4EE52EB3', 2, '2026-12-20 23:37:59.213589+01', '2027-01-03 23:37:59.213589+01', '::1', '2026-12-20 23:53:36.932198+01', 'E0582188559E5FE65107DD37D38CADC508213A186C4BD931A88CC646AAFD5C3C', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (209, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'E0582188559E5FE65107DD37D38CADC508213A186C4BD931A88CC646AAFD5C3C', 2, '2026-12-20 23:53:36.942133+01', '2027-01-03 23:53:36.942133+01', '::1', '2026-12-20 23:54:41.457049+01', '69070919FD8420F2EC6BC9C778BB964020D9CC30C9791EACE0DA95AAA3025735', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (193, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'FE05E9DAF133FD1680EBD389FB6AE46AC3BC0424D70061FCD62F95A76417492A', 1, '2026-12-20 23:36:56.319863+01', '2027-01-03 23:36:56.319863+01', '::1', '2026-12-20 23:56:09.668205+01', '29FB3A6483DEAC069B4F16037AB2D2F0F0ED277EE82C3147060BCF90E5C92C28', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (211, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '29FB3A6483DEAC069B4F16037AB2D2F0F0ED277EE82C3147060BCF90E5C92C28', 1, '2026-12-20 23:56:09.682562+01', '2027-01-03 23:56:09.682562+01', '::1', '2026-12-21 00:08:13.354891+01', '7E3612EADA534FFAA4EEBEFE4A4BB68FF10EA249A9AACF21D9AD726D661996CE', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (213, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'F18897054D93B3BEE073AF01584ACA1AD493E7C8FD7324030C21F6980AA0D8E4', 2, '2026-12-21 00:08:18.131942+01', '2027-01-04 00:08:18.131942+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (210, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '69070919FD8420F2EC6BC9C778BB964020D9CC30C9791EACE0DA95AAA3025735', 2, '2026-12-20 23:54:41.464712+01', '2027-01-03 23:54:41.464712+01', '::1', '2026-12-21 00:08:39.234566+01', '4A36CB98B0FAE9A67FC9BCBFAC6A72CC3ECD460DC466E37A727720E6907587C9', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (207, '2e5b38c5-3e76-4233-8c69-d22583e3f957', '74A06D6717384C86803663574C5FFB73714D436D6104BA4C11C4EB373243FFB7', 2, '2026-12-20 23:48:06.06768+01', '2027-01-03 23:48:06.06768+01', '::1', '2026-12-21 00:14:02.431871+01', 'E6A7A2816FCF085AC753A285D61EB8F5169B2879642E2ADF08719E519026EB22', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (214, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '4A36CB98B0FAE9A67FC9BCBFAC6A72CC3ECD460DC466E37A727720E6907587C9', 2, '2026-12-21 00:08:39.239969+01', '2027-01-04 00:08:39.239969+01', '::1', '2026-12-21 00:17:05.683753+01', 'B01EE41BC8E96486D813AC96165BA8F46972F1D6B93DD7BB8EC87FEC85625F7E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (216, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'B01EE41BC8E96486D813AC96165BA8F46972F1D6B93DD7BB8EC87FEC85625F7E', 2, '2026-12-21 00:17:05.693264+01', '2027-01-04 00:17:05.693264+01', '::1', '2026-12-21 00:20:27.576462+01', '7C7EB68441AA249C00999C90C7A4690A4DAF38736B7B9F61E59728CF1F78905B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (212, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '7E3612EADA534FFAA4EEBEFE4A4BB68FF10EA249A9AACF21D9AD726D661996CE', 1, '2026-12-21 00:08:13.380148+01', '2027-01-04 00:08:13.380148+01', '::1', '2026-12-21 00:22:05.028431+01', '418A0C8D2BC79086EA76A84E8538ECE259E21E488C214083FAA41923EFE7B7EC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (208, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'FC67585E162D6DBC1F84334E2CE12B76EF226D1DF1E5AFE4607E7FAB50C8E2FC', NULL, '2026-12-20 23:50:21.867062+01', '2027-01-03 23:50:21.867062+01', '::1', '2026-12-21 00:30:45.914542+01', 'FCA1DFD391783A1FAA49AA9576BEDB51C783EFF42D1F124E368C77C475A8AEF6', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (217, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '7C7EB68441AA249C00999C90C7A4690A4DAF38736B7B9F61E59728CF1F78905B', 2, '2026-12-21 00:20:27.578741+01', '2027-01-04 00:20:27.578741+01', '::1', '2026-12-21 00:30:46.091312+01', '17946426C78FAC77A70532AEE0B399FAB0D71C11FAD39BAE4046B0091B122903', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (215, '2e5b38c5-3e76-4233-8c69-d22583e3f957', 'E6A7A2816FCF085AC753A285D61EB8F5169B2879642E2ADF08719E519026EB22', 2, '2026-12-21 00:14:02.434379+01', '2027-01-04 00:14:02.434379+01', '::1', '2026-12-21 00:30:46.146845+01', '8CEC387180A19751624951BD43960F0876373580F6B0BDE13507A579B4F3F150', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (222, '2e5b38c5-3e76-4233-8c69-d22583e3f957', '8CEC387180A19751624951BD43960F0876373580F6B0BDE13507A579B4F3F150', 2, '2026-12-21 00:30:46.148484+01', '2027-01-04 00:30:46.148484+01', '::1', '2026-12-21 00:30:46.240685+01', '48084EE1E61EBDFCBCCCFB6AFFA0E2909DF069350068AF000779FCF674832583', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (218, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '418A0C8D2BC79086EA76A84E8538ECE259E21E488C214083FAA41923EFE7B7EC', 1, '2026-12-21 00:22:05.033776+01', '2027-01-04 00:22:05.033776+01', '::1', '2026-12-21 00:31:41.093135+01', '4A3A128010B4BDAE936490D60D68BBE1C0ADF4D41F35F1A139BC4F2186CE080D', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (196, '835741e1-be38-433a-970f-282be0e9ad7a', 'F3B730D4E7A8FBE1C041227C504FDA2F4CD6CCE8A288B9817A239157D63BC88E', 1, '2026-12-20 23:38:31.675218+01', '2027-01-03 23:38:31.675218+01', '::1', '2026-12-21 00:32:04.007259+01', '23F0AC34D3043E48CF2AAAD2BFAFCF324290ACF51FD09A9762410C5C9458644B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (224, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '4A3A128010B4BDAE936490D60D68BBE1C0ADF4D41F35F1A139BC4F2186CE080D', 1, '2026-12-21 00:31:41.097083+01', '2027-01-04 00:31:41.097083+01', '::1', '2026-12-21 00:32:05.801085+01', 'FFFBA15A8CB0E559D607E6097791956855A7C48B2E5076CE5A28832E7ACB2DE5', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (226, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'FFFBA15A8CB0E559D607E6097791956855A7C48B2E5076CE5A28832E7ACB2DE5', 1, '2026-12-21 00:32:05.803593+01', '2027-01-04 00:32:05.803593+01', '::1', '2026-12-21 00:37:44.119132+01', '1EDA3A92D1F1DB1309BE1F46CC421BF65B8A01C57E0C5C5FC76C65FC12E4FA78', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (219, '348a793e-83f6-45b3-a8df-504516e737ea', '6AAD1D618E5D576E2705557107E38DC479131DD57D1F148991CBED7A71A51848', 1, '2026-12-21 00:30:44.450296+01', '2027-01-04 00:30:44.450296+01', '::1', '2026-12-21 00:39:13.726705+01', '61ECAC6A38FDBC597AE125C6723A862CF276EEA4DED761B2707E0269DD925180', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (220, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 'FCA1DFD391783A1FAA49AA9576BEDB51C783EFF42D1F124E368C77C475A8AEF6', NULL, '2026-12-21 00:30:45.926178+01', '2027-01-04 00:30:45.926178+01', '::1', '2026-12-21 00:45:29.442119+01', '20590148ADE5502DAAEA24C49B07FE3CA3214ECD9D15929AC7EC1EA697AC3116', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (221, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '17946426C78FAC77A70532AEE0B399FAB0D71C11FAD39BAE4046B0091B122903', 2, '2026-12-21 00:30:46.096572+01', '2027-01-04 00:30:46.096572+01', '::1', '2026-12-21 01:04:38.724193+01', '37E1BFB535F9B3BA2CF353B98F4836C3128362FD87394C9126FEFEA93656A684', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (227, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '1EDA3A92D1F1DB1309BE1F46CC421BF65B8A01C57E0C5C5FC76C65FC12E4FA78', 1, '2026-12-21 00:37:44.151471+01', '2027-01-04 00:37:44.151471+01', '::1', '2026-12-21 00:37:57.562621+01', '344D248D3706E0C4A9AC20DEBA0DE0576322F1814AF1C0CA02AD01C20ECEC165', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (228, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '344D248D3706E0C4A9AC20DEBA0DE0576322F1814AF1C0CA02AD01C20ECEC165', 1, '2026-12-21 00:37:57.568245+01', '2027-01-04 00:37:57.568245+01', '::1', '2026-12-21 00:38:09.638426+01', '5BCD05582BA07435F99A221E6303CC451AFBEF7134802478B97B0E84966D5A68', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (230, '348a793e-83f6-45b3-a8df-504516e737ea', '61ECAC6A38FDBC597AE125C6723A862CF276EEA4DED761B2707E0269DD925180', 1, '2026-12-21 00:39:13.739347+01', '2027-01-04 00:39:13.739347+01', '::1', '2026-12-21 00:39:21.160415+01', NULL, 'logout');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (225, '835741e1-be38-433a-970f-282be0e9ad7a', '23F0AC34D3043E48CF2AAAD2BFAFCF324290ACF51FD09A9762410C5C9458644B', 1, '2026-12-21 00:32:04.009265+01', '2027-01-04 00:32:04.009265+01', '::1', '2026-12-21 00:42:08.571042+01', '1B58CCF52E245C94D8EB67235FBB7DABA36776983913F237FF4222ABB31C2E6E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (229, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '5BCD05582BA07435F99A221E6303CC451AFBEF7134802478B97B0E84966D5A68', 1, '2026-12-21 00:38:09.642083+01', '2027-01-04 00:38:09.642083+01', '::1', '2026-12-21 00:43:58.690092+01', '461D761977351BF421C1EBB7A3708EDA020A0A5D1AC6862BB90900F76C67BF6E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (231, '835741e1-be38-433a-970f-282be0e9ad7a', '1B58CCF52E245C94D8EB67235FBB7DABA36776983913F237FF4222ABB31C2E6E', 1, '2026-12-21 00:42:08.585991+01', '2027-01-04 00:42:08.585991+01', '::1', '2026-12-21 00:44:41.479874+01', '254A298C3F63371307C0816199EA9CC201EF44FF8F3C665DA20B3B9F3857472C', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (233, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '461D761977351BF421C1EBB7A3708EDA020A0A5D1AC6862BB90900F76C67BF6E', 1, '2026-12-21 00:43:58.693051+01', '2027-01-04 00:43:58.693051+01', '::1', '2026-12-21 00:44:49.409151+01', '80BC3413F5D11F1619448564F8340363C7FF07F2CF7A9C46A95CDE4056860C69', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (235, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '80BC3413F5D11F1619448564F8340363C7FF07F2CF7A9C46A95CDE4056860C69', 1, '2026-12-21 00:44:49.411908+01', '2027-01-04 00:44:49.411908+01', '::1', '2026-12-21 00:44:58.530821+01', 'D15B57B0E1030073934F3368E47D51A5CF6AF4D2CFDCE0CB65F833624C0BFF7B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (237, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '20590148ADE5502DAAEA24C49B07FE3CA3214ECD9D15929AC7EC1EA697AC3116', NULL, '2026-12-21 00:45:29.445984+01', '2027-01-04 00:45:29.445984+01', '::1', '2026-12-21 00:45:39.397688+01', NULL, 'logout');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (236, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'D15B57B0E1030073934F3368E47D51A5CF6AF4D2CFDCE0CB65F833624C0BFF7B', 1, '2026-12-21 00:44:58.541434+01', '2027-01-04 00:44:58.541434+01', '::1', '2026-12-21 00:59:45.359738+01', 'E7A248852C7ED91EC6CEF5DD7C013FDA27A7F7FFA4FEBB488FC0046405FE056D', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (240, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '28A2BD8768519F8C803FC60EEB06C703EB0A7B24AE727812CBA1021CEE92FC4C', 1, '2026-12-21 01:00:37.585503+01', '2027-01-04 01:00:37.585503+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (241, '835741e1-be38-433a-970f-282be0e9ad7a', 'EF24288D255F9E21D913F6391B7AAA7799FB9D3330F5855643D2EFFDF4576D93', 1, '2026-12-21 01:00:53.703796+01', '2027-01-04 01:00:53.703796+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (242, '348a793e-83f6-45b3-a8df-504516e737ea', '34E70D04FABF17FAC0055C4D86FA6894566B57F2B08702D5531D78B0DA19BF08', 1, '2026-12-21 01:01:16.076044+01', '2027-01-04 01:01:16.076044+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (239, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'E7A248852C7ED91EC6CEF5DD7C013FDA27A7F7FFA4FEBB488FC0046405FE056D', 1, '2026-12-21 00:59:45.376527+01', '2027-01-04 00:59:45.376527+01', '::1', '2026-12-21 01:01:27.110241+01', '411B1C559351D5E6B8722976533F9EC0A0D48D17DE6A63979945CA966620157E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (234, '835741e1-be38-433a-970f-282be0e9ad7a', '254A298C3F63371307C0816199EA9CC201EF44FF8F3C665DA20B3B9F3857472C', 1, '2026-12-21 00:44:41.481635+01', '2027-01-04 00:44:41.481635+01', '::1', '2026-12-21 01:03:38.547789+01', 'ADB1C274557F6F1FB65D88026B2426BA8C10E57FA99B216A0AF32BF4794A5E97', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (243, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '411B1C559351D5E6B8722976533F9EC0A0D48D17DE6A63979945CA966620157E', 1, '2026-12-21 01:01:27.118738+01', '2027-01-04 01:01:27.118738+01', '::1', '2026-12-21 01:03:42.482367+01', 'D734F981F27CBBF49164AF3B3BAD17F238E942BD4CBE4D6CD4B1476DF89CE223', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (245, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'D734F981F27CBBF49164AF3B3BAD17F238E942BD4CBE4D6CD4B1476DF89CE223', 1, '2026-12-21 01:03:42.484612+01', '2027-01-04 01:03:42.484612+01', '::1', '2026-12-21 01:03:49.40748+01', '3BE008EB7AAC069BC5CEC8F3FC4CD6B486F8C3C07CE90FA249A5DDA26E0BE5EA', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (246, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '3BE008EB7AAC069BC5CEC8F3FC4CD6B486F8C3C07CE90FA249A5DDA26E0BE5EA', 1, '2026-12-21 01:03:49.410069+01', '2027-01-04 01:03:49.410069+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (238, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '8F56817D8473C14E990C731877AECEF67BC11925B39A61E99EBD22D61FFDFB70', 1, '2026-12-21 00:46:37.43854+01', '2027-01-04 00:46:37.43854+01', '::1', '2026-12-21 01:03:56.634756+01', '64243C09285AF7C99E6F5B5775A6AA7F2C86CE3093A8BDD215EE6F5ACB4A9F06', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (247, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '64243C09285AF7C99E6F5B5775A6AA7F2C86CE3093A8BDD215EE6F5ACB4A9F06', 1, '2026-12-21 01:03:56.636447+01', '2027-01-04 01:03:56.636447+01', '::1', '2026-12-21 01:04:11.6088+01', '05A0103C12E6255EBD12BD772AC5650A78E392268394A6C86790C40EB7EEFB8B', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (232, '835741e1-be38-433a-970f-282be0e9ad7a', 'FD6B1F1124E2EE031A35F6D344C10ABFB187D5B52176B47EC718537F825127F3', 1, '2026-12-21 00:43:11.687391+01', '2027-01-04 00:43:11.687391+01', '::1', '2026-12-21 01:04:23.150787+01', '26E1475EDB45D2D032FDDC1418AD6A7FA388B0742915772330E5CA4389E85CA8', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (223, '2e5b38c5-3e76-4233-8c69-d22583e3f957', '48084EE1E61EBDFCBCCCFB6AFFA0E2909DF069350068AF000779FCF674832583', 2, '2026-12-21 00:30:46.24589+01', '2027-01-04 00:30:46.24589+01', '::1', '2026-12-21 01:04:40.060402+01', '8DF4BD85A72EB9BF7562CAD581486105E9066B4DC4B3F86A2A1863F76916D3DB', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (251, '2e5b38c5-3e76-4233-8c69-d22583e3f957', '8DF4BD85A72EB9BF7562CAD581486105E9066B4DC4B3F86A2A1863F76916D3DB', 2, '2026-12-21 01:04:40.062261+01', '2027-01-04 01:04:40.062261+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (248, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '05A0103C12E6255EBD12BD772AC5650A78E392268394A6C86790C40EB7EEFB8B', 1, '2026-12-21 01:04:11.614883+01', '2027-01-04 01:04:11.614883+01', '::1', '2026-12-21 01:05:08.126424+01', 'DC04E685A21F80D223D5EE0A21D795D2947A235304F30FE73CFF401873484A39', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (252, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'DC04E685A21F80D223D5EE0A21D795D2947A235304F30FE73CFF401873484A39', 1, '2026-12-21 01:05:08.130699+01', '2027-01-04 01:05:08.130699+01', '::1', '2026-12-21 01:05:16.365849+01', '0A437F2C9CECFB0949F9115486132A7725318486BA71C4825B4FE8AFB0825041', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (253, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '0A437F2C9CECFB0949F9115486132A7725318486BA71C4825B4FE8AFB0825041', 1, '2026-12-21 01:05:16.372008+01', '2027-01-04 01:05:16.372008+01', '::1', '2026-12-21 01:05:21.798773+01', '388CCC214690ACE6B6278ED2127BD9AA43D00719E0DE51E223B03967F4C26E96', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (254, '57c5a2d3-e778-4dcf-9ad5-df576827e078', '388CCC214690ACE6B6278ED2127BD9AA43D00719E0DE51E223B03967F4C26E96', 1, '2026-12-21 01:05:21.801608+01', '2027-01-04 01:05:21.801608+01', '::1', '2026-12-21 01:05:24.557257+01', NULL, 'logout');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (250, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '37E1BFB535F9B3BA2CF353B98F4836C3128362FD87394C9126FEFEA93656A684', 2, '2026-12-21 01:04:38.726446+01', '2027-01-04 01:04:38.726446+01', '::1', '2026-12-21 01:10:08.155206+01', 'C36CAF09609CD318F6D829BA71B0A8AA889CEC4A471E4F9074A6E8567829209A', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (244, '835741e1-be38-433a-970f-282be0e9ad7a', 'ADB1C274557F6F1FB65D88026B2426BA8C10E57FA99B216A0AF32BF4794A5E97', 1, '2026-12-21 01:03:38.550366+01', '2027-01-04 01:03:38.550366+01', '::1', '2026-12-21 01:10:08.217531+01', '6B9E2FFC3815F5FB6951B65666DD7DEDD7028A35138E6D86418C25FABC38F3C4', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (257, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'C36CAF09609CD318F6D829BA71B0A8AA889CEC4A471E4F9074A6E8567829209A', 2, '2026-12-21 01:10:08.270904+01', '2027-01-04 01:10:08.270904+01', '::1', '2026-12-21 01:12:34.362746+01', 'EA320AF053749415ADCE254B8F4B8327949D145CB7903CA2B333FC78BD81D9CC', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (258, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'EA320AF053749415ADCE254B8F4B8327949D145CB7903CA2B333FC78BD81D9CC', 2, '2026-12-21 01:12:34.366907+01', '2027-01-04 01:12:34.366907+01', '::1', '2026-12-21 01:13:48.382893+01', '81C60CB2162806B6E76DDE999E6DB4F9BF69E7056A42EB745F74ECE9CE03ABAA', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (249, '835741e1-be38-433a-970f-282be0e9ad7a', '26E1475EDB45D2D032FDDC1418AD6A7FA388B0742915772330E5CA4389E85CA8', 1, '2026-12-21 01:04:23.15184+01', '2027-01-04 01:04:23.15184+01', '::1', '2026-12-21 01:19:24.854854+01', '6BAC2076857A5A00EEE2EA955396D3A2BD704AADBB697FD04F7C4A5EDC3196B7', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (256, '835741e1-be38-433a-970f-282be0e9ad7a', '6B9E2FFC3815F5FB6951B65666DD7DEDD7028A35138E6D86418C25FABC38F3C4', 1, '2026-12-21 01:10:08.270904+01', '2027-01-04 01:10:08.270904+01', '::1', '2026-12-21 01:19:34.789911+01', '2C15946EAEBFBF591F4EB2FEBF421F9DFDFBDCACBF7D98B5406EFD1BFE9D6EFB', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (259, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '81C60CB2162806B6E76DDE999E6DB4F9BF69E7056A42EB745F74ECE9CE03ABAA', 2, '2026-12-21 01:13:48.385521+01', '2027-01-04 01:13:48.385521+01', '::1', '2026-12-21 01:19:24.00512+01', 'C933334321921AD7F21D4A6A3C570D28FC5DD944FFB33930E8F66072A7AB8A71', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (255, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '330CB318493EA4B82E3E9CD8DD046A09BE61530EFA8F08D051B2DE1D57B1BF25', NULL, '2026-12-21 01:05:26.523823+01', '2027-01-04 01:05:26.523823+01', '::1', '2026-12-21 01:19:24.919624+01', '41E2D7833C4189E21BEBD95BE0592FB8D88DA6A261D0A6875C0E5E1B07B5A853', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (261, '835741e1-be38-433a-970f-282be0e9ad7a', '6BAC2076857A5A00EEE2EA955396D3A2BD704AADBB697FD04F7C4A5EDC3196B7', 1, '2026-12-21 01:19:24.859465+01', '2027-01-04 01:19:24.859465+01', '::1', '2026-12-21 01:19:25.234592+01', '721AA6FE9F89415B02D95930F94D4762387FAB2420F5EEEDB2751443376A6881', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (263, '835741e1-be38-433a-970f-282be0e9ad7a', '721AA6FE9F89415B02D95930F94D4762387FAB2420F5EEEDB2751443376A6881', 1, '2026-12-21 01:19:25.266104+01', '2027-01-04 01:19:25.266104+01', '::1', '2026-12-21 02:45:10.300839+01', 'B8FE277985337EE606133A0A072FFDE48D59EADC27C80296D0B4ABFBB0FE0E05', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (262, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '41E2D7833C4189E21BEBD95BE0592FB8D88DA6A261D0A6875C0E5E1B07B5A853', NULL, '2026-12-21 01:19:24.922983+01', '2027-01-04 01:19:24.922983+01', '::1', '2026-12-21 02:45:10.738221+01', '47F1DB8096D33CF0EF3651A33BB84A480F4670D6936F5D951B594B549526070E', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (266, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '47F1DB8096D33CF0EF3651A33BB84A480F4670D6936F5D951B594B549526070E', NULL, '2026-12-21 02:45:10.74108+01', '2027-01-04 02:45:10.74108+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (260, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'C933334321921AD7F21D4A6A3C570D28FC5DD944FFB33930E8F66072A7AB8A71', 2, '2026-12-21 01:19:24.324762+01', '2027-01-04 01:19:24.324762+01', '::1', '2026-12-21 02:45:10.803313+01', 'AE38B22F87DD4017A4EA1BE4E66C9DE9F415851E2F1D94E11DF3929C7EBF4DA9', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (267, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'AE38B22F87DD4017A4EA1BE4E66C9DE9F415851E2F1D94E11DF3929C7EBF4DA9', 2, '2026-12-21 02:45:10.806832+01', '2027-01-04 02:45:10.806832+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (265, '835741e1-be38-433a-970f-282be0e9ad7a', 'B8FE277985337EE606133A0A072FFDE48D59EADC27C80296D0B4ABFBB0FE0E05', 1, '2026-12-21 02:45:10.324705+01', '2027-01-04 02:45:10.324705+01', '::1', '2026-12-21 02:45:13.513355+01', '1840436ACB58738068771FB64D944B142CD202696569009137D098AF94FF0400', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (268, '835741e1-be38-433a-970f-282be0e9ad7a', '1840436ACB58738068771FB64D944B142CD202696569009137D098AF94FF0400', 1, '2026-12-21 02:45:13.517365+01', '2027-01-04 02:45:13.517365+01', '::1', NULL, NULL, NULL);
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (264, '835741e1-be38-433a-970f-282be0e9ad7a', '2C15946EAEBFBF591F4EB2FEBF421F9DFDFBDCACBF7D98B5406EFD1BFE9D6EFB', 1, '2026-12-21 01:19:34.792549+01', '2027-01-04 01:19:34.792549+01', '::1', '2026-12-21 02:45:23.545865+01', '87030F6090744B13D28738F4DE457367EC7D8AEBB3532937760CC86C71F9C7FB', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (269, '835741e1-be38-433a-970f-282be0e9ad7a', '87030F6090744B13D28738F4DE457367EC7D8AEBB3532937760CC86C71F9C7FB', 1, '2026-12-21 02:45:23.547661+01', '2027-01-04 02:45:23.547661+01', '::1', '2026-12-21 02:50:20.438013+01', '86F9B03B93F8303F6F64205ED415CC226C72CBF3069049A63CC01316AA3A0569', 'rotated');
+INSERT INTO public."RefreshTokens" ("Id", "UserId", "TokenHash", "StoreId", "CreatedAt", "ExpiresAt", "CreatedByIp", "RevokedAt", "ReplacedByTokenHash", "RevokedReason") VALUES (270, '835741e1-be38-433a-970f-282be0e9ad7a', '86F9B03B93F8303F6F64205ED415CC226C72CBF3069049A63CC01316AA3A0569', 1, '2026-12-21 02:50:20.443291+01', '2027-01-04 02:50:20.443291+01', '::1', NULL, NULL, NULL);
 
 
 --
--- Data for Name: StockMovements; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: StaffInvitations; Type: TABLE DATA; Schema: public; Owner: postgres
+--
+
+
+
+--
+-- Data for Name: StockMovements; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, 1, NULL, NULL, 'In', 12, 12, 'Stock initial', NULL, '2026-12-17 22:48:35.233217+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-17 22:48:35.233217+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
@@ -906,24 +2530,1278 @@ INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLab
 INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (43, 2, NULL, NULL, 'In', 1, 15, 'Retour — commande #1011', '#1011', '2026-12-19 19:14:46.12394+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:14:46.12394+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (44, 21, 14, 'blanc', 'Out', -1, 6, 'Vente — commande #1014', '#1014', '2026-12-19 19:18:17.75095+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:18:17.75095+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (45, 21, 14, 'blanc', 'In', 1, 7, 'Retour — commande #1014', '#1014', '2026-12-19 19:24:10.868505+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-19 19:24:10.868505+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (46, 18, 12, 'brown steel watch', 'Out', -1, 3, 'Vente — commande #1010', '#1010', '2026-12-20 01:03:40.306258+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:40.306258+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (47, 18, 12, 'brown steel watch', 'Out', -1, 2, 'Vente — commande #1009', '#1009', '2026-12-20 01:03:43.043347+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:03:43.043347+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (48, 4, NULL, NULL, 'Out', -3, 15, 'Vente — commande #1015', '#1015', '2026-12-20 01:26:47.356338+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 01:26:47.356338+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (49, 24, NULL, NULL, 'In', 16, 16, 'Stock initial', NULL, '2026-12-20 23:18:56.297148+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:56.297148+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (50, 25, NULL, NULL, 'In', 12, 12, 'Stock initial', NULL, '2026-12-20 23:18:57.538939+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:57.538939+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (51, 26, NULL, NULL, 'In', 9, 9, 'Stock initial', NULL, '2026-12-20 23:18:57.857502+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:57.857502+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (52, 27, NULL, NULL, 'In', 11, 11, 'Stock initial', NULL, '2026-12-20 23:18:58.224041+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:58.224041+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (53, 28, NULL, NULL, 'In', 23, 23, 'Stock initial', NULL, '2026-12-20 23:18:58.578426+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:58.578426+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (54, 29, NULL, NULL, 'In', 11, 11, 'Stock initial', NULL, '2026-12-20 23:18:58.907951+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:58.907951+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (55, 30, NULL, NULL, 'In', 7, 7, 'Stock initial', NULL, '2026-12-20 23:18:59.367017+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:59.367017+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (56, 31, NULL, NULL, 'In', 15, 15, 'Stock initial', NULL, '2026-12-20 23:18:59.749783+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:18:59.749783+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (57, 32, NULL, NULL, 'In', 21, 21, 'Stock initial', NULL, '2026-12-20 23:19:00.056457+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:19:00.056457+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (58, 33, NULL, NULL, 'In', 5, 5, 'Stock initial', NULL, '2026-12-20 23:19:00.389784+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:19:00.389784+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (59, 33, 18, 'red', 'Adjustment', 5, 5, 'Stock du produit attribué à sa première variante', NULL, '2026-12-20 23:23:40.481154+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:23:40.481154+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (60, 33, 19, 'blue', 'In', 10, 10, 'Réception fournisseur', NULL, '2026-12-20 23:24:53.006812+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:24:53.006812+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (61, 33, 20, 'jaune', 'In', 11, 11, 'Retour client', NULL, '2026-12-20 23:25:11.171671+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:25:11.171671+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (62, 29, 21, 'argent', 'Adjustment', 11, 11, 'Stock du produit attribué à sa première variante', NULL, '2026-12-20 23:27:33.385702+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:27:33.385702+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (63, 29, 22, 'gold', 'In', 9, 9, 'Stock initial', NULL, '2026-12-20 23:27:49.581271+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:27:49.581271+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (64, 33, 19, 'blue', 'Out', -2, 8, 'Vente — commande #1022', '#1022', '2026-12-20 23:49:14.865564+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:14.865564+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (65, 33, 20, 'jaune', 'Out', -1, 10, 'Vente — commande #1022', '#1022', '2026-12-20 23:49:14.88022+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:14.88022+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (66, 26, NULL, NULL, 'Out', -1, 8, 'Vente — commande #1022', '#1022', '2026-12-20 23:49:14.906627+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:14.906627+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (67, 27, NULL, NULL, 'Out', -1, 10, 'Vente — commande #1021', '#1021', '2026-12-20 23:49:30.096677+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:30.096677+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (68, 30, NULL, NULL, 'Out', -1, 6, 'Vente — commande #1020', '#1020', '2026-12-20 23:49:32.6578+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:32.6578+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (69, 31, NULL, NULL, 'Out', -1, 14, 'Vente — commande #1020', '#1020', '2026-12-20 23:49:32.673489+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:32.673489+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (70, 28, NULL, NULL, 'Out', -1, 22, 'Vente — commande #1019', '#1019', '2026-12-20 23:49:39.202542+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:39.202542+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (71, 29, 21, 'argent', 'Out', -1, 10, 'Vente — commande #1019', '#1019', '2026-12-20 23:49:39.214175+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:39.214175+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (72, 26, NULL, NULL, 'Out', -1, 7, 'Vente — commande #1018', '#1018', '2026-12-20 23:49:45.251086+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:45.251086+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (73, 27, NULL, NULL, 'Out', -1, 9, 'Vente — commande #1018', '#1018', '2026-12-20 23:49:45.262212+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:45.262212+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (74, 24, NULL, NULL, 'Out', -1, 15, 'Vente — commande #1017', '#1017', '2026-12-20 23:49:47.721558+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:47.721558+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (75, 25, NULL, NULL, 'Out', -1, 11, 'Vente — commande #1017', '#1017', '2026-12-20 23:49:47.777607+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:49:47.777607+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (76, 34, 23, 'Unique / Doré', 'In', 8, 8, 'Stock initial', NULL, '2026-12-21 00:08:18.695871+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:18.695871+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (77, 34, 24, 'L / Argenté', 'In', 14, 14, 'Stock initial', NULL, '2026-12-21 00:08:18.791509+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:18.791509+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (78, 35, 25, 'Noir / Laiton', 'In', 14, 14, 'Stock initial', NULL, '2026-12-21 00:08:19.149762+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.149762+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (79, 35, 26, 'Rose gold / Argent 925', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:19.17555+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.17555+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (80, 36, 27, 'Doré', 'In', 18, 18, 'Stock initial', NULL, '2026-12-21 00:08:19.415801+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.415801+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (81, 36, 28, 'Argenté', 'In', 3, 3, 'Stock initial', NULL, '2026-12-21 00:08:19.436948+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.436948+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (82, 37, 29, 'Doré', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:19.563335+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.563335+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (83, 37, 30, 'Argenté', 'In', 15, 15, 'Stock initial', NULL, '2026-12-21 00:08:19.578022+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.578022+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (87, 38, 34, 'Blanc', 'In', 13, 13, 'Stock initial', NULL, '2026-12-21 00:08:19.810536+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.810536+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (88, 39, 35, 'M / Bronze', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:20.031659+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.031659+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (92, 40, 39, 'Noir / Acier inoxydable', 'In', 10, 10, 'Stock initial', NULL, '2026-12-21 00:08:20.299848+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.299848+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (93, 41, 40, 'Blanc', 'In', 5, 5, 'Stock initial', NULL, '2026-12-21 00:08:20.484648+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.484648+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (97, 42, 44, 'Rose gold', 'In', 15, 15, 'Stock initial', NULL, '2026-12-21 00:08:20.759859+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.759859+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (101, 43, 48, 'Noir', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:21.007925+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.007925+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (102, 44, 49, 'Blanc / Cuir', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:21.300955+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.300955+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (106, 45, 53, 'Bronze', 'In', 5, 5, 'Stock initial', NULL, '2026-12-21 00:08:21.655538+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.655538+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (110, 46, 57, 'Argenté', 'In', 5, 5, 'Stock initial', NULL, '2026-12-21 00:08:21.95227+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.95227+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (111, 47, 58, 'M / Doré', 'In', 10, 10, 'Stock initial', NULL, '2026-12-21 00:08:22.131003+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.131003+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (84, 37, 31, 'Blanc', 'In', 15, 15, 'Stock initial', NULL, '2026-12-21 00:08:19.611561+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.611561+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (85, 38, 32, 'Bronze', 'In', 10, 10, 'Stock initial', NULL, '2026-12-21 00:08:19.774569+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.774569+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (89, 39, 36, 'Unique / Doré', 'In', 6, 6, 'Stock initial', NULL, '2026-12-21 00:08:20.049801+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.049801+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (94, 41, 41, 'Rouge', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:20.505348+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.505348+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (98, 42, 45, 'Noir', 'In', 12, 12, 'Stock initial', NULL, '2026-12-21 00:08:20.780595+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.780595+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (99, 43, 46, 'Rouge', 'In', 20, 20, 'Stock initial', NULL, '2026-12-21 00:08:20.971116+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.971116+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (103, 44, 50, 'Bronze / Acier inoxydable', 'In', 14, 14, 'Stock initial', NULL, '2026-12-21 00:08:21.318959+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.318959+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (107, 45, 54, 'Rose gold', 'In', 18, 18, 'Stock initial', NULL, '2026-12-21 00:08:21.673241+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.673241+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (108, 46, 55, 'Noir', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:21.917133+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.917133+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (112, 47, 59, 'Unique / Argenté', 'In', 9, 9, 'Stock initial', NULL, '2026-12-21 00:08:22.146893+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:22.146893+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (86, 38, 33, 'Noir', 'In', 7, 7, 'Stock initial', NULL, '2026-12-21 00:08:19.790727+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:19.790727+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (90, 39, 37, 'S / Rouge', 'In', 8, 8, 'Stock initial', NULL, '2026-12-21 00:08:20.069484+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.069484+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (91, 40, 38, 'Doré / Argent 925', 'In', 11, 11, 'Stock initial', NULL, '2026-12-21 00:08:20.279661+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.279661+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (95, 41, 42, 'Rose gold', 'In', 13, 13, 'Stock initial', NULL, '2026-12-21 00:08:20.521839+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.521839+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (96, 42, 43, 'Argenté', 'In', 3, 3, 'Stock initial', NULL, '2026-12-21 00:08:20.735077+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.735077+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (100, 43, 47, 'Beige', 'In', 17, 17, 'Stock initial', NULL, '2026-12-21 00:08:20.989032+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:20.989032+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (104, 44, 51, 'Noir / Perles', 'In', 5, 5, 'Stock initial', NULL, '2026-12-21 00:08:21.348703+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.348703+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (105, 45, 52, 'Noir', 'In', 17, 17, 'Stock initial', NULL, '2026-12-21 00:08:21.627569+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.627569+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (109, 46, 56, 'Rose gold', 'In', 17, 17, 'Stock initial', NULL, '2026-12-21 00:08:21.937135+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:08:21.937135+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (113, 24, NULL, NULL, 'Out', -1, 14, 'Vente — commande #1009', '#1009', '2026-12-21 00:17:23.17581+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:23.17581+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (114, 25, NULL, NULL, 'Out', -1, 10, 'Vente — commande #1009', '#1009', '2026-12-21 00:17:23.195151+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:23.195151+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (115, 28, NULL, NULL, 'Out', -1, 21, 'Vente — commande #1007', '#1007', '2026-12-21 00:17:30.139777+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:30.139777+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (116, 29, 21, 'argent', 'Out', -1, 9, 'Vente — commande #1007', '#1007', '2026-12-21 00:17:30.158663+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:30.158663+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (117, 26, NULL, NULL, 'Out', -1, 6, 'Vente — commande #1006', '#1006', '2026-12-21 00:17:38.5049+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:38.5049+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (118, 27, NULL, NULL, 'Out', -1, 8, 'Vente — commande #1006', '#1006', '2026-12-21 00:17:38.521202+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:38.521202+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (119, 24, NULL, NULL, 'Out', -1, 13, 'Vente — commande #1005', '#1005', '2026-12-21 00:17:41.526583+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:41.526583+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (120, 25, NULL, NULL, 'Out', -1, 9, 'Vente — commande #1005', '#1005', '2026-12-21 00:17:41.540062+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:41.540062+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (121, 30, NULL, NULL, 'Out', -1, 5, 'Vente — commande #1012', '#1012', '2026-12-21 00:17:48.111757+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:48.111757+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (122, 31, NULL, NULL, 'Out', -1, 13, 'Vente — commande #1012', '#1012', '2026-12-21 00:17:48.119639+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:48.119639+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (123, 26, NULL, NULL, 'Out', -1, 5, 'Vente — commande #1014', '#1014', '2026-12-21 00:17:55.472681+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:55.472681+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (124, 27, NULL, NULL, 'Out', -1, 7, 'Vente — commande #1014', '#1014', '2026-12-21 00:17:55.488307+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:17:55.488307+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (125, 28, NULL, NULL, 'Out', -1, 20, 'Vente — commande #1003', '#1003', '2026-12-21 00:18:06.631181+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:06.631181+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (126, 29, 21, 'argent', 'Out', -1, 8, 'Vente — commande #1003', '#1003', '2026-12-21 00:18:06.649998+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:06.649998+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (127, 28, NULL, NULL, 'Out', -1, 19, 'Vente — commande #1015', '#1015', '2026-12-21 00:18:22.024089+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:22.024089+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (128, 29, 21, 'argent', 'Out', -1, 7, 'Vente — commande #1015', '#1015', '2026-12-21 00:18:22.032528+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:18:22.032528+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (129, 46, 55, 'Noir', 'Out', -1, 8, 'Vente — commande #1023', '#1023', '2026-12-21 00:20:11.672971+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:11.672971+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (130, 43, 46, 'Rouge', 'Out', -1, 19, 'Vente — commande #1023', '#1023', '2026-12-21 00:20:11.68775+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:11.68775+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (131, 34, 23, 'Unique / Doré', 'Out', -1, 7, 'Vente — commande #1023', '#1023', '2026-12-21 00:20:11.69916+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:11.69916+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (132, 28, NULL, NULL, 'Out', -1, 18, 'Vente — commande #1023', '#1023', '2026-12-21 00:20:11.706381+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-21 00:20:11.706381+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 2);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (133, 20, NULL, NULL, 'Out', -1, 6, 'Vente — commande #1023', '#1023', '2026-12-21 01:01:49.044554+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:49.044554+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (134, 9, 1, 'M / bleu', 'Out', -1, 7, 'Vente — commande #1023', '#1023', '2026-12-21 01:01:49.058856+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:49.058856+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (135, 8, NULL, NULL, 'Out', -1, 6, 'Vente — commande #1022', '#1022', '2026-12-21 01:01:55.403276+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:55.403276+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (136, 15, 4, 'M / gold, white dial, black leather', 'Out', -1, 5, 'Vente — commande #1022', '#1022', '2026-12-21 01:01:55.412897+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:01:55.412897+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (137, 12, NULL, NULL, 'Out', -1, 5, 'Vente — commande #1021', '#1021', '2026-12-21 01:02:00.80823+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:00.80823+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (138, 20, NULL, NULL, 'Out', -1, 5, 'Vente — commande #1021', '#1021', '2026-12-21 01:02:00.812832+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:00.812832+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (139, 15, 5, 'L / gold, cream dial, brown leather', 'Out', -1, 6, 'Vente — commande #1020', '#1020', '2026-12-21 01:02:09.428475+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:09.428475+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (140, 4, NULL, NULL, 'Out', -1, 14, 'Vente — commande #1020', '#1020', '2026-12-21 01:02:09.439977+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:09.439977+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (141, 7, 17, 'maron', 'Out', -1, 13, 'Vente — commande #1019', '#1019', '2026-12-21 01:02:14.663069+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:14.663069+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (142, 20, NULL, NULL, 'Out', -1, 4, 'Vente — commande #1019', '#1019', '2026-12-21 01:02:14.667083+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:14.667083+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (143, 18, 11, 'brown leather strap', 'Out', -1, 14, 'Vente — commande #1018', '#1018', '2026-12-21 01:02:21.644305+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:21.644305+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (144, 2, NULL, NULL, 'Out', -1, 14, 'Vente — commande #1018', '#1018', '2026-12-21 01:02:21.651325+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:21.651325+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (145, 9, 1, 'M / bleu', 'Out', -1, 6, 'Vente — commande #1016', '#1016', '2026-12-21 01:02:28.489503+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:28.489503+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (146, 23, NULL, NULL, 'Out', -1, 1, 'Vente — commande #1016', '#1016', '2026-12-21 01:02:28.4989+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:28.4989+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (147, 17, 9, 'rose gold', 'Out', -1, 6, 'Vente — commande #1017', '#1017', '2026-12-21 01:02:33.411918+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:33.411918+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (148, 7, 15, 'black', 'Out', -1, 24, 'Vente — commande #1017', '#1017', '2026-12-21 01:02:33.417245+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:33.417245+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (150, 23, NULL, NULL, 'In', 447, 448, NULL, NULL, '2026-12-21 01:03:04.761913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:03:04.761913+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (149, 7, 16, 'rouge', 'In', 44, 44, NULL, NULL, '2026-12-21 01:02:57.57087+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:02:57.57087+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
+INSERT INTO public."StockMovements" ("Id", "ProductId", "VariantId", "VariantLabel", "Type", "Quantity", "StockAfter", "Reason", "Reference", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (151, 15, 4, 'M / gold, white dial, black leather', 'In', 47, 52, NULL, NULL, '2026-12-21 01:03:09.560755+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-21 01:03:09.560755+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1);
 
 
 --
--- Data for Name: StoreMembers; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: StoreMembers; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."StoreMembers" ("Id", "UserId", "Role", "Status", "InvitedAt", "JoinedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, '57c5a2d3-e778-4dcf-9ad5-df576827e078', 'Owner', 'Active', NULL, '2026-12-17 19:00:50.769695+01', '2026-12-17 19:00:51.121066+01', NULL, '2026-12-17 19:00:51.121066+01', NULL, 1);
+INSERT INTO public."StoreMembers" ("Id", "UserId", "Role", "Status", "InvitedAt", "JoinedAt", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (2, '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', 'Owner', 'Active', NULL, '2026-12-20 23:18:53.855528+01', '2026-12-20 23:18:54.606816+01', NULL, '2026-12-20 23:18:54.606816+01', NULL, 2);
 
 
 --
--- Data for Name: Subscriptions; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: StoreVisits; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
-INSERT INTO public."Subscriptions" ("Id", "PlanId", "BillingPeriod", "Status", "TrialEndsAt", "StartsAt", "EndsAt", "AmountPaid", "ConfirmedByUserId", "ConfirmedAt", "PaymentNote", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId") VALUES (1, NULL, NULL, 'Trial', '2026-12-31 19:00:50.769695+01', NULL, NULL, NULL, NULL, NULL, NULL, '2026-12-17 19:00:51.121079+01', NULL, '2026-12-17 19:00:51.121079+01', NULL, 1);
+INSERT INTO public."StoreVisits" ("Id", "StoreId", "VisitorId", "Day", "FirstSeenAt", "LastSeenAt", "PageViews") VALUES (94, 1, 'f7d67d37-8ad0-41ed-99f0-4599d9ea978c', '2026-12-21', '2026-12-21 00:30:44.831438+01', '2026-12-21 02:45:13.353745+01', 17);
+INSERT INTO public."StoreVisits" ("Id", "StoreId", "VisitorId", "Day", "FirstSeenAt", "LastSeenAt", "PageViews") VALUES (97, 1, 'fac34fc7-19be-48ea-9d10-e7751464fcfa', '2026-12-21', '2026-12-21 00:32:04.096234+01', '2026-12-21 02:50:20.632027+01', 12);
+INSERT INTO public."StoreVisits" ("Id", "StoreId", "VisitorId", "Day", "FirstSeenAt", "LastSeenAt", "PageViews") VALUES (30, 2, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-20', '2026-12-20 23:45:14.157318+01', '2026-12-20 23:54:34.590055+01', 46);
+INSERT INTO public."StoreVisits" ("Id", "StoreId", "VisitorId", "Day", "FirstSeenAt", "LastSeenAt", "PageViews") VALUES (1, 1, 'f7d67d37-8ad0-41ed-99f0-4599d9ea978c', '2026-12-20', '2026-12-20 00:28:18.198908+01', '2026-12-20 23:20:16.42918+01', 12);
+INSERT INTO public."StoreVisits" ("Id", "StoreId", "VisitorId", "Day", "FirstSeenAt", "LastSeenAt", "PageViews") VALUES (4, 1, 'fac34fc7-19be-48ea-9d10-e7751464fcfa', '2026-12-20', '2026-12-20 00:31:43.110147+01', '2026-12-20 23:38:31.781402+01', 17);
+INSERT INTO public."StoreVisits" ("Id", "StoreId", "VisitorId", "Day", "FirstSeenAt", "LastSeenAt", "PageViews") VALUES (76, 2, 'e7582ea0-6ad2-405a-8173-b768c20c765c', '2026-12-21', '2026-12-21 00:14:02.578029+01', '2026-12-21 01:04:40.119613+01', 21);
 
 
 --
--- Data for Name: __EFMigrationsHistory; Type: TABLE DATA; Schema: public; Owner: -
+-- Data for Name: Subscriptions; Type: TABLE DATA; Schema: public; Owner: postgres
+--
+
+INSERT INTO public."Subscriptions" ("Id", "PlanId", "BillingPeriod", "Status", "TrialEndsAt", "StartsAt", "EndsAt", "AmountPaid", "ConfirmedByUserId", "ConfirmedAt", "PaymentNote", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "CancellationRequestedAt", "CancellationRequestedByUserId", "EndedAt", "FinalReminderSentAt", "FirstReminderSentAt", "MaxProducts", "MaxUsers", "PlanName", "Price", "RequestedAt", "RequestedByUserId") VALUES (1, NULL, NULL, 'Trial', '2026-12-31 19:00:50.769695+01', NULL, NULL, NULL, NULL, NULL, NULL, '2026-12-17 19:00:51.121079+01', NULL, '2026-12-17 19:00:51.121079+01', NULL, 1, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO public."Subscriptions" ("Id", "PlanId", "BillingPeriod", "Status", "TrialEndsAt", "StartsAt", "EndsAt", "AmountPaid", "ConfirmedByUserId", "ConfirmedAt", "PaymentNote", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "CancellationRequestedAt", "CancellationRequestedByUserId", "EndedAt", "FinalReminderSentAt", "FirstReminderSentAt", "MaxProducts", "MaxUsers", "PlanName", "Price", "RequestedAt", "RequestedByUserId") VALUES (2, 1, 'Monthly', 'Cancelled', NULL, NULL, NULL, NULL, NULL, NULL, NULL, '2026-12-19 23:31:02.906963+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', '2026-12-20 00:34:58.253148+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078', 1, NULL, NULL, '2026-12-20 00:34:58.201734+01', NULL, NULL, 100, 2, 'Starter', 110.000, '2026-12-19 23:31:02.755804+01', '57c5a2d3-e778-4dcf-9ad5-df576827e078');
+INSERT INTO public."Subscriptions" ("Id", "PlanId", "BillingPeriod", "Status", "TrialEndsAt", "StartsAt", "EndsAt", "AmountPaid", "ConfirmedByUserId", "ConfirmedAt", "PaymentNote", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "CancellationRequestedAt", "CancellationRequestedByUserId", "EndedAt", "FinalReminderSentAt", "FirstReminderSentAt", "MaxProducts", "MaxUsers", "PlanName", "Price", "RequestedAt", "RequestedByUserId") VALUES (3, NULL, NULL, 'Expired', '2027-01-03 23:18:53.855528+01', NULL, NULL, NULL, NULL, NULL, NULL, '2026-12-20 23:18:54.606837+01', NULL, '2026-12-20 23:50:31.135099+01', '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 2, NULL, NULL, '2026-12-20 23:50:31.030374+01', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO public."Subscriptions" ("Id", "PlanId", "BillingPeriod", "Status", "TrialEndsAt", "StartsAt", "EndsAt", "AmountPaid", "ConfirmedByUserId", "ConfirmedAt", "PaymentNote", "Created", "CreatedBy", "LastModified", "LastModifiedBy", "StoreId", "CancellationRequestedAt", "CancellationRequestedByUserId", "EndedAt", "FinalReminderSentAt", "FirstReminderSentAt", "MaxProducts", "MaxUsers", "PlanName", "Price", "RequestedAt", "RequestedByUserId") VALUES (4, 3, 'Monthly', 'Active', NULL, '2026-12-20 23:50:31.030374+01', '2027-01-20 23:50:31.030374+01', 400.000, '11bca757-6513-4ac6-85c9-3dfa29bf80e6', '2026-12-20 23:50:31.030374+01', NULL, '2026-12-20 23:50:12.229693+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac', '2026-12-20 23:50:31.135099+01', '11bca757-6513-4ac6-85c9-3dfa29bf80e6', 2, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Enterprise', 400.000, '2026-12-20 23:50:12.114038+01', '6daa7838-c722-4af8-bf0f-bdf4fddb97ac');
+
+
+--
+-- Data for Name: SystemLogs; Type: TABLE DATA; Schema: public; Owner: postgres
+--
+
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (1, '2026-12-19 21:53:09.663279+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (2, '2026-12-19 21:53:12.051845+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Data.ApplicationDbContextInitialiser', 'Could not create the default Super Admin: Le mot de passe doit contenir au moins une lettre minuscule.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (3, '2026-12-19 21:53:20.135157+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (4, '2026-12-19 21:53:20.896934+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Long Running Request: RefreshSessionCommand (626 milliseconds)  ', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (5, '2026-12-19 22:07:55.091061+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (6, '2026-12-19 22:07:57.753778+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Data.ApplicationDbContextInitialiser', 'Could not create the default Super Admin: Le mot de passe doit contenir au moins une lettre minuscule.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (7, '2026-12-19 22:08:03.552547+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'OPTIONS /api/v1/orders/status-counts');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (8, '2026-12-19 22:08:04.392322+01', 'Error', 4, 'CleanArchitecture.Application.Features.Orders.GetOrdersQuery', 'Request: Unhandled Exception for Request GetOrdersQuery', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+at CleanArchitecture.Application.Common.Models.Paging.ToPagedResultAsync[T](IQueryable`1 query, Nullable`1 page, Nullable`1 pageSize, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Models\PagedResult.cs:line 24', 1, 'GET /api/v1/orders');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (9, '2026-12-19 23:04:08.53932+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (10, '2026-12-19 23:04:11.517096+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Data.ApplicationDbContextInitialiser', 'Could not create the default Super Admin: Le mot de passe doit contenir au moins une lettre minuscule.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (11, '2026-12-19 23:04:19.794395+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'OPTIONS /api/v1/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (12, '2026-12-19 23:04:20.664379+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.LoginCommand', 'Long Running Request: LoginCommand (679 milliseconds)  ', NULL, NULL, 'POST /api/v1/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (13, '2026-12-19 23:23:37.987412+01', 'Error', 4, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Request: Unhandled Exception for Request RefreshSessionCommand', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+at CleanArchitecture.Infrastructure.Identity.RefreshTokenService.RotateAsync(String rawToken, String ipAddress, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Infrastructure\Identity\RefreshTokenService.cs:line 48
+at CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommandHandler.Handle(RefreshSessionCommand request, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Auth\Login\RefreshSession.cs:line 45', NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (14, '2026-12-19 23:43:02.958793+01', 'Error', 4, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Request: Unhandled Exception for Request RefreshSessionCommand', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)', NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (15, '2026-12-19 23:48:17.431526+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Long Running Request: RefreshSessionCommand (878 milliseconds)  ', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (16, '2026-12-20 00:01:46.71986+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (592 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a 1:***@gmail.com', NULL, 1, 'GET /api/v1/storefront/products/17');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (17, '2026-12-20 00:02:22.368043+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Orders.PlaceOrderCommand', 'Long Running Request: PlaceOrderCommand (793 milliseconds) 348a793e-83f6-45b3-a8df-504516e737ea 1:***@gmail.com', NULL, 1, 'POST /api/v1/storefront/checkout');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (18, '2026-12-20 00:02:26.782356+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1015 — sara fashion
+Nouvelle commande #1015 du 20/12/2026 à 00:02.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 3 × Chemise Classique : 255,000 TND
+
+Total à encaisser à la livraison : 255,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (19, '2026-12-20 00:28:16.543014+01', 'Error', 4, 'CleanArchitecture.Application.Features.CustomerAccount.RefreshCustomerSessionCommand', 'Request: Unhandled Exception for Request RefreshCustomerSessionCommand', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Npgsql.Internal.NpgsqlConnector.<StartUserAction>g__DoStartUserAction|285_0(ConnectorState newState, NpgsqlCommand command, CancellationToken cancellationToken, Boolean attemptPgCancellation)
+at Npgsql.Internal.NpgsqlConnector.StartUserAction(CancellationToken cancellationToken, Boolean attemptPgCancellation)
+at Npgsql.NpgsqlConnection.BeginTransaction(Boolean async, IsolationLevel level, CancellationToken cancellationToken)
+at Npgsql.NpgsqlConnection.BeginDbTransactionAsync(IsolationLevel isolationLevel, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.BeginTransactionAsync(IsolationLevel isolationLevel, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.BeginTransactionAsync(CancellationToken cancellationToken)
+at CleanArchitecture.Infrastructure.Identity.RefreshTokenService.<>c__DisplayClass6_0.<<RotateAsync>b__1>d.MoveNext() in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Infrastructure\Identity\RefreshTokenService.cs:line 80', 1, 'POST /api/v1/storefront/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (20, '2026-12-20 00:28:16.807981+01', 'Error', 4, 'CleanArchitecture.Application.Features.Dashboard.RecordVisitCommand', 'Request: Unhandled Exception for Request RecordVisitCommand', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at FluentValidation.AbstractValidator`1.ValidateInternalAsync(ValidationContext`1 context, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 161
+at FluentValidation.AbstractValidator`1.ValidateAsync(ValidationContext`1 context, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 137
+at CleanArchitecture.Application.Common.Behaviours.ValidationBehaviour`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Behaviours\ValidationBehaviour.cs:line 19
+at CleanArchitecture.Application.Common.Behaviours.AuthorizationBehaviour`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Behaviours\AuthorizationBehaviour.cs:line 78
+at CleanArchitecture.Application.Common.Behaviours.UnhandledExceptionBehaviour`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Behaviours\UnhandledExceptionBehaviour.cs:line 22', 1, 'POST /api/v1/storefront/visits');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (21, '2026-12-20 00:52:37.241294+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (22, '2026-12-20 00:52:41.983239+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Data.ApplicationDbContextInitialiser', 'Could not create the default Super Admin: Le mot de passe doit contenir au moins 8 caractères.; Le mot de passe doit contenir au moins un chiffre.; Le mot de passe doit contenir au moins une lettre majuscule.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (23, '2026-12-20 00:52:53.376472+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'GET /api/v1/storefront');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (24, '2026-12-20 00:52:54.047582+01', 'Warning', 3, 'CleanArchitecture.Application.Features.CustomerAccount.RefreshCustomerSessionCommand', 'Long Running Request: RefreshCustomerSessionCommand (512 milliseconds)  ', NULL, 1, 'POST /api/v1/storefront/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (25, '2026-12-20 00:52:54.257384+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (514 milliseconds)  ', NULL, 1, 'GET /api/v1/storefront/products/20');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (26, '2026-12-20 00:55:42.366007+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (27, '2026-12-20 00:55:44.632964+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Data.ApplicationDbContextInitialiser', 'Could not create the default Super Admin: Le mot de passe doit contenir au moins 8 caractères.; Le mot de passe doit contenir au moins un chiffre.; Le mot de passe doit contenir au moins une lettre majuscule.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (28, '2026-12-20 00:55:50.027217+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'OPTIONS /api/v1/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (29, '2026-12-20 01:03:40.868985+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Orders.ChangeOrderStatusCommand', 'Long Running Request: ChangeOrderStatusCommand (1154 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078 ***@email.com', NULL, 1, 'POST /api/v1/orders/1010/status');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (30, '2026-12-20 01:03:45.516044+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1010 est confirmée
+Bonjour sarra benslimen,
+
+Votre commande #1010 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 178,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (31, '2026-12-20 01:03:45.537399+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1009 est confirmée
+Bonjour sarra benslimen,
+
+Votre commande #1009 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 178,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (32, '2026-12-20 01:03:55.560478+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1009 est expédiée
+Bonjour sarra benslimen,
+
+Votre commande #1009 a été remise au livreur (liv domicile 2).
+Préparez 178,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (33, '2026-12-20 01:03:55.566116+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1009 est livrée
+Bonjour sarra benslimen,
+
+Votre commande #1009 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (34, '2026-12-20 01:05:29.43228+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (35, '2026-12-20 01:16:19.088253+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'OPTIONS /api/v1/dashboard/today');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (36, '2026-12-20 01:16:20.006595+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Long Running Request: RefreshSessionCommand (595 milliseconds)  ', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (37, '2026-12-20 01:16:21.107257+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Subscriptions.GetCurrentSubscriptionQuery', 'Long Running Request: GetCurrentSubscriptionQuery (724 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078 ***@email.com', NULL, 1, 'GET /api/v1/subscriptions/current');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (38, '2026-12-20 01:16:21.212066+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Dashboard.GetMostViewedProductsQuery', 'Long Running Request: GetMostViewedProductsQuery (610 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078 ***@email.com', NULL, 1, 'GET /api/v1/dashboard/most-viewed-products');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (39, '2026-12-20 01:16:24.08161+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.LoginCommand', 'Long Running Request: LoginCommand (621 milliseconds)  ', NULL, NULL, 'POST /api/v1/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (40, '2026-12-20 01:17:08.316618+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Monitoring.GetMonitoringQuery', 'Long Running Request: GetMonitoringQuery (640 milliseconds) 11bca757-6513-4ac6-85c9-3dfa29bf80e6 ***@gmail.com', NULL, NULL, 'GET /api/v1/admin/monitoring');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (41, '2026-12-20 01:26:54.528724+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1015 est confirmée
+Bonjour isra Bs,
+
+Votre commande #1015 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 255,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (42, '2026-12-20 04:07:16.714541+01', 'Warning', 3, 'CleanArchitecture.Application.Features.CustomerAccount.RefreshCustomerSessionCommand', 'Long Running Request: RefreshCustomerSessionCommand (529 milliseconds)  ', NULL, 1, 'POST /api/v1/storefront/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (43, '2026-12-20 23:06:35.458387+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (44, '2026-12-20 23:06:51.048198+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'OPTIONS /api/v1/notifications/unread-count');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (45, '2026-12-20 23:06:54.066885+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Long Running Request: RefreshSessionCommand (1149 milliseconds) ', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (46, '2026-12-20 23:06:57.434688+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Subscriptions.GetCurrentSubscriptionQuery', 'Long Running Request: GetCurrentSubscriptionQuery (1104 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 1, 'GET /api/v1/subscriptions/current');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (47, '2026-12-20 23:06:57.747501+01', 'Warning', 3, 'CleanArchitecture.Application.Features.ShoppingCart.GetMyCartQuery', 'Long Running Request: GetMyCartQuery (531 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'GET /api/v1/storefront/cart');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (48, '2026-12-20 23:09:19.484978+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Monitoring.GetMonitoringQuery', 'Long Running Request: GetMonitoringQuery (1006 milliseconds) 11bca757-6513-4ac6-85c9-3dfa29bf80e6', NULL, NULL, 'GET /api/v1/admin/monitoring');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (49, '2026-12-20 23:17:45.909173+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Votre code TuniShop
+Bonjour,
+
+Votre code pour vérifier votre compte TuniShop est : 947246
+Il est valable 10 minutes et ne peut être utilisé qu''une seule fois.
+
+Si vous n''êtes pas à l''origine de cette demande, ignorez ce message.
+
+L''équipe TuniShop', NULL, NULL, 'POST /api/v1/auth/register');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (50, '2026-12-20 23:18:54.696092+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Registration.CompleteRegistrationCommand', 'Long Running Request: CompleteRegistrationCommand (843 milliseconds) ', NULL, 2, 'POST /api/v1/auth/complete-registration');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (51, '2026-12-20 23:18:56.544516+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Catalogue.Products.CreateProductCommand', 'Long Running Request: CreateProductCommand (502 milliseconds) 6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 2, 'POST /api/v1/products');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (52, '2026-12-20 23:20:17.199555+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (598 milliseconds) 348a793e-83f6-45b3-a8df-504516e737ea', NULL, 1, 'GET /api/v1/storefront/products/23');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (53, '2026-12-20 23:20:17.246658+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (644 milliseconds) 348a793e-83f6-45b3-a8df-504516e737ea', NULL, 1, 'GET /api/v1/storefront/products/22');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (54, '2026-12-20 23:22:01.814392+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.LoginCommand', 'Long Running Request: LoginCommand (999 milliseconds) ', NULL, NULL, 'POST /api/v1/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (55, '2026-12-20 23:34:03.809932+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Monitoring.GetMonitoringQuery', 'Long Running Request: GetMonitoringQuery (515 milliseconds) 11bca757-6513-4ac6-85c9-3dfa29bf80e6', NULL, NULL, 'GET /api/v1/admin/monitoring');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (56, '2026-12-20 23:36:35.886598+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre code Fashion Girl
+Bonjour,
+
+Votre code pour créer votre compte client Fashion Girl est : 299284
+Il est valable 10 minutes et ne peut être utilisé qu''une seule fois.
+
+Si vous n''êtes pas à l''origine de cette demande, ignorez ce message.
+
+Fashion Girl', NULL, 2, 'POST /api/v1/storefront/auth/register');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (57, '2026-12-20 23:37:24.388562+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Orders.PlaceOrderCommand', 'Long Running Request: PlaceOrderCommand (606 milliseconds) 9a1afa62-bc41-413a-9f66-3bfc5ab2149c', NULL, 2, 'POST /api/v1/storefront/checkout');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (88, '2026-12-20 23:49:35.939569+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1020 est confirmée
+Bonjour Nour Hammami,
+
+Votre commande #1020 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 154,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (58, '2026-12-20 23:37:24.819458+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1001 — Fashion Girl
+Nouvelle commande #1001 du 20/12/2026 à 23:37.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (59, '2026-12-20 23:37:24.828504+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1002 — Fashion Girl
+Nouvelle commande #1002 du 20/12/2026 à 23:37.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (60, '2026-12-20 23:40:49.667196+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre code Fashion Girl
+Bonjour,
+
+Votre code pour créer votre compte client Fashion Girl est : 399726
+Il est valable 10 minutes et ne peut être utilisé qu''une seule fois.
+
+Si vous n''êtes pas à l''origine de cette demande, ignorez ce message.
+
+Fashion Girl', NULL, 2, 'POST /api/v1/storefront/auth/register');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (61, '2026-12-20 23:40:55.034004+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1003 — Fashion Girl
+Nouvelle commande #1003 du 20/12/2026 à 23:40.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (62, '2026-12-20 23:40:55.041595+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1004 — Fashion Girl
+Nouvelle commande #1004 du 20/12/2026 à 23:40.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (63, '2026-12-20 23:41:41.045518+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre code Fashion Girl
+Bonjour,
+
+Votre code pour créer votre compte client Fashion Girl est : 965818
+Il est valable 10 minutes et ne peut être utilisé qu''une seule fois.
+
+Si vous n''êtes pas à l''origine de cette demande, ignorez ce message.
+
+Fashion Girl', NULL, 2, 'POST /api/v1/storefront/auth/register');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (64, '2026-12-20 23:41:45.158179+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1005 — Fashion Girl
+Nouvelle commande #1005 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (65, '2026-12-20 23:41:45.165247+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1006 — Fashion Girl
+Nouvelle commande #1006 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (66, '2026-12-20 23:41:45.175816+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1007 — Fashion Girl
+Nouvelle commande #1007 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (67, '2026-12-20 23:41:45.183716+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1008 — Fashion Girl
+Nouvelle commande #1008 du 20/12/2026 à 23:41.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (68, '2026-12-20 23:42:23.307388+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre code Fashion Girl
+Bonjour,
+
+Votre code pour créer votre compte client Fashion Girl est : 281633
+Il est valable 10 minutes et ne peut être utilisé qu''une seule fois.
+
+Si vous n''êtes pas à l''origine de cette demande, ignorez ce message.
+
+Fashion Girl', NULL, 2, 'POST /api/v1/storefront/auth/register');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (69, '2026-12-20 23:42:25.236182+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1009 — Fashion Girl
+Nouvelle commande #1009 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (93, '2026-12-20 23:50:36.05383+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Votre abonnement est confirmé — TuniShop
+Votre paiement a été confirmé : abonnement Enterprise (mensuel) du 20/12/2026 au 20/01/2027. Merci !', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (70, '2026-12-20 23:42:25.245262+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1010 — Fashion Girl
+Nouvelle commande #1010 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (71, '2026-12-20 23:42:25.254725+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1011 — Fashion Girl
+Nouvelle commande #1011 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (72, '2026-12-20 23:42:25.262474+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1012 — Fashion Girl
+Nouvelle commande #1012 du 20/12/2026 à 23:42.
+
+Client : Sarra Jlassi
+Livraison : Sarra Jlassi, 18 rue de la Corniche, Sousse (Sousse) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (73, '2026-12-20 23:42:48.598142+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre code Fashion Girl
+Bonjour,
+
+Votre code pour créer votre compte client Fashion Girl est : 653740
+Il est valable 10 minutes et ne peut être utilisé qu''une seule fois.
+
+Si vous n''êtes pas à l''origine de cette demande, ignorez ce message.
+
+Fashion Girl', NULL, 2, 'POST /api/v1/storefront/auth/register');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (75, '2026-12-20 23:42:55.308365+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1014 — Fashion Girl
+Nouvelle commande #1014 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (76, '2026-12-20 23:42:55.313971+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1015 — Fashion Girl
+Nouvelle commande #1015 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (77, '2026-12-20 23:42:55.320107+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1016 — Fashion Girl
+Nouvelle commande #1016 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (78, '2026-12-20 23:43:25.363941+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1017 — Fashion Girl
+Nouvelle commande #1017 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (79, '2026-12-20 23:43:25.367925+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1018 — Fashion Girl
+Nouvelle commande #1018 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 3 : 45,000 TND
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 73,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (80, '2026-12-20 23:43:25.37104+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1019 — Fashion Girl
+Nouvelle commande #1019 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 5 : 67,000 TND
+- 1 × accessorie 6 (argent) : 30,000 TND
+
+Total à encaisser à la livraison : 104,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (81, '2026-12-20 23:43:25.382335+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1020 — Fashion Girl
+Nouvelle commande #1020 du 20/12/2026 à 23:43.
+
+Client : Nour Hammami
+Livraison : Nour Hammami, 3 rue des Jasmins, Hammamet (Nabeul) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 7 : 39,000 TND
+- 1 × accessorie 8 : 108,000 TND
+
+Total à encaisser à la livraison : 154,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (82, '2026-12-20 23:47:05.612375+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1021 — Fashion Girl
+Nouvelle commande #1021 du 20/12/2026 à 23:46.
+
+Client : Amira Ben Salah
+Livraison : Amira Ben Salah, 12 rue de Marseille, Tunis (Tunis) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 4 : 21,000 TND
+
+Total à encaisser à la livraison : 28,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (87, '2026-12-20 23:49:35.93118+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1021 est confirmée
+Bonjour Amira Ben Salah,
+
+Votre commande #1021 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 28,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (74, '2026-12-20 23:42:55.30242+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1013 — Fashion Girl
+Nouvelle commande #1013 du 20/12/2026 à 23:42.
+
+Client : Mariem Gharbi
+Livraison : Mariem Gharbi, 7 route de Tunis, Sfax (Sfax) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × accessorie 1 : 101,000 TND
+- 1 × accessorie 2 : 23,000 TND
+
+Total à encaisser à la livraison : 131,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (83, '2026-12-20 23:49:05.804413+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1022 — Fashion Girl
+Nouvelle commande #1022 du 20/12/2026 à 23:49.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 2 × accessorie 10 (blue) : 230,000 TND
+- 1 × accessorie 10 (jaune) : 115,000 TND
+- 1 × accessorie 3 : 45,000 TND
+
+Total à encaisser à la livraison : 397,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (84, '2026-12-20 23:49:15.867287+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1022 est confirmée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1022 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 397,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (85, '2026-12-20 23:49:25.898157+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1022 est expédiée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1022 a été remise au livreur (Livraison à domicile).
+Préparez 397,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (86, '2026-12-20 23:49:25.910255+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1022 est livrée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1022 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (89, '2026-12-20 23:49:45.959728+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1019 est confirmée
+Bonjour Nour Hammami,
+
+Votre commande #1019 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (90, '2026-12-20 23:49:45.972801+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1019 est expédiée
+Bonjour Nour Hammami,
+
+Votre commande #1019 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (91, '2026-12-20 23:49:45.977845+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1018 est confirmée
+Bonjour Nour Hammami,
+
+Votre commande #1018 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 73,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (92, '2026-12-20 23:49:56.002342+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1017 est confirmée
+Bonjour Nour Hammami,
+
+Votre commande #1017 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 131,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (94, '2026-12-21 00:17:28.436006+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1009 est confirmée
+Bonjour Sarra Jlassi,
+
+Votre commande #1009 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 131,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (95, '2026-12-21 00:17:28.443462+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1009 est expédiée
+Bonjour Sarra Jlassi,
+
+Votre commande #1009 a été remise au livreur (Livraison à domicile).
+Préparez 131,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (96, '2026-12-21 00:17:28.449985+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1009 est livrée
+Bonjour Sarra Jlassi,
+
+Votre commande #1009 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (97, '2026-12-21 00:17:38.477393+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1007 est confirmée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1007 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (98, '2026-12-21 00:17:38.486102+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1007 est expédiée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1007 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (99, '2026-12-21 00:17:38.491509+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1007 est livrée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1007 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (100, '2026-12-21 00:17:48.519999+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1006 est confirmée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1006 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 73,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (118, '2026-12-21 00:20:18.91128+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1023 est livrée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1023 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (101, '2026-12-21 00:17:48.526889+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1005 est confirmée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1005 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 131,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (102, '2026-12-21 00:17:48.536191+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1012 est confirmée
+Bonjour Sarra Jlassi,
+
+Votre commande #1012 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 154,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (103, '2026-12-21 00:17:58.555082+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1012 est expédiée
+Bonjour Sarra Jlassi,
+
+Votre commande #1012 a été remise au livreur (Livraison à domicile).
+Préparez 154,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (104, '2026-12-21 00:17:58.561173+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1012 est livrée
+Bonjour Sarra Jlassi,
+
+Votre commande #1012 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (105, '2026-12-21 00:17:58.571015+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1014 est confirmée
+Bonjour Mariem Gharbi,
+
+Votre commande #1014 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 73,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (106, '2026-12-21 00:18:08.599681+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1014 est expédiée
+Bonjour Mariem Gharbi,
+
+Votre commande #1014 a été remise au livreur (Livraison à domicile).
+Préparez 73,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (107, '2026-12-21 00:18:08.604946+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1014 est livrée
+Bonjour Mariem Gharbi,
+
+Votre commande #1014 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (108, '2026-12-21 00:18:08.614778+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1003 est confirmée
+Bonjour Amira Ben Salah,
+
+Votre commande #1003 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (109, '2026-12-21 00:18:18.63111+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1003 est expédiée
+Bonjour Amira Ben Salah,
+
+Votre commande #1003 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (110, '2026-12-21 00:18:18.63876+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1003 est livrée
+Bonjour Amira Ben Salah,
+
+Votre commande #1003 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (111, '2026-12-21 00:18:28.693087+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1015 est confirmée
+Bonjour Mariem Gharbi,
+
+Votre commande #1015 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 104,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (112, '2026-12-21 00:18:28.70242+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1015 est expédiée
+Bonjour Mariem Gharbi,
+
+Votre commande #1015 a été remise au livreur (Livraison à domicile).
+Préparez 104,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (113, '2026-12-21 00:18:38.732131+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1020 est expédiée
+Bonjour Nour Hammami,
+
+Votre commande #1020 a été remise au livreur (Livraison à domicile).
+Préparez 154,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (114, '2026-12-21 00:18:38.737831+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1020 est livrée
+Bonjour Nour Hammami,
+
+Votre commande #1020 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (115, '2026-12-21 00:20:08.837992+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@tunishop.local | Subject: Nouvelle commande #1023 — Fashion Girl
+Nouvelle commande #1023 du 21/12/2026 à 00:19.
+
+Client : Yasmine Trabelsi
+Livraison : Yasmine Trabelsi, 5 avenue Habib Bourguiba, Ariana (Ariana) — ***
+Mode de livraison : Livraison à domicile
+
+Articles :
+- 1 × sac rose 23 (Noir) : 72,000 TND
+- 1 × Earings purple (Rouge) : 106,000 TND
+- 1 × accessorie 11 (Unique / Doré) : 60,000 TND
+- 1 × accessorie 5 : 67,000 TND
+
+Total à encaisser à la livraison : 235,750 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (116, '2026-12-21 00:20:18.872771+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1023 est confirmée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1023 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 235,750 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (117, '2026-12-21 00:20:18.890684+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@client.local | Subject: Votre commande #1023 est expédiée
+Bonjour Yasmine Trabelsi,
+
+Votre commande #1023 a été remise au livreur (Livraison à domicile).
+Préparez 235,750 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+Fashion Girl', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (119, '2026-12-21 00:30:45.16767+01', 'Error', 4, 'CleanArchitecture.Application.Features.Dashboard.GetDashboardTodayQuery', 'Request: Unhandled Exception for Request GetDashboardTodayQuery', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+at CleanArchitecture.Application.Features.Dashboard.StoreAnalyticsQueryHandlers.Handle(GetDashboardTodayQuery request, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\StoreAnalytics.cs:line 164
+at CleanArchitecture.Application.Common.Behaviours.PerformanceBehaviour`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Behaviours\PerformanceBehaviour.cs:line 26', 2, 'GET /api/v1/dashboard/today');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (120, '2026-12-21 00:30:45.167802+01', 'Error', 4, 'CleanArchitecture.Application.Features.Dashboard.GetDashboardKpisQuery', 'Request: Unhandled Exception for Request GetDashboardKpisQuery', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+at CleanArchitecture.Application.Features.Dashboard.DashboardReader.FiguresAsync(DashboardPeriod period, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\MerchantDashboard.cs:line 163
+at CleanArchitecture.Application.Features.Dashboard.DashboardQueryHandlers.Handle(GetDashboardKpisQuery request, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\MerchantDashboard.cs:line 220', 2, 'GET /api/v1/dashboard/kpis');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (121, '2026-12-21 00:30:45.169394+01', 'Error', 4, 'CleanArchitecture.Application.Features.Dashboard.GetSalesChartQuery', 'Request: Unhandled Exception for Request GetSalesChartQuery', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+at CleanArchitecture.Application.Features.Dashboard.DashboardReader.DeliveriesAsync(DashboardPeriod period, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\MerchantDashboard.cs:line 179
+at CleanArchitecture.Application.Features.Dashboard.DashboardQueryHandlers.Handle(GetSalesChartQuery request, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\MerchantDashboard.cs:line 248', 2, 'GET /api/v1/dashboard/sales');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (122, '2026-12-21 00:30:45.169574+01', 'Error', 4, 'CleanArchitecture.Application.Features.Dashboard.GetLoyalCustomersQuery', 'Request: Unhandled Exception for Request GetLoyalCustomersQuery', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToDictionaryAsync[TSource,TKey,TElement](IQueryable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToDictionaryAsync[TSource,TKey,TElement](IQueryable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer, CancellationToken cancellationToken)
+at CleanArchitecture.Application.Features.Dashboard.StoreAnalyticsQueryHandlers.Handle(GetLoyalCustomersQuery request, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\StoreAnalytics.cs:line 218
+at CleanArchitecture.Application.Common.Behaviours.PerformanceBehaviour`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Behaviours\PerformanceBehaviour.cs:line 26', 2, 'GET /api/v1/dashboard/loyal-customers');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (139, '2026-12-21 01:01:22.528361+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1022 — sara fashion
+Nouvelle commande #1022 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Montre argente : 189,000 TND
+- 1 × Casio LTP (M / gold, white dial, black leather) : 170,000 TND
+
+Total à encaisser à la livraison : 359,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (143, '2026-12-21 01:02:02.594325+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1023 est livrée
+Bonjour isra Bs,
+
+Votre commande #1023 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (123, '2026-12-21 00:30:45.170445+01', 'Error', 4, 'CleanArchitecture.Application.Features.Dashboard.GetTopProductsQuery', 'Request: Unhandled Exception for Request GetTopProductsQuery', 'System.OperationCanceledException: The operation was canceled.
+at System.Threading.CancellationToken.ThrowOperationCanceledException()
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+at CleanArchitecture.Application.Features.Dashboard.DashboardQueryHandlers.Handle(GetTopProductsQuery request, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Features\Dashboard\MerchantDashboard.cs:line 303
+at CleanArchitecture.Application.Common.Behaviours.PerformanceBehaviour`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken cancellationToken) in C:\Users\ASUS\E-commerce_plateforme\-E-commerce-backend\src\Application\Common\Behaviours\PerformanceBehaviour.cs:line 26', 2, 'GET /api/v1/dashboard/top-products');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (124, '2026-12-21 01:00:40.106745+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.LoginCommand', 'Long Running Request: LoginCommand (14148 milliseconds) ', NULL, NULL, 'POST /api/v1/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (125, '2026-12-21 01:00:45.497854+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Catalogue.Products.GetProductsQuery', 'Long Running Request: GetProductsQuery (2366 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 1, 'GET /api/v1/products');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (126, '2026-12-21 01:00:48.851357+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Catalogue.Variants.GetVariantsQuery', 'Long Running Request: GetVariantsQuery (1742 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 1, 'GET /api/v1/products/21/variants');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (127, '2026-12-21 01:00:51.300848+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Delivery.GetDeliveryMethodsQuery', 'Long Running Request: GetDeliveryMethodsQuery (1076 milliseconds) 57c5a2d3-e778-4dcf-9ad5-df576827e078', NULL, 1, 'GET /api/v1/delivery-methods');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (128, '2026-12-21 01:00:53.863035+01', 'Warning', 3, 'CleanArchitecture.Application.Features.CustomerAccount.CustomerLoginCommand', 'Long Running Request: CustomerLoginCommand (839 milliseconds) ', NULL, 1, 'POST /api/v1/storefront/auth/login');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (129, '2026-12-21 01:00:55.632672+01', 'Warning', 3, 'CleanArchitecture.Application.Features.CustomerAccount.GetMyAddressesQuery', 'Long Running Request: GetMyAddressesQuery (644 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'GET /api/v1/storefront/account/addresses');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (130, '2026-12-21 01:01:01.097266+01', 'Warning', 3, 'CleanArchitecture.Application.Features.ShoppingCart.GetMyCartQuery', 'Long Running Request: GetMyCartQuery (1094 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'GET /api/v1/storefront/cart');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (131, '2026-12-21 01:01:07.366088+01', 'Warning', 3, 'CleanArchitecture.Application.Features.ShoppingCart.AddToCartCommand', 'Long Running Request: AddToCartCommand (4378 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'POST /api/v1/storefront/cart/items');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (132, '2026-12-21 01:01:15.620998+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Orders.PlaceOrderCommand', 'Long Running Request: PlaceOrderCommand (7060 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'POST /api/v1/storefront/checkout');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (133, '2026-12-21 01:01:22.469113+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1016 — sara fashion
+Nouvelle commande #1016 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Page 3 – Casio MTP-V300D-1A (black dial) (M / bleu) : 125,000 TND
+- 1 × phone case : 45,000 TND
+
+Total à encaisser à la livraison : 178,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (134, '2026-12-21 01:01:22.485016+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1017 — sara fashion
+Nouvelle commande #1017 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × women ''s watch (rose gold) : 255,000 TND
+- 1 × Lunettes Soleil (black) : 55,000 TND
+
+Total à encaisser à la livraison : 310,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (135, '2026-12-21 01:01:22.500926+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1018 — sara fashion
+Nouvelle commande #1018 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × CILOA vintage watch (brown leather strap) : 170,000 TND
+- 1 × Robe chick : 99,000 TND
+
+Total à encaisser à la livraison : 269,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (136, '2026-12-21 01:01:22.50927+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1019 — sara fashion
+Nouvelle commande #1019 du 21/12/2026 à 01:01.
+
+Client : sarra benslimen
+Livraison : sarra benslimen, rue public 5066, teboubla (Monastir) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Lunettes Soleil (maron) : 55,000 TND
+- 1 × Game of Thrones: Westeros Map Galaxy Cases : 46,000 TND
+
+Total à encaisser à la livraison : 109,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (137, '2026-12-21 01:01:22.514101+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1020 — sara fashion
+Nouvelle commande #1020 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Casio LTP (L / gold, cream dial, brown leather) : 170,000 TND
+- 1 × Chemise Classique : 85,000 TND
+
+Total à encaisser à la livraison : 255,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (138, '2026-12-21 01:01:22.520134+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1021 — sara fashion
+Nouvelle commande #1021 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × geaoge RR martin watch by Blancpain : 170,000 TND
+- 1 × Game of Thrones: Westeros Map Galaxy Cases : 46,000 TND
+
+Total à encaisser à la livraison : 216,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (140, '2026-12-21 01:01:22.531918+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@email.com | Subject: Nouvelle commande #1023 — sara fashion
+Nouvelle commande #1023 du 21/12/2026 à 01:01.
+
+Client : isra Bs
+Livraison : isra Bs, jomhouria, earth (Médenine) — ***
+Mode de livraison : liv domicile 2
+
+Articles :
+- 1 × Game of Thrones: Westeros Map Galaxy Cases : 46,000 TND
+- 1 × Page 3 – Casio MTP-V300D-1A (black dial) (M / bleu) : 125,000 TND
+
+Total à encaisser à la livraison : 179,000 TND
+
+Confirmez-la depuis votre tableau de bord, rubrique Commandes.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (147, '2026-12-21 01:02:12.683257+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1021 est expédiée
+Bonjour isra Bs,
+
+Votre commande #1021 a été remise au livreur (liv domicile 2).
+Préparez 216,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (148, '2026-12-21 01:02:12.68677+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1021 est livrée
+Bonjour isra Bs,
+
+Votre commande #1021 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (149, '2026-12-21 01:02:12.690229+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1020 est confirmée
+Bonjour isra Bs,
+
+Votre commande #1020 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 255,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (150, '2026-12-21 01:02:12.694509+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1020 est expédiée
+Bonjour isra Bs,
+
+Votre commande #1020 a été remise au livreur (liv domicile 2).
+Préparez 255,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (141, '2026-12-21 01:01:52.58218+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1023 est confirmée
+Bonjour isra Bs,
+
+Votre commande #1023 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 179,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (142, '2026-12-21 01:01:52.58623+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1023 est expédiée
+Bonjour isra Bs,
+
+Votre commande #1023 a été remise au livreur (liv domicile 2).
+Préparez 179,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (151, '2026-12-21 01:02:22.720567+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1019 est confirmée
+Bonjour sarra benslimen,
+
+Votre commande #1019 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 109,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (152, '2026-12-21 01:02:22.725373+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1019 est expédiée
+Bonjour sarra benslimen,
+
+Votre commande #1019 a été remise au livreur (liv domicile 2).
+Préparez 109,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (153, '2026-12-21 01:02:22.729916+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1019 est livrée
+Bonjour sarra benslimen,
+
+Votre commande #1019 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (154, '2026-12-21 01:02:22.733367+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1018 est confirmée
+Bonjour sarra benslimen,
+
+Votre commande #1018 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 269,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (155, '2026-12-21 01:02:32.751491+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1018 est expédiée
+Bonjour sarra benslimen,
+
+Votre commande #1018 a été remise au livreur (liv domicile 2).
+Préparez 269,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (156, '2026-12-21 01:02:32.759929+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1016 est confirmée
+Bonjour sarra benslimen,
+
+Votre commande #1016 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 178,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (144, '2026-12-21 01:02:02.604326+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1022 est confirmée
+Bonjour isra Bs,
+
+Votre commande #1022 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 359,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (145, '2026-12-21 01:02:02.612559+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1022 est expédiée
+Bonjour isra Bs,
+
+Votre commande #1022 a été remise au livreur (liv domicile 2).
+Préparez 359,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (146, '2026-12-21 01:02:02.624228+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1021 est confirmée
+Bonjour isra Bs,
+
+Votre commande #1021 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 216,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (157, '2026-12-21 01:02:42.781738+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1017 est confirmée
+Bonjour sarra benslimen,
+
+Votre commande #1017 est confirmée et sera bientôt préparée.
+Montant à payer à la livraison : 310,000 TND.
+Vous pouvez la suivre dans votre espace client.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (158, '2026-12-21 01:02:42.789137+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1018 est livrée
+Bonjour sarra benslimen,
+
+Votre commande #1018 a été livrée. Nous espérons qu''elle vous plaît !
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (159, '2026-12-21 01:02:52.803773+01', 'Warning', 3, 'CleanArchitecture.Infrastructure.Messaging.DevelopmentEmailSender', '[DEV] E-MAIL NOT SENT (no provider configured) | To: ***@gmail.com | Subject: Votre commande #1015 est expédiée
+Bonjour isra Bs,
+
+Votre commande #1015 a été remise au livreur (liv domicile 2).
+Préparez 255,000 TND pour le paiement à la livraison.
+
+Merci pour votre confiance,
+sara fashion', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (160, '2026-12-21 01:09:50.22663+01', 'Warning', 3, 'LuckyPennySoftware.MediatR.License', 'You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.', NULL, NULL, NULL);
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (161, '2026-12-21 01:10:07.933917+01', 'Warning', 3, 'Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware', 'Failed to determine the https port for redirect.', NULL, NULL, 'GET /api/v1/storefront');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (162, '2026-12-21 01:10:08.785586+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Long Running Request: RefreshSessionCommand (635 milliseconds) ', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (163, '2026-12-21 01:10:08.786109+01', 'Warning', 3, 'CleanArchitecture.Application.Features.CustomerAccount.RefreshCustomerSessionCommand', 'Long Running Request: RefreshCustomerSessionCommand (569 milliseconds) ', NULL, 1, 'POST /api/v1/storefront/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (164, '2026-12-21 01:10:09.667331+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Subscriptions.GetCurrentSubscriptionQuery', 'Long Running Request: GetCurrentSubscriptionQuery (605 milliseconds) 6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 2, 'GET /api/v1/subscriptions/current');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (165, '2026-12-21 01:10:09.752529+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Dashboard.GetMostViewedProductsQuery', 'Long Running Request: GetMostViewedProductsQuery (570 milliseconds) 6daa7838-c722-4af8-bf0f-bdf4fddb97ac', NULL, 2, 'GET /api/v1/dashboard/most-viewed-products');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (166, '2026-12-21 01:10:09.802635+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (560 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'GET /api/v1/storefront/products/23');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (167, '2026-12-21 01:10:09.804049+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (501 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'GET /api/v1/storefront/products/20');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (168, '2026-12-21 01:10:09.804049+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Storefront.GetPublicProductQuery', 'Long Running Request: GetPublicProductQuery (564 milliseconds) 835741e1-be38-433a-970f-282be0e9ad7a', NULL, 1, 'GET /api/v1/storefront/products/22');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (169, '2026-12-21 01:19:24.868972+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Auth.Login.RefreshSessionCommand', 'Long Running Request: RefreshSessionCommand (1180 milliseconds) ', NULL, NULL, 'POST /api/v1/auth/refresh');
+INSERT INTO public."SystemLogs" ("Id", "Timestamp", "Level", "Severity", "Category", "Message", "Exception", "StoreId", "RequestPath") VALUES (170, '2026-12-21 01:19:25.902156+01', 'Warning', 3, 'CleanArchitecture.Application.Features.Monitoring.GetMonitoringQuery', 'Long Running Request: GetMonitoringQuery (647 milliseconds) 11bca757-6513-4ac6-85c9-3dfa29bf80e6', NULL, NULL, 'GET /api/v1/admin/monitoring');
+
+
+--
+-- Data for Name: __EFMigrationsHistory; Type: TABLE DATA; Schema: public; Owner: postgres
 --
 
 INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261217025524_InitialCreate', '10.0.16');
@@ -938,214 +3816,247 @@ INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VAL
 INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261218234037_AddCustomerManagement', '10.0.16');
 INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261219010259_AddNotifications', '10.0.16');
 INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261219041219_AddCoupons', '10.0.16');
+INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261219200048_AddSaasManagement', '10.0.16');
+INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261219202630_AddSystemLogsAndAuditProtection', '10.0.16');
+INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261219210717_AddStoreAnalytics', '10.0.16');
+INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261219213000_AddAuditLogProtection', '10.0.16');
+INSERT INTO public."__EFMigrationsHistory" ("MigrationId", "ProductVersion") VALUES ('20261220220444_AddStaffInvitations', '10.0.16');
 
 
 --
--- Name: AspNetRoleClaims_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: AspNetRoleClaims_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
 SELECT pg_catalog.setval('public."AspNetRoleClaims_Id_seq"', 1, false);
 
 
 --
--- Name: AspNetUserClaims_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: AspNetUserClaims_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
 SELECT pg_catalog.setval('public."AspNetUserClaims_Id_seq"', 1, false);
 
 
 --
--- Name: AuditLogs_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: AuditLogs_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."AuditLogs_Id_seq"', 53, true);
-
-
---
--- Name: CartItems_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."CartItems_Id_seq"', 20, true);
+SELECT pg_catalog.setval('public."AuditLogs_Id_seq"', 252, true);
 
 
 --
--- Name: Carts_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: CartItems_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."Carts_Id_seq"', 2, true);
-
-
---
--- Name: Categories_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."Categories_Id_seq"', 26, true);
+SELECT pg_catalog.setval('public."CartItems_Id_seq"', 87, true);
 
 
 --
--- Name: Coupons_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: Carts_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."Coupons_Id_seq"', 2, true);
-
-
---
--- Name: CustomerAddresses_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."CustomerAddresses_Id_seq"', 2, true);
+SELECT pg_catalog.setval('public."Carts_Id_seq"', 7, true);
 
 
 --
--- Name: CustomerNotes_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: Categories_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."Categories_Id_seq"', 35, true);
+
+
+--
+-- Name: Coupons_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."Coupons_Id_seq"', 12, true);
+
+
+--
+-- Name: CustomerAddresses_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."CustomerAddresses_Id_seq"', 7, true);
+
+
+--
+-- Name: CustomerNotes_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
 SELECT pg_catalog.setval('public."CustomerNotes_Id_seq"', 1, false);
 
 
 --
--- Name: CustomerRegistrations_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: CustomerRegistrations_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."CustomerRegistrations_Id_seq"', 2, true);
-
-
---
--- Name: Customers_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."Customers_Id_seq"', 2, true);
+SELECT pg_catalog.setval('public."CustomerRegistrations_Id_seq"', 7, true);
 
 
 --
--- Name: DeliveryMethods_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: Customers_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."DeliveryMethods_Id_seq"', 3, true);
-
-
---
--- Name: Notifications_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."Notifications_Id_seq"', 39, true);
+SELECT pg_catalog.setval('public."Customers_Id_seq"', 7, true);
 
 
 --
--- Name: OrderComments_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: DeliveryMethods_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."OrderComments_Id_seq"', 1, false);
-
-
---
--- Name: OrderItems_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."OrderItems_Id_seq"', 19, true);
+SELECT pg_catalog.setval('public."DeliveryMethods_Id_seq"', 11, true);
 
 
 --
--- Name: OrderStatusHistory_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: Notifications_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."OrderStatusHistory_Id_seq"', 40, true);
-
-
---
--- Name: Orders_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."Orders_Id_seq"', 14, true);
+SELECT pg_catalog.setval('public."Notifications_Id_seq"', 162, true);
 
 
 --
--- Name: PasswordResetCodes_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: OrderComments_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."OrderComments_Id_seq"', 1, true);
+
+
+--
+-- Name: OrderItems_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."OrderItems_Id_seq"', 84, true);
+
+
+--
+-- Name: OrderStatusHistory_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."OrderStatusHistory_Id_seq"', 150, true);
+
+
+--
+-- Name: Orders_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."Orders_Id_seq"', 46, true);
+
+
+--
+-- Name: PasswordResetCodes_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
 SELECT pg_catalog.setval('public."PasswordResetCodes_Id_seq"', 1, false);
 
 
 --
--- Name: Payments_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: Payments_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."Payments_Id_seq"', 14, true);
-
-
---
--- Name: PendingRegistrations_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."PendingRegistrations_Id_seq"', 1, true);
+SELECT pg_catalog.setval('public."Payments_Id_seq"', 46, true);
 
 
 --
--- Name: Plans_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: PendingRegistrations_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."PendingRegistrations_Id_seq"', 2, true);
+
+
+--
+-- Name: Plans_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
 SELECT pg_catalog.setval('public."Plans_Id_seq"', 3, true);
 
 
 --
--- Name: ProductImages_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: ProductImages_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."ProductImages_Id_seq"', 35, true);
-
-
---
--- Name: ProductVariants_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."ProductVariants_Id_seq"', 17, true);
+SELECT pg_catalog.setval('public."ProductImages_Id_seq"', 60, true);
 
 
 --
--- Name: Products_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: ProductVariants_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."Products_Id_seq"', 23, true);
-
-
---
--- Name: RefreshTokens_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."RefreshTokens_Id_seq"', 122, true);
+SELECT pg_catalog.setval('public."ProductVariants_Id_seq"', 59, true);
 
 
 --
--- Name: StockMovements_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: ProductViews_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."StockMovements_Id_seq"', 45, true);
-
-
---
--- Name: StoreMembers_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
---
-
-SELECT pg_catalog.setval('public."StoreMembers_Id_seq"', 1, true);
+SELECT pg_catalog.setval('public."ProductViews_Id_seq"', 17, true);
 
 
 --
--- Name: Stores_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: Products_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."Stores_Id_seq"', 1, true);
+SELECT pg_catalog.setval('public."Products_Id_seq"', 47, true);
 
 
 --
--- Name: Subscriptions_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
+-- Name: RefreshTokens_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('public."Subscriptions_Id_seq"', 1, true);
+SELECT pg_catalog.setval('public."RefreshTokens_Id_seq"', 270, true);
+
+
+--
+-- Name: StaffInvitations_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."StaffInvitations_Id_seq"', 1, false);
+
+
+--
+-- Name: StockMovements_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."StockMovements_Id_seq"', 151, true);
+
+
+--
+-- Name: StoreMembers_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."StoreMembers_Id_seq"', 2, true);
+
+
+--
+-- Name: StoreVisits_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."StoreVisits_Id_seq"', 125, true);
+
+
+--
+-- Name: Stores_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."Stores_Id_seq"', 2, true);
+
+
+--
+-- Name: Subscriptions_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."Subscriptions_Id_seq"', 4, true);
+
+
+--
+-- Name: SystemLogs_Id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
+--
+
+SELECT pg_catalog.setval('public."SystemLogs_Id_seq"', 170, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict C4X14qAXpiC4RvwlnYd0BZ5NoJUuuXpOLXVI1gF4QUlIp7DLBAXTlIuMy4P3AZd
+\unrestrict 0r4bjD8JrOyeAAnwfh5AljQYCxNCj5TuiJBdx9UdGDqFxIrIBay5AoDpjfVlDS7
 

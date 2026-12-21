@@ -6,6 +6,7 @@ using CleanArchitecture.Application.Features.Catalogue.Stock;
 using CleanArchitecture.Application.Features.CustomerAccount;
 using CleanArchitecture.Application.Features.Customers;
 using CleanArchitecture.Application.Features.Dashboard;
+using CleanArchitecture.Application.Features.Homepage;
 using CleanArchitecture.Application.Features.Members;
 using CleanArchitecture.Application.Features.Notifications;
 using CleanArchitecture.Application.Features.Orders;
@@ -50,5 +51,6 @@ public static class DependencyInjection
         builder.Services.AddScoped<CustomerSessionIssuer>();
         builder.Services.AddScoped<CurrentCustomer>();
         builder.Services.AddScoped<CustomerCodeSender>();
+        builder.Services.AddScoped<HomepageImageStore>();
     }
 }

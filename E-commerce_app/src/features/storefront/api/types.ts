@@ -1,3 +1,10 @@
+import type {
+  HomepageImageFocus,
+  HomepageLink,
+  HomepageSectionType,
+  HomepageTextPosition,
+} from '@/features/homepage/homepage-shared'
+
 /** Public storefront data (API: /api/v1/storefront). Only what a visitor may see. */
 
 export interface StorefrontInfo {
@@ -63,6 +70,30 @@ export interface PublicProduct {
   images: PublicImage[]
   variants: PublicVariant[]
   available: number
+}
+
+/** The public home page (US-040, D55): visible sections in order, slides, active featured products. */
+export interface PublicHomepage {
+  sections: HomepageSectionType[]
+  /** Empty: the automatic banner is shown. */
+  slides: PublicHomepageSlide[]
+  featuredProducts: PublicProductListItem[]
+}
+
+export interface PublicHomepageSlide {
+  /** The first (or only) image. */
+  imageUrl: string
+  /** Every image in collage order (several are shown side by side). */
+  images?: { url: string; width: number; height: number }[]
+  width: number
+  height: number
+  title: string | null
+  text: string | null
+  buttonLabel: string | null
+  link: HomepageLink | null
+  textPosition: HomepageTextPosition
+  /** Absent from an older API: the centre is kept. */
+  imageFocus?: HomepageImageFocus
 }
 
 export type PublicProductSort = 'Newest' | 'PriceAsc' | 'PriceDesc' | 'Name'

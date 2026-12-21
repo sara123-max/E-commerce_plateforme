@@ -194,7 +194,7 @@ function AcceptForm({
       title={`Rejoindre ${invitation.storeName}`}
       description={
         invitation.hasAccount
-          ? 'Un compte TuniShop utilise déjà ce contact : entrez son mot de passe pour rejoindre la boutique.'
+          ? 'Un compte TUNIshop utilise déjà ce contact : entrez son mot de passe pour rejoindre la boutique.'
           : 'Créez votre compte pour rejoindre la boutique.'
       }
       footer={

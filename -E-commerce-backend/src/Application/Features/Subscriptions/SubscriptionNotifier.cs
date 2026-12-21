@@ -91,7 +91,7 @@ public sealed class SubscriptionNotifier
         var email = (await _accounts.GetAccountAsync(ownerId, cancellationToken))?.Email;
         if (!string.IsNullOrWhiteSpace(email))
         {
-            _context.Notifications.Add(Notification.Email(email, type, $"{title} — TuniShop", text, orderNumber: null, $"{dedupeKey}:email", now));
+            _context.Notifications.Add(Notification.Email(email, type, $"{title} — TUNIshop", text, orderNumber: null, $"{dedupeKey}:email", now));
         }
     }
 

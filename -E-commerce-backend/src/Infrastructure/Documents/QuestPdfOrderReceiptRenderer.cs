@@ -48,7 +48,7 @@ public sealed class QuestPdfOrderReceiptRenderer : IOrderReceiptRenderer
         {
             Title = $"Bon de commande {receipt.Reference}",
             Author = receipt.ShopName,
-            Creator = "TuniShop",
+            Creator = "TUNIshop",
         })
         .GeneratePdf();
 

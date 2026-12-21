@@ -39,6 +39,10 @@ public interface IApplicationDbContext
     DbSet<Coupon> Coupons { get; }
     DbSet<StoreVisit> StoreVisits { get; }
     DbSet<ProductView> ProductViews { get; }
+    DbSet<HomepageSection> HomepageSections { get; }
+    DbSet<HomepageSlide> HomepageSlides { get; }
+    DbSet<HomepageImage> HomepageImages { get; }
+    DbSet<HomepageFeaturedProduct> HomepageFeaturedProducts { get; }
 
     Task<int> SaveChangesAsync(CancellationToken cancellationToken);
 
@@ -75,5 +79,8 @@ public enum ShopLock
     Limits = 2,
 
     /// <summary>Requesting, renewing, cancelling or confirming a subscription (D41, D43).</summary>
-    Subscription = 3
+    Subscription = 3,
+
+    /// <summary>Publishing the home page or uploading a banner image (D55): one at a time per shop.</summary>
+    Homepage = 4
 }

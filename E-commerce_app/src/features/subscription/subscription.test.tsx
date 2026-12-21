@@ -252,7 +252,7 @@ describe('shop access banner', () => {
       'GET /subscriptions/current': () =>
         problemResponse(403, {
           title: 'Boutique suspendue.',
-          detail: 'Votre boutique a été suspendue par l’équipe TuniShop.',
+          detail: 'Votre boutique a été suspendue par l’équipe TUNIshop.',
           code: 'store_suspended',
         }),
     })
@@ -261,7 +261,7 @@ describe('shop access banner', () => {
     const alert = await screen.findByRole('alert')
     expect(alert).toHaveTextContent('Boutique suspendue.')
     expect(alert).toHaveTextContent(
-      'Votre boutique a été suspendue par l’équipe TuniShop.'
+      'Votre boutique a été suspendue par l’équipe TUNIshop.'
     )
   })
 

@@ -28,6 +28,8 @@ export const Permissions = {
   AuditRead: 'audit.read',
   /** The team: invitations, disabling and removing members (Owner, Administrator; D52). */
   MembersManage: 'members.manage',
+  /** The shop's look, including the home page editor (Owner, Administrator; D55). */
+  ThemesManage: 'themes.manage',
 } as const
 
 export type Permission = (typeof Permissions)[keyof typeof Permissions]

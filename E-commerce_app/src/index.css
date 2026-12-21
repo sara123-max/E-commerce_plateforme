@@ -107,7 +107,7 @@
 }
 
 /*
- * Merchant dashboard themes (D54), set on the dashboard layout: "blue" (default, the TUNishop blue) and "grey".
+ * Merchant dashboard themes (D54), set on the dashboard layout: "blue" (default, the TUNIshop blue) and "grey".
  * The grey theme also turns the primary colour (active menu item, buttons, switches) to slate grey.
  */
 [data-dash-theme] {
@@ -120,6 +120,10 @@
   --dash-line-soft: #8fb8ee;
   --dash-pill-bg: #ffffff;
   --dash-pill-ink: #1c77dc;
+  /* Loyal customers ranking: ranks 2 to 4 drift slightly from the blue toward this teal. */
+  --rank-tint: #0d9488;
+  --rank-tint-soft: #ccfbf1;
+  --rank-tint-ink: #0f766e;
 
   /* Small accents: icons, "available" counts, usage bars, the customers count tile. */
   --tone-accent: #2563eb;
@@ -178,6 +182,10 @@
   --dash-line-soft: #a3acba;
   --dash-pill-bg: #3e4756;
   --dash-pill-ink: #ffffff;
+  /* A softer drift in the grey theme: toward a muted grey-teal. */
+  --rank-tint: #2a8279;
+  --rank-tint-soft: #d2eeea;
+  --rank-tint-ink: #1d6159;
 
   --tone-accent: #3e4756;
   --tone-accent-to: #6b7686;
@@ -205,7 +213,7 @@
 }
 
 :root {
-  /* TUNishop brand (Figma): primary blue #1C77DC, auth side panel #8DACEF. */
+  /* TUNIshop brand (Figma): primary blue #1C77DC, auth side panel #8DACEF. */
   --brand-panel: oklch(0.75 0.1 265);
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);

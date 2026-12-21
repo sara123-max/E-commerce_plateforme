@@ -286,4 +286,40 @@ public class EfModelTests
         visit.GetTableName().ShouldBe("StoreVisits");
         view.GetTableName().ShouldBe("ProductViews");
     }
+
+    [Test]
+    public void Home_page_rows_point_only_to_rows_of_the_same_shop()
+    {
+        var model = BuildDesignTimeModel();
+        var section = model.FindEntityType(typeof(HomepageSection))!;
+        var slide = model.FindEntityType(typeof(HomepageSlide))!;
+        var featured = model.FindEntityType(typeof(HomepageFeaturedProduct))!;
+
+        // Each section once per shop, its type stored as text.
+        section.GetIndexes().Single(i => i.IsUnique).Properties.Select(p => p.Name)
+            .ShouldBe(new[] { nameof(HomepageSection.StoreId), nameof(HomepageSection.Type) });
+        section.FindProperty(nameof(HomepageSection.Type))!.GetProviderClrType().ShouldBe(typeof(string));
+
+        // A slide uses 1 to 3 images of its own shop (collage), which cannot be deleted while used.
+        var images = slide.GetForeignKeys().Where(fk => fk.PrincipalEntityType.ClrType == typeof(HomepageImage)).ToList();
+        images.Select(fk => string.Join(",", fk.Properties.Select(p => p.Name))).ShouldBe(
+            new[]
+            {
+                $"{nameof(HomepageSlide.ImageId)},{nameof(HomepageSlide.StoreId)}",
+                $"{nameof(HomepageSlide.Image2Id)},{nameof(HomepageSlide.StoreId)}",
+                $"{nameof(HomepageSlide.Image3Id)},{nameof(HomepageSlide.StoreId)}",
+            },
+            ignoreOrder: true);
+        images.ShouldAllBe(fk => fk.DeleteBehavior == DeleteBehavior.Restrict);
+        images.Single(fk => fk.Properties[0].Name == nameof(HomepageSlide.ImageId)).IsRequired.ShouldBeTrue();
+        images.Single(fk => fk.Properties[0].Name == nameof(HomepageSlide.Image2Id)).IsRequired.ShouldBeFalse();
+
+        // A featured product is a product of the same shop, picked once; deleting the product removes it.
+        var product = featured.GetForeignKeys().Single(fk => fk.PrincipalEntityType.ClrType == typeof(Product));
+        product.Properties.Select(p => p.Name)
+            .ShouldBe(new[] { nameof(HomepageFeaturedProduct.ProductId), nameof(HomepageFeaturedProduct.StoreId) });
+        product.DeleteBehavior.ShouldBe(DeleteBehavior.Cascade);
+        featured.GetIndexes().Single(i => i.IsUnique).Properties.Select(p => p.Name)
+            .ShouldBe(new[] { nameof(HomepageFeaturedProduct.StoreId), nameof(HomepageFeaturedProduct.ProductId) });
+    }
 }

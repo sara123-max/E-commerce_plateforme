@@ -8,9 +8,10 @@ describe('application routes', () => {
     renderRoutes(routes, '/')
 
     expect(
-      await screen.findByRole('heading', { level: 1, name: 'TuniShop' })
+      await screen.findByRole('heading', { level: 1, name: 'TUNIshop' })
     ).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'TuniShop' })).toHaveAttribute(
+    // Header: the logo and the "TUNIshop" wordmark.
+    expect(screen.getByRole('link', { name: 'TUNIshop' })).toHaveAttribute(
       'href',
       '/'
     )

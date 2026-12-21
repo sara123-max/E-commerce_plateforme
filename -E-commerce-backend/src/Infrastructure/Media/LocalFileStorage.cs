@@ -65,6 +65,12 @@ public sealed class LocalFileStorage : IFileStorage
         await file.WriteAsync(content, cancellationToken);
     }
 
+    public async Task<byte[]?> ReadAsync(string key, CancellationToken cancellationToken)
+    {
+        var path = PathOf(key);
+        return File.Exists(path) ? await File.ReadAllBytesAsync(path, cancellationToken) : null;
+    }
+
     public Task DeleteAsync(string key, CancellationToken cancellationToken)
     {
         File.Delete(PathOf(key)); // no error when the file does not exist

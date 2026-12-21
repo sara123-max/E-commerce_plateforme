@@ -23,6 +23,7 @@ import { storefrontUrl } from '@/lib/shop-host'
 import { ShopSwitcher } from './ShopSwitcher'
 import { ThemePicker } from './ThemePicker'
 import { useDashboardTheme } from './dashboard-theme'
+import { TuniShopLogo } from '@/components/shared/TuniShopLogo'
 
 /**
  * Merchant back-office layout (Figma "Admin" screens): white sidebar with icons on the left,
@@ -73,8 +74,7 @@ export function DashboardLayout() {
               to="/dashboard"
               className="text-primary flex min-w-0 flex-1 items-center gap-2 truncate text-xl font-bold tracking-tight"
             >
-              <Store className="size-5 shrink-0" aria-hidden />
-              TUNishop
+              <TuniShopLogo />
             </Link>
           )}
           <button
@@ -253,7 +253,7 @@ function MobileNav({
         >
           <div className="flex h-16 items-center justify-between px-4">
             <DialogPrimitive.Title className="text-primary text-xl font-bold tracking-tight">
-              TUNishop
+              <TuniShopLogo />
             </DialogPrimitive.Title>
             <DialogPrimitive.Close
               aria-label="Fermer le menu"

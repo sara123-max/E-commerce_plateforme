@@ -25,7 +25,7 @@ public class CustomerAuthApiTests : StorefrontApiTestBase
         var message = Factory.Messages.Messages.Last();
         message.To.ShouldBe("client@mail.tn");
         message.Text.ShouldContain("Ma Boutique"); // the shop's name, not the platform's
-        message.Text.ShouldNotContain("TuniShop");
+        message.Text.ShouldNotContain("TUNIshop", Case.Insensitive);
 
         var verify = await ShopAsync(HttpMethod.Post, "fashion", "/auth/verify",
             new { registrationId = started.RegistrationId, code = Factory.Messages.LastCodeFor("client@mail.tn") });

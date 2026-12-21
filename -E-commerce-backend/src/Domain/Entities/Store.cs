@@ -62,6 +62,14 @@ public partial class Store : BaseAuditableEntity
     public string? SuspendedByUserId { get; private set; }
     public string? SuspensionReason { get; private set; }
 
+    /// <summary>
+    /// The merchant shows the automatic home page (D23) instead of the page they built (D55). Their own page is kept,
+    /// and publishing it again switches this off.
+    /// </summary>
+    public bool UsesAutomaticHomepage { get; private set; }
+
+    public void UseAutomaticHomepage(bool automatic) => UsesAutomaticHomepage = automatic;
+
     public ICollection<Subscription> Subscriptions { get; private set; } = new List<Subscription>();
 
     public void Rename(string name)
